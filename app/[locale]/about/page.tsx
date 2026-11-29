@@ -40,7 +40,7 @@ export default function PageAbout() {
         <div className={Style.container}>
           <div className={Style.actionContainer}>
             <h2>Aspiral is free for everyone</h2>
-            <p>Search. Discover. For people.</p>
+            <p>Search. Discover. Made for people.</p>
             <Button url="/" color="black" size="big">
               {t('openApp')}
             </Button>

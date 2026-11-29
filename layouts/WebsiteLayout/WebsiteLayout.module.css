@@ -15,7 +15,7 @@
   padding: 0 1.5rem;
   -webkit-backdrop-filter: blur(15.75px);
   backdrop-filter: blur(15.75px);
-  background: rgba(32, 32, 32, 0.102);
+  background: var(--background-surface);
   z-index: 9999;
 }
 /* .header:before {

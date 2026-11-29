@@ -6,7 +6,7 @@
   "t": {
     "metadata": {
       "title": "Assistente para Web e IA",
-      "description": "Aspiral é um assistente para Web e IA, com curadoria humana e fontes confiáveis. Você no controle, não algoritmos. Vamos descobrir algo hoje?"
+      "description": "Aspiral é um assistente para Web e IA, com curadoria humana e fontes confiáveis. Você no controle, não os algoritmos. Redescubra a internet."
     },
     "notFound": {
       "title": "Página não encontrada",
@@ -20,7 +20,7 @@
       "goodMorning": "Bom dia",
       "goodAfternoon": "Boa tarde",
       "goodEvening": "Boa noite",
-      "welcomeBack": "Posso ajudar?"
+      "welcomeBack": "Olá, posso ajudar?"
     },
     "voice": {
       "voice": "Busca por voz",
@@ -43,7 +43,7 @@
     "copyright": "Aspiral é um projeto de código aberto com curadoria colaborativa. Marcas registradas e conteúdos possuem direitos autorais. Criado por",
     "about": "Quem Somos",
     "privacy": "Política de Privacidade",
-    "terms": "Termos de Serviço",
+    "terms": "Termos de Uso",
     "donate": "Doar",
     "accept": "Aceitar",
     "reject": "Rejeitar",
@@ -57,8 +57,8 @@
     "settings": "Conta",
     "theme": "Tema",
     "language": "Idioma",
-    "contribute": "Apoie",
-    "trends": "Mais buscados",
+    "contribute": "Fazer Doação",
+    "trends": "Tá todo mundo buscando",
     "stories": "Novidades",
     "categories": "Descubra algo novo",
     "category": "Modo",
@@ -70,7 +70,7 @@
   "categories": [
     {
       "name": "Home",
-      "name_translated": "Para você",
+      "name_translated": "Busca",
       "name_seo": "Buscador",
       "active": true,
       "data": [
@@ -85,6 +85,10 @@
         {
           "name": "ChatGPT",
           "action": "https://chatgpt.com/?q="
+        },
+        {
+          "name": "Perplexity",
+          "action": "https://www.perplexity.ai/?q="
         },
         {
           "name": "YouTube",
@@ -612,7 +616,8 @@
     {
       "name": "Tech",
       "name_translated": "Tecnologia",
-      "name_seo": "Tecnologia — Notícias de Tecnologia e Inovação",
+      "name_seo": "Tecnologia — Notícias Tech, Inovação e IA",
+      "description": "Notícias, lançamentos e análises sobre tecnologia, inovação, gadgets, software e o mundo digital em fontes confiáveis.",
       "active": true,
       "data": [
         {
@@ -623,17 +628,21 @@
           "videoYoutubeId": "UCqpNnEzmmlzBfdy3X0eMOMg"
         },
         {
+          "name": "Nucleo",
+          "rssUrl": "http://nucleo.jor.br/rss/"
+        },
+        {
+          "name": "IT Forum",
+          "action": "https://itforum.com.br/?s=",
+          "rssUrl": "https://itforum.com.br/feed"
+        },
+        {
           "name": "TecMundo",
           "action": "https://www.estadao.com.br/tecmundo/busca/?token={\"titulo\":\"",
           "additional": "\",\"page\":\"1\",\"tagsFilter\":[],\"dateFilter\":[]}",
           "siteUrl": "https://www.tecmundo.com.br/",
           "rssUrl": "https://rss.tecmundo.com.br/feed",
           "videoYoutubeId": "UCdmGjywrxeOPfC7vDllmSgQ"
-        },
-        {
-          "name": "IT Forum",
-          "action": "https://itforum.com.br/?s=",
-          "rssUrl": "https://itforum.com.br/feed"
         },
         {
           "name": "Canaltech",
@@ -654,49 +663,22 @@
           "videoYoutubeId": "UCnnAzRbUm_6mSqyqAJSkc_A"
         },
         {
-          "name": "Código Fonte TV",
-          "videoYoutubeId": "UCFuIUoyHB12qpYa8Jpxoxow"
-        },
-        {
           "name": "UOL Tilt",
           "rssUrl": "https://rss.uol.com.br/feed/tecnologia.xml",
           "legacyFeed": true
-        },
-        {
-          "name": "Olhar Digital",
-          "rssUrl": "https://olhardigital.com.br/rss",
-          "videoYoutubeId": "UCGV72aVJuWP0QPNGH4YgIww"
-        },
-        {
-          "name": "MIT Technology Review",
-          "rssUrl": "https://mittechreview.com.br/feed",
-          "legacyFeed": true
-        },
-        {
-          "name": "Manual do Usuario",
-          "rssUrl": "https://manualdousuario.net/feed/"
         },
         {
           "name": "VC I.A.",
           "rssUrl": "https://vcia.abril.com.br/ultimas-noticias/rss"
         },
         {
-          "name": "Diolinux",
-          "rssUrl": "https://diolinux.com.br/feed",
-          "videoYoutubeId": "UCEf5U1dB5a2e2S-XUlnhxSA"
+          "name": "Manual do Usuario",
+          "rssUrl": "https://manualdousuario.net/feed/"
         },
         {
-          "name": "MacMagazine",
-          "rssUrl": "https://macmagazine.com.br/feed/",
-          "videoYoutubeId": "UC6ZImLwiIaVRYIGycqh5iLA"
-        },
-        {
-          "name": "TudoCelular",
-          "rssUrl": "https://www.tudocelular.com/feed/"
-        },
-        {
-          "name": "TechTudo",
-          "rssUrl": "https://www.techtudo.com.br/rss/techtudo"
+          "name": "MIT Technology Review",
+          "rssUrl": "https://mittechreview.com.br/feed",
+          "legacyFeed": true
         },
         {
           "name": "Gizmodo",
@@ -705,6 +687,33 @@
         {
           "name": "Xataka",
           "rssUrl": "https://www.xataka.com.br/feedburner.xml"
+        },
+        {
+          "name": "Olhar Digital",
+          "rssUrl": "https://olhardigital.com.br/rss",
+          "videoYoutubeId": "UCGV72aVJuWP0QPNGH4YgIww"
+        },
+        {
+          "name": "MacMagazine",
+          "rssUrl": "https://macmagazine.com.br/feed/",
+          "videoYoutubeId": "UC6ZImLwiIaVRYIGycqh5iLA"
+        },
+        {
+          "name": "Diolinux",
+          "rssUrl": "https://diolinux.com.br/feed",
+          "videoYoutubeId": "UCEf5U1dB5a2e2S-XUlnhxSA"
+        },
+        {
+          "name": "MeioBit",
+          "rssUrl": "https://meiobit.com/feed/"
+        },
+        {
+          "name": "TechTudo",
+          "rssUrl": "https://www.techtudo.com.br/rss/techtudo"
+        },
+        {
+          "name": "TudoCelular",
+          "rssUrl": "https://www.tudocelular.com/feed/"
         }
       ]
     },
@@ -712,15 +721,12 @@
       "name": "Sport",
       "name_translated": "Esporte",
       "name_seo": "Esporte — Notícias de Esportes e Campeonatos",
+      "description": "Acompanhe resultados, campeonatos, notícias de futebol, Fórmula 1, Olimpíadas e esportes nos principais canais e portais.",
       "active": true,
       "data": [
         {
           "name": "Desimpedidos",
           "videoYoutubeId": "UCFjrDmEnxrG5TRGVO0TPHLA"
-        },
-        {
-          "name": "Esporte na Band",
-          "videoYoutubeId": "UC896QaWKoSGdZTmy9rHyU_g"
         },
         {
           "name": "UOL Esporte",
@@ -735,6 +741,26 @@
           "videoYoutubeId": "UCxERJM046RIRgl5cH-ss3yw"
         },
         {
+          "name": "Xsports",
+          "videoYoutubeId": "UCH-BU-Os3JSo2L8lBQxE8KA"
+        },
+        {
+          "name": "Canal GOAT",
+          "videoYoutubeId": "UC_oToDrJ6uca7d1dFVBmLtg"
+        },
+        {
+          "name": "SportyNet",
+          "videoYoutubeId": "UCMcc9elPZGpg6eU4i3YaCpA"
+        },
+        {
+          "name": "Canal OFF",
+          "videoYoutubeId": "UCUMoOlRGgqiE2XowONJttog"
+        },
+        {
+          "name": "N Sports",
+          "videoYoutubeId": "UCf9WJPpsh5BHDY-OeISgIqA"
+        },
+        {
           "name": "Trivela",
           "rssUrl": "https://trivela.com.br/feed/"
         },
@@ -742,7 +768,13 @@
           "name": "ge",
           "action": "https://ge.globo.com/busca/?q=",
           "rssUrl": "https://pox.globo.com/rss/ge/",
-          "videoYoutubeId": "UCgCKagVhzGnZcuP9bSMgMCg"
+          "videoYoutubeId": "UCgCKagVhzGnZcuP9bSMgMCg",
+          "filter": " - globoesporte.com"
+        },
+        {
+          "name": "CazéTV",
+          "rssUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZiYbVptd3PVPf4f6eR6UaQ",
+          "videoYoutubeId": "UCZiYbVptd3PVPf4f6eR6UaQ"
         },
         {
           "name": "TNT Sports",
@@ -769,11 +801,13 @@
         },
         {
           "name": "Lance",
-          "rssUrl": "https://news.google.com/rss/search?q=lance.com.br&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+          "rssUrl": "https://news.google.com/rss/search?q=lance.com.br&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+          "filter": " - LANCE!"
         },
         {
-          "name": "CazéTV",
-          "rssUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZiYbVptd3PVPf4f6eR6UaQ"
+          "name": "Band",
+          "videoYoutubeId": "UC896QaWKoSGdZTmy9rHyU_g",
+          "rssUrl": "https://www.band.com.br/rss/esportes.xml"
         },
         {
           "name": "F1Mania",
@@ -781,40 +815,27 @@
         },
         {
           "name": "Olympics",
-          "rssUrl": "https://news.google.com/rss/search?q=olympics.com/pt&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+          "rssUrl": "https://news.google.com/rss/search?q=olympics.com/pt&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+          "filter": " - olympics.com"
         }
       ]
     },
     {
       "name": "Culture",
       "name_translated": "Cultura",
-      "name_seo": "Cultura — Notícias de Cultura e Entretenimento",
+      "name_seo": "Cultura — Notícias de Cultura e Sociedade",
+      "description": "Descubra novidades sobre cinema, séries, música, games, livros, arte e entretenimento em portais e canais especializados.",
       "active": true,
       "data": [
-        {
-          "name": "Ingresso",
-          "videoYoutubeId": "UC5XG4yYM-_DQ-3HPRuam76Q",
-          "action": "https://www.ingresso.com/busca/resultado?q="
-        },
         {
           "name": "Folha Ilustrada",
           "rssUrl": "https://feeds.folha.uol.com.br/ilustrada/rss091.xml",
           "legacyFeed": true
         },
         {
-          "name": "TMDQA",
-          "rssUrl": "https://feeds.feedburner.com/tmdqafeed",
-          "videoYoutubeId": "UCEgzbINEJfsLivqFdLHKIrg"
-        },
-        {
           "name": "B9",
           "rssUrl": "https://www.b9.com.br/feed/",
           "videoYoutubeId": "UCGNdGepMFVqPNgaCkNBdiLw"
-        },
-        {
-          "name": "Rolling Stone",
-          "rssUrl": "https://rollingstone.com.br/feed/",
-          "videoYoutubeId": "UCucs1ej22g6huKteRqO8mRA"
         },
         {
           "name": "Omelete",
@@ -823,103 +844,77 @@
           "videoYoutubeId": "UCaSAM5kna2KyX-uVLSGr8PQ"
         },
         {
-          "name": "PAPELPOP",
-          "rssUrl": "https://www.papelpop.com/feed/",
-          "videoYoutubeId": "UC4_SpEjNNtz6sfG-6uXO09w"
-        },
-        {
-          "name": "POPline",
-          "rssUrl": "https://portalpopline.com.br/feed/"
-        },
-        {
-          "name": "Tracklist",
-          "rssUrl": "https://tracklist.com.br/feed"
-        },
-        {
-          "name": "AdoroCinema",
-          "rssUrl": "https://news.google.com/rss/search?q=adorocinema.com.br&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-          "videoYoutubeId": "UCsTpk_fb5aBd-tsMyeFAnYQ"
-        },
-        {
-          "name": "Jovem Nerd",
-          "rssUrl": "https://api.jovemnerd.com.br/feed/",
-          "legacyFeed": true
-        },
-        {
-          "name": "IGN",
-          "rssUrl": "https://br.ign.com/feed.xml"
-        },
-        {
-          "name": "O Vício",
-          "rssUrl": "https://ovicio.com.br/feed"
-        },
-        {
-          "name": "Plano Crítico",
-          "rssUrl": "https://www.planocritico.com/feed/"
-        },
-        {
-          "name": "Meio Amargo",
-          "rssUrl": "https://meioamargo.com/feed/"
-        },
-        {
           "name": "Gama Revista",
           "rssUrl": "https://gamarevista.uol.com.br/feed"
         },
         {
-          "name": "Quatro Cinco Um",
-          "rssUrl": "https://www.quatrocincoum.com.br/feed"
+          "name": "Revista Cult",
+          "rssUrl": "https://revistacult.uol.com.br/home/feed/"
         },
         {
-          "videoYoutubeId": "UCC1QUJZGfqrSGwwYXvZhqig",
-          "name": "Isabela Boscov"
+          "name": "Bravo",
+          "rssUrl": "https://bravo.abril.com.br/feed/"
+        },
+        {
+          "name": "Revista Serrote",
+          "rssUrl": "https://revistaserrote.com.br/feed/"
+        },
+        {
+          "name": "Outras Palavras",
+          "rssUrl": "https://outraspalavras.net/feed/"
+        },
+        {
+          "name": "Revista Amarello",
+          "rssUrl": "https://news.google.com/rss/search?q=amarello.com.br&when:72h&hl=pt-BR&gl=BR&ceid=BR:pt-419"
         },
         {
           "videoYoutubeId": "UCt_4wzTQqmcUvemNkeO0plA",
           "name": "Ei Nerd"
         },
         {
-          "videoYoutubeId": "UCLYimOsgmIVf6KNjzXPkUwQ",
-          "name": "Gaveta"
-        },
-        {
-          "videoYoutubeId": "UCjY_LBR_7-Ile0MAsbeJWBg",
-          "name": "PH Santos"
-        },
-        {
-          "videoYoutubeId": "UCurl4RJpmlVmUJUiTWyGWAA",
-          "name": "Cinema com Rapadura"
-        },
-        {
-          "videoYoutubeId": "UCiSarBtpSphUrxtKDIW9c_A",
-          "name": "Tiago Belotti"
-        },
-        {
-          "videoYoutubeId": "UCo75UnlCEKjxOoNb4jx2LsA",
-          "name": "Telecine"
-        },
-        {
-          "videoYoutubeId": "UCDiJeuOsv766JDMAlpbSMHg",
-          "name": "Globoplay"
-        },
-        {
           "videoYoutubeId": "UCteW9b13yFu8Kf8hnt12__A",
           "name": "Canal Brasil"
-        },
-        {
-          "videoYoutubeId": "UCZq_CYXRoRjKqidapMPujaQ",
-          "name": "Entre Planos"
-        },
-        {
-          "videoYoutubeId": "UC2oZNzo6o37qejkFQE2dIAA",
-          "name": "Carol Moreira"
         },
         {
           "videoYoutubeId": "UCVpQ-xuvW2_wL9_usxWw2UQ",
           "name": "Ora Thiago"
         },
         {
-          "videoYoutubeId": "UCIzAIM-zatIDHErC0Z23hbQ",
-          "name": "Multishow"
+          "videoYoutubeId": "UChmOR1T5ZNnbRUba3lHRTOg",
+          "name": "Republica Coisa de Nerd"
+        },
+        {
+          "videoYoutubeId": "UCr3dtVIm3nL7I-Yjn2PxxIQ",
+          "name": "Leon e Nilce"
+        },
+        {
+          "videoYoutubeId": "UCXWilBOsa-Dm9BJYAJ3TzoQ",
+          "name": "arvro"
+        },
+        {
+          "name": "Cortella",
+          "videoYoutubeId": "UCyTS929PXJSUiBEFSzdypgg"
+        },
+        {
+          "name": "Luiz Felipe Pondé",
+          "videoYoutubeId": "UCW9jLtlONRp7W-AK9F8M66Q"
+        },
+        {
+          "name": "Karnal",
+          "videoYoutubeId": "UC4O2eKb8vI4VlMeNp90asfg"
+        },
+        {
+          "name": "Tempero Drag",
+          "videoYoutubeId": "UCZdJE8KpuFm6NRafHTEIC-g"
+        },
+        {
+          "name": "TV Globo",
+          "videoYoutubeId": "UCEPRQVF6hxGGM9gi1ELaWHg"
+        },
+        { "name": "SBT", "videoYoutubeId": "UCR3TOnFWDeAlT-Ho6LueDmg" },
+        {
+          "name": "Record",
+          "videoYoutubeId": "UCu_a6PAzp30Bn2mM-Ll09LA"
         }
       ]
     },
@@ -927,6 +922,7 @@
       "name": "Science",
       "name_translated": "Ciência",
       "name_seo": "Ciência — Notícias de Ciência e Pesquisa",
+      "description": "Explore descobertas científicas, pesquisas, saúde, educação e divulgação científica em fontes confiáveis e acadêmicas.",
       "active": true,
       "data": [
         {
@@ -946,24 +942,13 @@
           "rssUrl": "https://theconversation.com/articles.atom?language=pt"
         },
         {
-          "name": "Drauzio Varella",
-          "rssUrl": "https://drauziovarella.uol.com.br/feed"
-        },
-        {
-          "name": "Tua Saúde",
-          "rssUrl": "https://www.tuasaude.com/feed/"
-        },
-        {
           "name": "Jornal da USP",
           "rssUrl": "https://jornal.usp.br/feed/"
         },
         {
           "name": "Ciência Todo Dia",
-          "rssUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCn9Erjy00mpnWeLnRqhsA1g"
-        },
-        {
-          "name": "UOL VivaBem",
-          "rssUrl": "https://news.google.com/rss/search?q=uol.com.br/vivabem&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+          "rssUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCn9Erjy00mpnWeLnRqhsA1g",
+          "videoYoutubeId": "UCn9Erjy00mpnWeLnRqhsA1g"
         },
         {
           "name": "Ciência Hoje",
@@ -977,7 +962,8 @@
         {
           "name": "CNPq",
           "videoYoutubeId": "UCXs3LHxIwbfr5_HrySsGXTA",
-          "rssUrl": "https://news.google.com/rss/search?q=gov.br/cnpq&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+          "rssUrl": "https://news.google.com/rss/search?q=gov.br/cnpq&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+          "filter": " - Governo Federal"
         },
         {
           "name": "CAPES",
@@ -1008,28 +994,8 @@
           "videoYoutubeId": "UClu474HMt895mVxZdlIHXEA"
         },
         {
-          "name": "Cortella",
-          "videoYoutubeId": "UCyTS929PXJSUiBEFSzdypgg"
-        },
-        {
-          "name": "Luiz Felipe Pondé",
-          "videoYoutubeId": "UCW9jLtlONRp7W-AK9F8M66Q"
-        },
-        {
-          "name": "Karnal",
-          "videoYoutubeId": "UC4O2eKb8vI4VlMeNp90asfg"
-        },
-        {
           "name": "Atila Iamarino",
           "videoYoutubeId": "UCSTlOTcyUmzvhQi6F8lFi5w"
-        },
-        {
-          "name": "Tempero Drag",
-          "videoYoutubeId": "UCZdJE8KpuFm6NRafHTEIC-g"
-        },
-        {
-          "name": "Ciência Todo Dia",
-          "videoYoutubeId": "UCn9Erjy00mpnWeLnRqhsA1g"
         },
         {
           "name": "Olá Ciência",
@@ -1044,45 +1010,36 @@
           "videoYoutubeId": "UCdGpd0gNn38UKwoncZd9rmA"
         },
         {
-          "name": "Companhia das Letras",
-          "videoYoutubeId": "UCIvTDL8pbiiWZ821cWvmTsg"
+          "videoYoutubeId": "UCH2VZQBLFTOp6I_qgnBJCuQ",
+          "name": "Nostalgia"
         },
         {
-          "name": "Ler Antes de Morrer",
-          "videoYoutubeId": "UCTubbc8ei3JfOBbicSJYPfQ"
-        },
-        {
-          "name": "Antofágica",
-          "videoYoutubeId": "UCV_Oh99yIfe7GqGN_HZ0OVQ"
+          "videoYoutubeId": "UCj0O6W8yDuLg3iraAXKgCrQ",
+          "name": "Você Sabia?"
         }
       ]
     },
     {
       "name": "Celebrity",
       "name_translated": "Famosos",
-      "name_seo": "Famosos — Notícias de Famosos e Celebridades",
+      "name_seo": "Famosos — Notícias de Fofocas e Celebridades",
+      "description": "Fique por dentro das notícias sobre celebridades, música pop, TV, bastidores e entretenimento nos principais portais.",
       "active": true,
       "data": [
         {
           "name": "Gshow",
+          "action": "https://gshow.globo.com/busca/?q=",
           "rssUrl": "https://pox.globo.com/rss/gshow/"
         },
         {
           "name": "UOL Splash",
           "rssUrl": "https://news.google.com/rss/search?q=uol.com.br/splash&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-          "legacyFeed": true
+          "filter": " - UOL"
         },
         {
-          "name": "iG",
-          "rssUrl": "https://gente.ig.com.br/rss"
-        },
-        {
-          "name": "Purepeople",
-          "rssUrl": "https://news.google.com/rss/search?q=purepeople.com.br&hl=pt-BR&gl=BR&ceid=BR:pt-419"
-        },
-        {
-          "name": "O Fuxico",
-          "rssUrl": "https://news.google.com/rss/search?q=ofuxico.com.br&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+          "name": "PAPELPOP",
+          "rssUrl": "https://www.papelpop.com/feed/",
+          "videoYoutubeId": "UC4_SpEjNNtz6sfG-6uXO09w"
         },
         {
           "name": "Revista Quem",
@@ -1096,7 +1053,20 @@
           "name": "CARAS",
           "rssUrl": "https://caras.com.br/feed"
         },
-
+        {
+          "name": "iG",
+          "rssUrl": "https://gente.ig.com.br/rss"
+        },
+        {
+          "name": "Purepeople",
+          "rssUrl": "https://news.google.com/rss/search?q=purepeople.com.br&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+          "filter": " - Purepeople"
+        },
+        {
+          "name": "O Fuxico",
+          "rssUrl": "https://news.google.com/rss/search?q=ofuxico.com.br&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+          "filter": " - OFuxico"
+        },
         {
           "name": "Portal Leodias",
           "rssUrl": "https://portalleodias.com/feed"
@@ -1116,18 +1086,48 @@
         {
           "name": "GNT",
           "videoYoutubeId": "UC0f866RMRdL5mSVnipiOHxg"
+        },
+        {
+          "name": "A Tarde É Sua",
+          "videoYoutubeId": "UCtIK5_tsWJ7kiobkPGquHjw"
         }
       ]
     },
     {
-      "name": "Health",
-      "name_translated": "Saúde",
-      "name_seo": "Saúde — Notícias de Saúde e Bem-Estar",
-      "active": false,
+      "name": "Books",
+      "name_translated": "Livros",
+      "name_seo": "Livros — Notícias sobre Livros e Literatura",
+      "description": "Pesquise livros, resenhas, lançamentos literários e editoras no Google Livros, Quatro Cinco Um, Companhia das Letras e mais.",
+      "active": true,
       "data": [
         {
-          "name": "The Pirate Bay",
-          "action": "https://thepiratebay.org/search.php?q="
+          "name": "Amazon",
+          "action": "https://www.amazon.com.br/s?k=",
+          "additional": "&i=stripbooks"
+        },
+        {
+          "name": "Google",
+          "action": "https://www.google.com/search?udm=36&q="
+        },
+        {
+          "name": "Quatro Cinco Um",
+          "rssUrl": "https://www.quatrocincoum.com.br/feed"
+        },
+        {
+          "name": "Revista Pernambuco",
+          "rssUrl": "https://pernambucorevista.com.br/feed.xml"
+        },
+        {
+          "name": "Companhia das Letras",
+          "videoYoutubeId": "UCIvTDL8pbiiWZ821cWvmTsg"
+        },
+        {
+          "name": "Ler Antes de Morrer",
+          "videoYoutubeId": "UCTubbc8ei3JfOBbicSJYPfQ"
+        },
+        {
+          "name": "Antofágica",
+          "videoYoutubeId": "UCV_Oh99yIfe7GqGN_HZ0OVQ"
         }
       ]
     },
@@ -1237,7 +1237,7 @@
     {
       "name": "Videos",
       "name_translated": "Filmes e TV",
-      "name_seo": "Filmes e TV — Buscador de Vídeos e Streming",
+      "name_seo": "Filmes e TV — Buscador de Vídeos e Streaming",
       "name_trends": "Assista algo popular",
       "name_stories": "Novidades na indústria",
       "active": true,
@@ -1249,7 +1249,8 @@
         },
         {
           "name": "Globoplay",
-          "action": "https://globoplay.globo.com/busca/?q="
+          "action": "https://globoplay.globo.com/busca/?q=",
+          "videoYoutubeId": "UCDiJeuOsv766JDMAlpbSMHg"
         },
         {
           "name": "JustWatch",
@@ -1304,6 +1305,10 @@
           "action": "https://www.paramountplus.com/br/search/?q="
         },
         {
+          "name": "Filmicca",
+          "action": "https://assista.filmicca.com.br/search?q="
+        },
+        {
           "name": "Looke",
           "action": "https://www.looke.com.br/search/"
         },
@@ -1340,12 +1345,15 @@
           "action": "https://vimeo.com/search?q="
         },
         {
-          "name": "Ingresso.com",
+          "name": "Ingresso",
+          "action": "https://www.ingresso.com/busca/resultado?q=",
           "videoYoutubeId": "UC5XG4yYM-_DQ-3HPRuam76Q"
         },
         {
           "name": "AdoroCinema",
-          "videoYoutubeId": "UCsTpk_fb5aBd-tsMyeFAnYQ"
+          "rssUrl": "https://news.google.com/rss/search?q=adorocinema.com.br&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+          "videoYoutubeId": "UCsTpk_fb5aBd-tsMyeFAnYQ",
+          "filter": " - AdoroCinema"
         },
         {
           "name": "Omelete",
@@ -1376,16 +1384,16 @@
           "videoYoutubeId": "UCurl4RJpmlVmUJUiTWyGWAA"
         },
         {
+          "name": "Tiago Belotti",
+          "videoYoutubeId": "UCiSarBtpSphUrxtKDIW9c_A"
+        },
+        {
           "name": "Meus 2 Centavos",
           "videoYoutubeId": "UCiSarBtpSphUrxtKDIW9c_A"
         },
         {
           "name": "Telecine",
           "videoYoutubeId": "UCo75UnlCEKjxOoNb4jx2LsA"
-        },
-        {
-          "name": "Globoplay",
-          "videoYoutubeId": "UCDiJeuOsv766JDMAlpbSMHg"
         },
         {
           "name": "Super Oito",
@@ -1398,6 +1406,35 @@
         {
           "name": "Carol Moreira",
           "videoYoutubeId": "UC2oZNzo6o37qejkFQE2dIAA"
+        },
+        {
+          "name": "Plano Crítico",
+          "rssUrl": "https://www.planocritico.com/feed/"
+        },
+        {
+          "name": "Tangerina",
+          "rssUrl": "https://tangerina.uol.com.br/feed"
+        },
+        {
+          "name": "Meio Amargo",
+          "rssUrl": "https://meioamargo.com/feed/"
+        },
+        {
+          "name": "Observatorio do Cinema",
+          "rssUrl": "https://observatoriodocinema.com.br/criticas/feed/"
+        },
+        {
+          "name": "Revista de Cinema",
+          "rssUrl": "https://revistadecinema.com.br/feed/"
+        },
+        {
+          "name": "Cinematório",
+          "rssUrl": "https://news.google.com/rss/search?q=cinematorio.com.br&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+          "filter": " - cinematório"
+        },
+        {
+          "name": "O Vício",
+          "rssUrl": "https://ovicio.com.br/feed"
         }
       ]
     },
@@ -1482,23 +1519,55 @@
         },
         {
           "name": "Hype Machine",
-          "action": "http://hypem.com/search/"
+          "action": "https://hypem.com/search/"
         },
         {
           "name": "Audius",
           "action": "https://audius.co/search?query="
         },
         {
+          "name": "IMMuB",
+          "action": "https://immub.org/busca_avancada?musica="
+        },
+        {
+          "name": "TMDQA",
+          "rssUrl": "https://feeds.feedburner.com/tmdqafeed",
+          "videoYoutubeId": "UCEgzbINEJfsLivqFdLHKIrg"
+        },
+        {
           "name": "Rolling Stone",
+          "rssUrl": "https://rollingstone.com.br/feed/",
           "videoYoutubeId": "UCucs1ej22g6huKteRqO8mRA"
+        },
+        {
+          "name": "Billboard",
+          "rssUrl": "https://news.google.com/rss/search?q=billboard.com.br&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+          "videoYoutubeId": "UCNi-0kjRodQzGIF1ro1xaUw",
+          "filter": " - Billboard Brasil"
+        },
+        {
+          "name": "POPline",
+          "rssUrl": "https://portalpopline.com.br/feed/"
+        },
+        {
+          "name": "Tracklist",
+          "rssUrl": "https://tracklist.com.br/feed"
+        },
+        {
+          "name": "ESCUTAI",
+          "rssUrl": "https://escutai.com/feed"
+        },
+        {
+          "name": "Música Instantânea",
+          "rssUrl": "https://musicainstantanea.com.br/feed/"
+        },
+        {
+          "name": "Concerto",
+          "rssUrl": "https://www.concerto.com.br/rss.xml"
         },
         {
           "name": "Multishow",
           "videoYoutubeId": "UCIzAIM-zatIDHErC0Z23hbQ"
-        },
-        {
-          "name": "TMDQA",
-          "videoYoutubeId": "UCEgzbINEJfsLivqFdLHKIrg"
         },
         {
           "name": "Pipocando Música",
@@ -1537,22 +1606,21 @@
           "videoYoutubeId": "UCYxLlKfySq3RVLKdNSQ1Gug"
         },
         {
-          "name": "NPR Music",
-          "videoYoutubeId": "UC4eYXhJI4-7wSWc8UNRwD4A"
+          "name": "Tiny Desk Brasil",
+          "videoYoutubeId": "UCFV9qv5deOsJ_AF7k_t4h3A"
         },
         {
           "name": "Decifra HITS",
           "videoYoutubeId": "UCRmiR7KCqnnMSazCQhff91w"
         },
         {
-          "name": "Apple Music",
-          "videoYoutubeId": "UCBv7HEHuVlNAELGi5XJd85Q"
+          "name": "Regis Tadeu",
+          "videoYoutubeId": "UCR_LXN3N28gCJ-zL65SN1iQ"
         }
       ]
     },
     {
-      "name": "Image",
-      "name_translated": "Design",
+      "name": "Design",
       "name_seo": "Design — Buscador de Imagens e Estoques",
       "active": true,
       "description": "Encontre imagens em diversas fontes: Pinterest, Unsplash, Canva, GIPHY, Pexels e mais.",
@@ -1636,6 +1704,22 @@
         {
           "name": "Behance",
           "action": "https://www.behance.net/search/projects?search="
+        },
+        {
+          "name": "UX Collective",
+          "rssUrl": "https://brasil.uxdesign.cc/feed"
+        },
+        {
+          "name": "Catarinas Design",
+          "rssUrl": "https://catarinasdesign.com.br/feed/"
+        },
+        {
+          "name": "Chief of Design",
+          "rssUrl": "https://chiefofdesign.com.br/feed"
+        },
+        {
+          "videoYoutubeId": "UCIJwKI84CglciGM9aC0xcPQ",
+          "name": "Meio e Mensagem"
         }
       ]
     },
@@ -1717,16 +1801,19 @@
           "rssUrl": "https://viagemeturismo.abril.com.br/feed/"
         },
         {
+          "name": "CNN Viagem e Gastronomia",
+          "rssUrl": "https://news.google.com/rss/search?q=cnnbrasil.com.br/viagemegastronomia/&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+          "videoYoutubeId": "UCbrVBUVa2bwYRofc-lVeAnA",
+          "filter": " - CNN Brasil"
+        },
+        {
           "name": "PanRotas",
-          "rssUrl": "https://www.panrotas.com.br/feed"
+          "rssUrl": "https://news.google.com/rss/search?q=panrotas.com.br&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+          "filter": " - Panrotas"
         },
         {
           "name": "Prefiro Viajar",
           "rssUrl": "https://prefiroviajar.com.br/feed"
-        },
-        {
-          "name": "CNN Viagem e Gastronomia",
-          "videoYoutubeId": "UCbrVBUVa2bwYRofc-lVeAnA"
         },
         {
           "name": "Rolê Família",
@@ -1786,7 +1873,7 @@
     {
       "name": "Games",
       "name_translated": "Jogos",
-      "name_seo": "Jogos - Buscador de Games e Tendências",
+      "name_seo": "Jogos — Buscador de Games e Tendências",
       "name_trends": "Tá todo mundo jogando",
       "active": true,
       "description": "Pesquise jogos nas plataformas: Steam, PlayStation, Xbox, Nintendo, Nuuvem, Epic e mais.",
@@ -1810,14 +1897,6 @@
           "action": "https://www.nintendo.com/pt-br/search/#q="
         },
         {
-          "name": "Twitch",
-          "action": "https://www.twitch.tv/search?term="
-        },
-        {
-          "name": "Kick",
-          "action": "https://kick.com/search?query="
-        },
-        {
           "name": "Nuuvem",
           "action": "https://www.nuuvem.com/br-pt/catalog/page/1/search/",
           "videoYoutubeId": "UCxC9DfYjRlUr5BksdR-sK-g"
@@ -1825,6 +1904,14 @@
         {
           "name": "Microsoft Store",
           "action": "https://apps.microsoft.com/search?hl=pt-br&gl=BR&department=Games&query="
+        },
+        {
+          "name": "Twitch",
+          "action": "https://www.twitch.tv/search?term="
+        },
+        {
+          "name": "Kick",
+          "action": "https://kick.com/search?query="
         },
         {
           "name": "GOG",
@@ -1891,6 +1978,18 @@
         {
           "name": "CTUP",
           "videoYoutubeId": "UCzw9z_A3q-71oXbSp5CQeHQ"
+        },
+        {
+          "name": "Jovem Nerd",
+          "rssUrl": "https://api.jovemnerd.com.br/feed/"
+        },
+        {
+          "name": "GameVicio",
+          "rssUrl": "https://www.gamevicio.com/feed/"
+        },
+        {
+          "name": "Flow Games",
+          "rssUrl": "https://flowgames.gg/feed"
         }
       ]
     },
@@ -2018,6 +2117,18 @@
         {
           "name": "Conquer Business School",
           "videoYoutubeId": "UCRs-d5Obk9UG0_fV1d8uhQg"
+        },
+        {
+          "name": "Você RH",
+          "rssUrl": "https://vocerh.abril.com.br/ultimas-noticias/rss"
+        },
+        {
+          "name": "RH Portal",
+          "rssUrl": "https://rhportal.com.br/feed/"
+        },
+        {
+          "name": "Toda Carreira",
+          "rssUrl": "https://www.todacarreira.com/rss/"
         }
       ]
     },
@@ -2592,6 +2703,58 @@
       ]
     },
     {
+      "name": "Health",
+      "name_translated": "Saúde",
+      "name_seo": "Saúde — Notícias sobre Saúde e Medicina",
+      "description": "",
+      "active": true,
+      "data": [
+        {
+          "name": "Google",
+          "action": "https://www.google.com/search?udm=36&q="
+        },
+        {
+          "name": "Veja Saúde",
+          "rssUrl": "https://saude.abril.com.br/feed/"
+        },
+        {
+          "name": "Drauzio Varella",
+          "rssUrl": "https://drauziovarella.uol.com.br/feed",
+          "videoYoutubeId": "UC9zqTTVeClpqMQ5CLuJdWtw"
+        },
+        {
+          "name": "UOL VivaBem",
+          "rssUrl": "https://news.google.com/rss/search?q=uol.com.br/vivabem&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+          "filter": " - UOL"
+        },
+        {
+          "name": "Tua Saúde",
+          "rssUrl": "https://www.tuasaude.com/feed/"
+        },
+        {
+          "name": "Vitat",
+          "rssUrl": "https://vitat.com.br/feed"
+        },
+        {
+          "name": "Minha Vida",
+          "rssUrl": "https://news.google.com/rss/search?q=minhavida.com.br&when:72h&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+          "filter": " - Minha Vida Saúde"
+        },
+        {
+          "name": "Fitness Brasil",
+          "rssUrl": "https://www.fitnessbrasil.com.br/feed/"
+        },
+        {
+          "name": "Ministério da Saúde",
+          "videoYoutubeId": "UC12zKGLhMhDeDidoctM6BrA"
+        },
+        {
+          "name": "Leandro Twin",
+          "videoYoutubeId": "UCPlemwX82_QEWRDC6yYnOCg"
+        }
+      ]
+    },
+    {
       "name": "Fact-Check",
       "name_translated": "Checagem",
       "name_seo": "Checagem — Verificação de fatos e fake news",
@@ -2608,13 +2771,13 @@
           "rssUrl": "https://pox.globo.com/rss/g1/fato-ou-fake/"
         },
         {
-          "name": "Aos Fatos",
-          "rssUrl": "https://aosfatos.org/noticias/feed/"
-        },
-
-        {
           "name": "Estadão Verifica",
           "rssUrl": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/estadao-verifica/?body=%7B%22layout%22:%22google-news%22%7D"
+        },
+        {
+          "name": "Aos Fatos",
+          "rssUrl": "https://news.google.com/rss/search?q=aosfatos.org&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+          "filter": " - Aos Fatos"
         },
         {
           "name": "Boatos.org",
@@ -2623,133 +2786,6 @@
         {
           "name": "E-farsas",
           "rssUrl": "https://www.e-farsas.com/feed/"
-        }
-      ]
-    },
-    {
-      "name": "Social",
-      "name_translated": "Social",
-      "name_seo": "Social — Buscador e Tendências em Redes Sociais",
-      "name_trends": "Últimas tendências",
-      "name_stories": "Tá todo mundo falando",
-      "active": true,
-      "description": "Busque em todas as redes sociais: X, TikTok, Instagram, YouTube, Facebook, Reddit, Threads e mais. Encontre tendências hoje.",
-      "data": [
-        {
-          "name": "X",
-          "action": "https://x.com/search?src=typed_query&q="
-        },
-        {
-          "name": "Instagram",
-          "action": "https://www.instagram.com/explore/search/keyword/?q="
-        },
-        {
-          "name": "YouTube",
-          "action": "https://www.youtube.com/results?search_query="
-        },
-        {
-          "name": "TikTok",
-          "action": "https://www.tiktok.com/search?q="
-        },
-        {
-          "name": "Facebook",
-          "action": "https://www.facebook.com/public?query="
-        },
-        {
-          "name": "Reddit",
-          "action": "https://www.reddit.com/search?q="
-        },
-        {
-          "name": "LinkedIn",
-          "action": "https://www.linkedin.com/search/results/index/?keywords="
-        },
-        {
-          "name": "Kwai",
-          "action": "https://www.kwai.com/discover/"
-        },
-        {
-          "name": "Threads",
-          "action": "https://www.threads.net/search/?q="
-        },
-        {
-          "name": "Bluesky",
-          "action": "https://bsky.app/search?q="
-        },
-        {
-          "name": "Medium",
-          "action": "https://medium.com/search?q="
-        },
-        {
-          "name": "Discord",
-          "action": "https://discord.com/guild-discovery?query="
-        },
-        {
-          "name": "Snapchat",
-          "action": "https://www.snapchat.com/explore/"
-        },
-        {
-          "name": "Tumblr",
-          "action": "https://www.tumblr.com/search/"
-        },
-        {
-          "name": "Quora",
-          "action": "https://quora.com/search?q="
-        },
-        {
-          "name": "Mastodon",
-          "action": "https://mastodon.social/search?q="
-        },
-        {
-          "name": "Meetup",
-          "action": "https://www.meetup.com/find/?keywords="
-        },
-        {
-          "name": "Substack",
-          "action": "https://substack.com/search/"
-        },
-        {
-          "name": "Wattpad",
-          "action": "https://www.wattpad.com/search/"
-        },
-        {
-          "videoYoutubeId": "UChmOR1T5ZNnbRUba3lHRTOg",
-          "name": "Republica Coisa de Nerd"
-        },
-        {
-          "videoYoutubeId": "UCr3dtVIm3nL7I-Yjn2PxxIQ",
-          "name": "Leon e Nilce"
-        },
-        {
-          "videoYoutubeId": "UCXWilBOsa-Dm9BJYAJ3TzoQ",
-          "name": "arvro"
-        },
-        {
-          "videoYoutubeId": "UCEPRQVF6hxGGM9gi1ELaWHg",
-          "name": "tv globo"
-        },
-        {
-          "videoYoutubeId": "UCR3TOnFWDeAlT-Ho6LueDmg",
-          "name": "sbt"
-        },
-        {
-          "videoYoutubeId": "UCu_a6PAzp30Bn2mM-Ll09LA",
-          "name": "Record"
-        },
-        {
-          "videoYoutubeId": "UCH2VZQBLFTOp6I_qgnBJCuQ",
-          "name": "nostalgia"
-        },
-        {
-          "videoYoutubeId": "UCV306eHqgo0LvBf3Mh36AHg",
-          "name": "felipe neto"
-        },
-        {
-          "videoYoutubeId": "UCj0O6W8yDuLg3iraAXKgCrQ",
-          "name": "voce sabia"
-        },
-        {
-          "videoYoutubeId": "UCIJwKI84CglciGM9aC0xcPQ",
-          "name": "meio e mensagem"
         }
       ]
     },
@@ -2927,7 +2963,7 @@
           "videoYoutubeId": "UCTspylBf8iNobZHgwUD4PXA"
         },
         {
-          "name": "Microsoft Brasil1",
+          "name": "Microsoft Brasil",
           "videoYoutubeId": "UCom6JiKVw8e_KWHTw0JraDw"
         },
         {
@@ -2941,7 +2977,6 @@
       "name_translated": "Aplicativos",
       "name_seo": "Aplicativos — Buscador de Apps e Tendências",
       "name_trends": "Aplicativos populares",
-      "name_stories": "Novidades em tecnologia",
       "active": true,
       "description": "Pesquise aplicativos e extensões: Google Play, App Store, Microsoft Store, Chrome Web Store, e mais.",
       "data": [
@@ -3072,7 +3107,7 @@
       "name_translated": "IA",
       "name_seo": "IA — Buscador em Inteligência Artificial",
       "active": true,
-      "description": "Busque em várias IAs ao mesmo tempo: ChatGPT, Gemini, Copilot,Claude, Grok, DeepSeek e mais. Veja tendências de buscas em alta.",
+      "description": "Busque em várias IAs ao mesmo tempo: ChatGPT, Gemini, Copilot, Claude, Grok, DeepSeek e mais. Veja tendências de buscas em alta.",
       "data": [
         {
           "name": "ChatGPT",
@@ -3141,8 +3176,96 @@
       ]
     },
     {
+      "name": "Social",
+      "name_translated": "Social",
+      "name_seo": "Social — Buscador em Redes Sociais e Tendências",
+      "name_trends": "Últimas tendências",
+      "name_stories": "Tá todo mundo falando",
+      "active": true,
+      "description": "Busque em todas as redes sociais: X, TikTok, Instagram, YouTube, Facebook, Reddit, Threads e mais. Encontre tendências hoje.",
+      "data": [
+        {
+          "name": "X",
+          "action": "https://x.com/search?src=typed_query&q="
+        },
+        {
+          "name": "Reddit",
+          "action": "https://www.reddit.com/search?q="
+        },
+        {
+          "name": "Instagram",
+          "action": "https://www.instagram.com/explore/search/keyword/?q="
+        },
+        {
+          "name": "YouTube",
+          "action": "https://www.youtube.com/results?search_query="
+        },
+        {
+          "name": "TikTok",
+          "action": "https://www.tiktok.com/search?q="
+        },
+        {
+          "name": "Facebook",
+          "action": "https://www.facebook.com/public?query="
+        },
+        {
+          "name": "LinkedIn",
+          "action": "https://www.linkedin.com/search/results/index/?keywords="
+        },
+        {
+          "name": "Kwai",
+          "action": "https://www.kwai.com/discover/"
+        },
+        {
+          "name": "Threads",
+          "action": "https://www.threads.net/search/?q="
+        },
+        {
+          "name": "Bluesky",
+          "action": "https://bsky.app/search?q="
+        },
+        {
+          "name": "Medium",
+          "action": "https://medium.com/search?q="
+        },
+        {
+          "name": "Discord",
+          "action": "https://discord.com/guild-discovery?query="
+        },
+        {
+          "name": "Snapchat",
+          "action": "https://www.snapchat.com/explore/"
+        },
+        {
+          "name": "Tumblr",
+          "action": "https://www.tumblr.com/search/"
+        },
+        {
+          "name": "Quora",
+          "action": "https://quora.com/search?q="
+        },
+        {
+          "name": "Mastodon",
+          "action": "https://mastodon.social/search?q="
+        },
+        {
+          "name": "Meetup",
+          "action": "https://www.meetup.com/find/?keywords="
+        },
+        {
+          "name": "Substack",
+          "action": "https://substack.com/search/"
+        },
+        {
+          "name": "Wattpad",
+          "action": "https://www.wattpad.com/search/"
+        }
+      ]
+    },
+    {
       "name": "Torrent",
       "name_seo": "Torrent — Buscador de Torrents",
+      "description": "Busque arquivos e conteúdos via protocolo BitTorrent em indexadores populares como 1337x, YTS, EZTV, Project Gutenberg e mais.",
       "active": true,
       "data": [
         {

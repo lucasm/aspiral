@@ -89,10 +89,7 @@ export default function CardsFeat() {
   return (
     <div className={Style.container}>
       <h2>Search on your terms</h2>
-      <p>
-        Explore trusted sources, stay in control of how you search, and make
-        informed choices.
-      </p>
+      <p>Explore trusted sources and make informed choices.</p>
 
       <ul className={Style.card}>
         {features.map((feature) => (

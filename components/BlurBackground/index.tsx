@@ -30,12 +30,13 @@ const BlurBackground = ({ category }: Readonly<Props>) => {
       break
     case 'Culture':
     case 'Music':
-    case 'Image':
     case 'Videos':
     case 'Games':
+    case 'Books':
       background = 'bg-[var(--color-purple)]'
       break
     case 'Celebrity':
+    case 'Design':
       background = 'bg-[var(--color-pink)]'
       break
     case 'Shopping':
@@ -60,7 +61,7 @@ const BlurBackground = ({ category }: Readonly<Props>) => {
       className={`
         fixed -top-4 left-1/2 -translate-x-1/2 -z-10
 
-        w-[90%] h-[60%] rounded-full blur-xl md:blur-2xl opacity-90
+        w-[90%] h-[50%] rounded-full blur-xl md:blur-2xl opacity-90
 
         ${background}
         `}></div>

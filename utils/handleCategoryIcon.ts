@@ -1,35 +1,36 @@
-import type { ComponentType } from 'react'
 import {
-  AtSign,
-  SquarePlay,
-  Globe,
-  Handbag,
-  Music,
-  Image,
-  type LucideIcon,
-  GraduationCap,
-  ChartNoAxesCombined,
-  Landmark,
-  Package,
   ArrowDownToLine,
-  Gamepad2,
-  Briefcase,
-  Code,
-  MapPin,
-  Hexagon,
-  Rss,
   Astroid,
-  SquareDashed,
-  Trophy,
-  Star,
-  Heart,
-  Martini,
-  Cpu,
   Atom,
-  Asterisk,
+  AtSign,
+  Book,
+  Briefcase,
+  ChartNoAxesCombined,
   CircleCheckBig,
+  CodeXml,
+  Cpu,
+  Gamepad2,
+  Globe,
+  GraduationCap,
+  Handbag,
+  Heart,
+  Hexagon,
+  Image,
+  Landmark,
+  MapPin,
+  Martini,
+  Music,
+  Package,
   Rocket,
+  Rss,
+  Search,
+  SquareDashed,
+  SquarePlay,
+  Star,
+  Trophy,
+  type LucideIcon,
 } from 'lucide-react'
+import type { ComponentType } from 'react'
 
 type CategoryIconComponent = ComponentType<any> | LucideIcon
 
@@ -38,12 +39,12 @@ export const getCategoryIcon = (
 ): CategoryIconComponent => {
   switch (categoryName) {
     case 'Home':
-      return Asterisk
+      return Search
     case 'AI':
       return Astroid
     case 'Web':
       return Globe
-    case 'Image':
+    case 'Design':
       return Image
     case 'Videos':
       return SquarePlay
@@ -62,7 +63,7 @@ export const getCategoryIcon = (
     case 'Job':
       return Briefcase
     case 'Code':
-      return Code
+      return CodeXml
     case 'Legal':
       return Landmark
     case 'Apps':
@@ -91,6 +92,8 @@ export const getCategoryIcon = (
       return CircleCheckBig
     case 'Startups':
       return Rocket
+    case 'Books':
+      return Book
     default:
       return SquareDashed
   }

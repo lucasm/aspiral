@@ -17,9 +17,10 @@
 }
 
 .container h1 {
-  font-size: 7rem;
-  font-weight: 400;
-  letter-spacing: -0.35vw;
+  letter-spacing: -0.25rem;
+  /* font-family: IBM Plex Sans; */
+  font-size: 4rem;
+  font-weight: 600;
   line-height: initial;
   color: var(--color-text-black);
 }
@@ -88,8 +89,7 @@
   }
   .container h1 {
     font-size: 8vw;
-    font-weight: 400;
-    letter-spacing: -0.05rem;
+    letter-spacing: -0.15rem;
   }
 
   .title {

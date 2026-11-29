@@ -11,7 +11,7 @@
   --color-orange: #ff9d64;
   --color-green: #7dffad;
   --color-blue: #64b9ff;
-  --color-blueocean: #15ccff;
+  --color-blueocean: #15ffeb;
   --color-cyan: #1de8ff;
   --color-purple: #dba2ff;
   --color-pink: #ffaae8;
@@ -69,7 +69,7 @@ html[data-theme='dark'] {
   --color-orange: #d98352;
   --color-green: #69c88b;
   --color-blue: #579bd0;
-  --color-blueocean: #179dbb;
+  --color-blueocean: #1fa69b;
   --color-cyan: #1aaebc;
   --color-purple: #ae82c9;
   --color-pink: #c97eaf;
@@ -90,7 +90,7 @@ html[data-theme='dark'] {
     --color-orange: #d98352;
     --color-green: #69c88b;
     --color-blue: #579bd0;
-    --color-blueocean: #179dbb;
+    --color-blueocean: #1fa69b;
     --color-cyan: #1aaebc;
     --color-purple: #ae82c9;
     --color-pink: #c97eaf;

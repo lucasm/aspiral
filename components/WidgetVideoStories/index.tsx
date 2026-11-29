@@ -1,14 +1,14 @@
 'use client'
 
-import { useEffect, useState, useCallback, useRef, useMemo } from 'react'
-import { Swiper, SwiperSlide } from 'swiper/react'
-import { Pagination } from 'swiper/modules'
-import type { Swiper as SwiperInstance } from 'swiper'
+import type { ISearchCategory } from '@/interfaces/search'
 import { ChevronLeft, ChevronRight, Play, TriangleAlert, X } from 'lucide-react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import type { Swiper as SwiperInstance } from 'swiper'
 import 'swiper/css'
 import 'swiper/css/pagination'
+import { Pagination } from 'swiper/modules'
+import { Swiper, SwiperSlide } from 'swiper/react'
 import styles from './WidgetVideoStories.module.css'
-import type { ISearchCategory } from '@/interfaces/search'
 
 interface VideoItem {
   author: string
@@ -197,9 +197,9 @@ const WidgetVideoStories = ({ locale, category }: Readonly<Props>) => {
           spaceBetween={12}
           slidesPerView={1.2}
           breakpoints={{
-            280: { slidesPerView: 2.5, spaceBetween: 12 },
-            768: { slidesPerView: 3.5, spaceBetween: 14 },
-            1200: { slidesPerView: 4.5, spaceBetween: 16 },
+            280: { slidesPerView: 2.75, spaceBetween: 12 },
+            768: { slidesPerView: 4.5, spaceBetween: 14 },
+            1200: { slidesPerView: 5.5, spaceBetween: 16 },
           }}
           pagination={{ clickable: true }}
           className={styles.swiperContainer}>

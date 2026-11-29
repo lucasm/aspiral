@@ -59,7 +59,9 @@ const Footer = () => {
               .
             </p>
           </li>
+        </ul>
 
+        <ul>
           <li>
             <Link
               href="https://x.com/aspiralapp"

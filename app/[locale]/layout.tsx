@@ -18,7 +18,7 @@ const fontFamily = Plus_Jakarta_Sans({
 
 const ibmPlexSans = IBM_Plex_Sans({
   subsets: ['latin'],
-  weight: ['500'],
+  weight: ['400'],
   variable: '--font-ibm-plex-sans',
 })
 
@@ -56,14 +56,14 @@ export async function generateMetadata({
     ],
     icons: {
       icon: [
-        '/favicon.ico?v=3',
-        '/icon-192x192.png?v=3',
-        '/icon-512x512.png?v=3',
-        'icon.svg?v=3',
+        '/favicon.ico?v=4',
+        '/icon-192x192.png?v=4',
+        '/icon-512x512.png?v=4',
+        'icon.svg?v=4',
       ],
-      apple: '/apple-touch-icon.png?v=3',
+      apple: '/apple-touch-icon.png?v=4',
     },
-    manifest: '/manifest.webmanifest?v=3',
+    manifest: '/manifest.webmanifest?v=4',
     applicationName: 'Aspiral',
     //   viewport: 'width=device-width, initial-scale=1, maximum-scale=1',
     metadataBase: new URL('https://aspiral.app'),

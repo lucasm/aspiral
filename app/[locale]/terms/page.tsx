@@ -4,8 +4,9 @@ import WebsiteLayout from '@/layouts/WebsiteLayout'
 import Style from '@/layouts/WebsiteLayout/WebsiteLayout.module.css'
 
 export const metadata = {
-  title: 'Terms of Service',
-  description: 'See how to use Aspiral and respect the rules for the common good.',
+  title: 'Terms of Use',
+  description:
+    'See how to use Aspiral and respect the rules for the common good.',
 }
 
 export default function PageTerms() {
@@ -35,7 +36,7 @@ export default function PageTerms() {
             <p>
               By accessing or using the services available at the internet
               domain https://aspiral.app (&quot;Aspiral&quot;), you agree to be
-              bound by these Terms of Service and acknowledge that you are
+              bound by these Terms of Use and acknowledge that you are
               responsible for complying with all applicable laws and regulations
               of Brazil, as well as any local laws relevant to your
               jurisdiction. If you do not agree with any part of these terms,
@@ -93,15 +94,15 @@ export default function PageTerms() {
 
             <h2>4. Limitations</h2>
             <p>
-              In no event shall Aspiral or its partners be liable for any damages
-              (including, without limitation, damages for loss of data or
-              profit, or due to business interruption) arising out of the use or
-              inability to use the materials on Aspiral&apos;s website, even if
-              Aspiral or an Aspiral authorized representative has been notified
-              orally or in writing of the possibility of such damage. Because
-              some jurisdictions do not allow limitations on implied warranties,
-              or limitations of liability for consequential or incidental
-              damages, these limitations may not apply to you.
+              In no event shall Aspiral or its partners be liable for any
+              damages (including, without limitation, damages for loss of data
+              or profit, or due to business interruption) arising out of the use
+              or inability to use the materials on Aspiral&apos;s website, even
+              if Aspiral or an Aspiral authorized representative has been
+              notified orally or in writing of the possibility of such damage.
+              Because some jurisdictions do not allow limitations on implied
+              warranties, or limitations of liability for consequential or
+              incidental damages, these limitations may not apply to you.
             </p>
 
             <h2>5. Accuracy of Materials</h2>
@@ -109,8 +110,8 @@ export default function PageTerms() {
               The materials appearing on Aspiral&apos;s service could include
               technical, typographical, or photographic errors. Aspiral does not
               warrant that any of the materials on its service are accurate,
-              complete or current. Aspiral may make changes to these materials at
-              any time without notice. However Aspiral does not make any
+              complete or current. Aspiral may make changes to these materials
+              at any time without notice. However Aspiral does not make any
               commitment keep the materials updated.
             </p>
 
@@ -119,16 +120,16 @@ export default function PageTerms() {
               Aspiral has not reviewed all of the services linked and is not
               responsible for the contents of any third-party services. The
               inclusion of any external link or data from third-party APIs does
-              not imply endorsement by Aspiral. Use of any such linked service is
-              at the user&apos;s own convenience and risk.
+              not imply endorsement by Aspiral. Use of any such linked service
+              is at the user&apos;s own convenience and risk.
             </p>
 
             <h2>7. Modifications</h2>
             <p>
-              Aspiral may revise these terms of service at any time without
-              notice. By using Aspiral, you are agreeing to be bound by the then
-              current version of these terms of service. You might receive an
-              alert on the Aspiral services informing you of significant changes.
+              Aspiral may revise these terms of use at any time without notice.
+              By using Aspiral, you are agreeing to be bound by the then current
+              version of these terms of use. You might receive an alert on the
+              Aspiral services informing you of significant changes.
             </p>
 
             <h2>8. Governing Law</h2>
@@ -158,7 +159,9 @@ export default function PageTerms() {
             </p>
 
             <h2>10. Contact</h2>
-            <p>If you have any questions, send an email to legal@aspiral.app.</p>
+            <p>
+              If you have any questions, send an email to legal@aspiral.app.
+            </p>
 
             <p>Updated and Effective as of November 21, 2026.</p>
           </article>

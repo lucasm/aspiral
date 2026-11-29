@@ -43,7 +43,7 @@
     "copyright": "Aspiral is an open source project with collaborative curation. Trademarks and content belong to their respective owners. Created by",
     "about": "About",
     "privacy": "Privacy Policy",
-    "terms": "Terms of Service",
+    "terms": "Terms of Use",
     "donate": "Donate",
     "accept": "Accept",
     "reject": "Decline",
@@ -54,7 +54,7 @@
     "search": "Search",
     "clear": "Clear",
     "powered": "Powered by",
-    "settings": "Settings",
+    "settings": "Myset",
     "theme": "Theme",
     "language": "Language",
     "contribute": "Contribute",
@@ -75,7 +75,7 @@
   "categories": [
     {
       "name": "Home",
-      "name_translated": "For you",
+      "name_translated": "Search",
       "active": true,
       "data": [
         {
@@ -756,8 +756,7 @@
       ]
     },
     {
-      "name": "Image",
-      "name_translated": "Design",
+      "name": "Design",
       "active": true,
       "description": "Search images on Pinterest, Unsplash, GIPHY, Flickr, Pexels, and more.",
       "data": [
@@ -836,11 +835,13 @@
       "data": [
         {
           "name": "Spotify",
-          "action": "https://open.spotify.com/search/"
+          "action": "https://open.spotify.com/search/",
+          "videoYoutubeId": "UCRMqQWxCWE0VMvtUElm-rEA"
         },
         {
           "name": "Apple Music",
-          "action": "https://music.apple.com/search?term="
+          "action": "https://music.apple.com/search?term=",
+          "videoYoutubeId": "UCBv7HEHuVlNAELGi5XJd85Q"
         },
         {
           "name": "SoundCloud",
@@ -852,11 +853,13 @@
         },
         {
           "name": "Amazon Music",
-          "action": "https://music.amazon.com/search/"
+          "action": "https://music.amazon.com/search/",
+          "videoYoutubeId": "UCPqftlDSXpl3V4u044KT88w"
         },
         {
           "name": "Deezer",
-          "action": "https://www.deezer.com/search/"
+          "action": "https://www.deezer.com/search/",
+          "videoYoutubeId": "UCwaAZDbtjUxxo_38V_dG7Bg"
         },
         {
           "name": "TIDAL",
@@ -888,7 +891,8 @@
         },
         {
           "name": "Genius",
-          "action": "https://genius.com/search?q="
+          "action": "https://genius.com/search?q=",
+          "videoYoutubeId": "UCyFZMEnm1il5Wv3a6tPscbA"
         },
         {
           "name": "Musixmatch",
@@ -911,24 +915,8 @@
           "videoYoutubeId": "UC7kI8WjpCfFoMSNDuRh_4lA"
         },
         {
-          "name": "nprmusic",
+          "name": "npr music",
           "videoYoutubeId": "UC4eYXhJI4-7wSWc8UNRwD4A"
-        },
-        {
-          "name": "Spotify",
-          "videoYoutubeId": "UCRMqQWxCWE0VMvtUElm-rEA"
-        },
-        {
-          "name": "AppleMusic",
-          "videoYoutubeId": "UCBv7HEHuVlNAELGi5XJd85Q"
-        },
-        {
-          "name": "deezerglobal",
-          "videoYoutubeId": "UCwaAZDbtjUxxo_38V_dG7Bg"
-        },
-        {
-          "name": "amazonmusic",
-          "videoYoutubeId": "UCPqftlDSXpl3V4u044KT88w"
         },
         {
           "name": "rollingstone",
@@ -937,10 +925,6 @@
         {
           "name": "BBCMusic",
           "videoYoutubeId": "UCZtDUmC3W7j25XHZWFT_XgQ"
-        },
-        {
-          "name": "genius",
-          "videoYoutubeId": "UCyFZMEnm1il5Wv3a6tPscbA"
         },
         {
           "name": "altpress",
@@ -959,7 +943,7 @@
           "videoYoutubeId": "UCYw-R4_yue3aGJu1xDO6cog"
         },
         {
-          "name": "1027KIISFM",
+          "name": "1027 KIIS FM",
           "videoYoutubeId": "UC4-76M8LX89Notl9sRCD6Zg"
         },
         {
@@ -1639,89 +1623,8 @@
       ]
     },
     {
-      "name": "Torrent",
-      "active": true,
-      "data": [
-        {
-          "name": "The Pirate Bay",
-          "action": "https://thepiratebay.org/search.php?q="
-        },
-        {
-          "name": "Torrends",
-          "action": "https://search.torrends.to/"
-        },
-        {
-          "name": "1337x",
-          "action": "https://1337x.to/search/",
-          "additional": "/1/"
-        },
-        {
-          "name": "YTS",
-          "action": "https://yts.mx/browse-movies/"
-        },
-        {
-          "name": "RARBG",
-          "action": "https://rargb.to/search/?search="
-        },
-        {
-          "name": "Project Gutenberg",
-          "action": "https://www.gutenberg.org/ebooks/search/?query="
-        },
-        {
-          "name": "TorrentGalaxy",
-          "action": "https://torrentgalaxy.to/torrents.php?search="
-        },
-        {
-          "name": "EZTV",
-          "action": "https://eztv.re/search/"
-        },
-        {
-          "name": "TorrentDownloads",
-          "action": "https://www.torrentdownloads.pro/search/?search="
-        },
-        {
-          "name": "Torlock",
-          "action": "https://www.torlock.com/all/torrents/"
-        }
-      ]
-    },
-    {
-      "name": "Darknet",
-      "active": true,
-      "description": "Search on the dark web using various onion search engines.",
-      "data": [
-        {
-          "name": "DuckDuckGo",
-          "action": "https://duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion/"
-        },
-        {
-          "name": "Ahmia",
-          "action": "http://juhanurmihxlp77nkq76byazcldy2hlmovfu2epvl5ankdibsot4csyd.onion/search/?q="
-        },
-        {
-          "name": "haystak",
-          "action": "http://haystak5njsmn2hqkewecpaxetahtwhsbsa64jom2k22z5afxhnpxfid.onion/?q="
-        },
-        {
-          "name": "Torch",
-          "action": "http://torchdeedp3i2jigzjdmfpn5ttjhthh5wbmda2rr3jvqjg5p77c54dqd.onion/?q="
-        },
-        {
-          "name": "Onion Engine",
-          "action": "https://onionengine.com/"
-        },
-        {
-          "name": "Deep Search",
-          "action": "http://search7tdrcvri22rieiwgi5g46qnwsesvnubqav2xakhezv4hjzkkad.onion/result.php?url=search7tdrcvri22rieiwgi5g46qnwsesvnubqav2xakhezv4hjzkkad.onion&search="
-        },
-        {
-          "name": "The Hidden Wiki",
-          "action": "http://zqktlwiuavvvqqt4ybvgvi7tyo4hjl5xgfuvpdf6otjiycgwqbym2qad.onion/wiki/index.php?title=Special%3ASearch&search="
-        }
-      ]
-    },
-    {
       "name": "Fact-Check",
+      "name_translated": "Factcheck",
       "active": true,
       "name_trends": "Breaking checks",
       "name_stories": "Verified stories",
@@ -1741,7 +1644,12 @@
         },
         {
           "name": "AFP",
-          "rssUrl": "https://news.google.com/rss/search?q=when:48h+allinurl:factcheck.afp.com&hl=en-US&gl=US&ceid=US:en"
+          "rssUrl": "https://news.google.com/rss/search?q=factcheck.afp.com&hl=en-US&gl=US&ceid=US:en",
+          "filter": "AFP Fact Check"
+        },
+        {
+          "name": "Snopes",
+          "rssUrl": "https://www.snopes.com/feed"
         }
       ]
     },
@@ -1848,7 +1756,7 @@
       "active": true,
       "name_trends": "Latest gaming news",
       "name_stories": "Top stories",
-      "description": "Follow gaming and technology coverage.",
+      "description": "Follow gaming coverage.",
       "data": [
         {
           "name": "IGN",
@@ -1895,6 +1803,7 @@
     },
     {
       "name": "Tech",
+      "name_translated": "Technology",
       "active": true,
       "name_trends": "Latest in tech",
       "name_stories": "Top tech stories",
@@ -1982,17 +1891,13 @@
       "description": "Explore science news and research from NASA, Nature, Science, Scientific American, and more.",
       "data": [
         {
-          "name": "Google News",
-          "action": "https://news.google.com/search?q="
+          "name": "ScienceDaily",
+          "action": "https://www.sciencedaily.com/search/?keyword="
         },
         {
           "name": "NASA",
           "action": "https://www.nasa.gov/search/?q=",
           "videoYoutubeId": "UCLA_DiR1FfKNvjuUpBHmylQ"
-        },
-        {
-          "name": "ScienceDaily",
-          "action": "https://www.sciencedaily.com/search/?keyword="
         },
         {
           "name": "LiveScience",
@@ -2093,10 +1998,6 @@
       "description": "Search celebrity news from People, Variety, Deadline, TMZ, and more.",
       "data": [
         {
-          "name": "Google News",
-          "action": "https://news.google.com/search?q="
-        },
-        {
           "name": "People",
           "action": "https://people.com/search/?q=",
           "rssUrl": "https://news.google.com/rss/search?q=when:48h+site:people.com+celebrity&hl=en-US&gl=US&ceid=US:en"
@@ -2128,6 +2029,88 @@
         {
           "name": "IMDb",
           "action": "https://www.imdb.com/find/?q="
+        }
+      ]
+    },
+    {
+      "name": "Torrent",
+      "active": true,
+      "data": [
+        {
+          "name": "The Pirate Bay",
+          "action": "https://thepiratebay.org/search.php?q="
+        },
+        {
+          "name": "Torrends",
+          "action": "https://search.torrends.to/"
+        },
+        {
+          "name": "1337x",
+          "action": "https://1337x.to/search/",
+          "additional": "/1/"
+        },
+        {
+          "name": "YTS",
+          "action": "https://yts.mx/browse-movies/"
+        },
+        {
+          "name": "RARBG",
+          "action": "https://rargb.to/search/?search="
+        },
+        {
+          "name": "Project Gutenberg",
+          "action": "https://www.gutenberg.org/ebooks/search/?query="
+        },
+        {
+          "name": "TorrentGalaxy",
+          "action": "https://torrentgalaxy.to/torrents.php?search="
+        },
+        {
+          "name": "EZTV",
+          "action": "https://eztv.re/search/"
+        },
+        {
+          "name": "TorrentDownloads",
+          "action": "https://www.torrentdownloads.pro/search/?search="
+        },
+        {
+          "name": "Torlock",
+          "action": "https://www.torlock.com/all/torrents/"
+        }
+      ]
+    },
+    {
+      "name": "Darknet",
+      "active": true,
+      "description": "Search on the dark web using various onion search engines.",
+      "data": [
+        {
+          "name": "DuckDuckGo",
+          "action": "https://duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion/"
+        },
+        {
+          "name": "Ahmia",
+          "action": "http://juhanurmihxlp77nkq76byazcldy2hlmovfu2epvl5ankdibsot4csyd.onion/search/?q="
+        },
+        {
+          "name": "haystak",
+          "action": "http://haystak5njsmn2hqkewecpaxetahtwhsbsa64jom2k22z5afxhnpxfid.onion/?q="
+        },
+        {
+          "name": "Torch",
+          "action": "http://torchdeedp3i2jigzjdmfpn5ttjhthh5wbmda2rr3jvqjg5p77c54dqd.onion/?q="
+        },
+        {
+          "name": "Onion Engine",
+          "action": "https://onionengine.com/"
+        },
+        {
+          "name": "Deep Search",
+          "action": "http://search7tdrcvri22rieiwgi5g46qnwsesvnubqav2xakhezv4hjzkkad.onion/result.php?url=search7tdrcvri22rieiwgi5g46qnwsesvnubqav2xakhezv4hjzkkad.onion&search="
+        },
+        {
+          "name": "The Hidden Wiki",
+          "action": "http://zqktlwiuavvvqqt4ybvgvi7tyo4hjl5xgfuvpdf6otjiycgwqbym2qad.onion/wiki/index.php?title=Special%3ASearch&search="
         }
       ]
     }

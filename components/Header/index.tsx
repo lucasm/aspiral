@@ -5,9 +5,9 @@ import MenuNavigation from '@/components/MenuNavigation'
 import { ISearchCategory } from '@/interfaces/search'
 import { getLocaleData } from '@/utils/getLocaleData'
 
-import Style from './Header.module.css'
 import Button from '../Button'
 import SvgLogo from '../SvgLogo'
+import Style from './Header.module.css'
 
 interface Props {
   locale: string

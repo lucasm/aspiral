@@ -4,6 +4,7 @@ export function normalizeId(value: string): string {
     .toLowerCase()
     .replace('í', 'i')
     .replace('ã', 'a')
+    .replace('â', 'a')
     .replace('á', 'a')
     .replace('ê', 'e')
     .replace('é', 'e')

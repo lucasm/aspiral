@@ -8,7 +8,7 @@ const parser = new Parser({
     item: [['description', 'description']],
   },
 })
-
+const FEED_LIMIT = 5
 const ISO_CHARSET_RE = /charset\s*=\s*iso-8859-1/i
 const XML_ENCODING_RE = /<\?xml[^>]+encoding\s*=\s*["']([^"']+)["']/i
 
@@ -34,12 +34,14 @@ interface IFeedFile {
   name: string
   url?: string
   legacyFeed?: boolean
+  filter?: string
 }
 
 interface ILocaleFeedSource {
   name: string
   rssUrl?: string
   legacyFeed?: boolean
+  filter?: string
 }
 
 interface ILocaleCategory {
@@ -66,8 +68,21 @@ function getCategoryFeeds(
         name: item.name,
         url: item.rssUrl,
         legacyFeed: item.legacyFeed,
+        filter: item.filter,
       })) ?? []
   )
+}
+
+/**
+ * Remove o sufixo especificado em `filter` do final do título, se presente.
+ */
+function applyTitleFilter(title: string, filter?: string): string {
+  if (!filter) return title
+  const trimmedTitle = title.trim()
+  if (trimmedTitle.endsWith(filter)) {
+    return trimmedTitle.slice(0, -filter.length).trim()
+  }
+  return title
 }
 
 interface FeedResponse {
@@ -238,12 +253,14 @@ async function getByCategory(
       ] as unknown as FeedResponse[]
     }
     const ids: string[] = []
+    const filters: Array<string | undefined> = []
     const theFeed: Array<{ title: string | undefined; items: any[] }> = []
 
     // Parse all RSS feeds in parallel, cada um com retry independente
     const feeds = await Promise.all(
       feedArray.map((item: IFeedFile) => {
         ids.push(item.name)
+        filters.push(item.filter)
         return withRetry(() =>
           fetchAndParseFeed(item.url!, item.legacyFeed || false)
         )
@@ -253,7 +270,7 @@ async function getByCategory(
     feeds.forEach((item) => {
       theFeed.push({
         title: item.title,
-        items: item.items.slice(0, 4),
+        items: item.items.slice(0, FEED_LIMIT),
       })
     })
 
@@ -262,6 +279,7 @@ async function getByCategory(
 
     for (let i = 0; i < ids.length; i++) {
       const feedItems: Array<{ title: string; link: string }> = []
+      const currentFilter = filters[i]
 
       for (const item of theFeed[i].items) {
         // Some UOL feeds omit <title> – fall back to plain-text description
@@ -274,7 +292,7 @@ async function getByCategory(
         if (!rawTitle || !link) continue
 
         feedItems.push({
-          title: rawTitle,
+          title: applyTitleFilter(rawTitle, currentFilter),
           link,
         })
       }
@@ -313,13 +331,15 @@ async function getByName(
       ] as unknown as FeedResponse[]
     }
 
-    // Find the feed URL and legacyFeed flag by name
+    // Find the feed URL, legacyFeed flag, and filter by name
     let feedUrl = ''
     let isLegacy = false
+    let titleFilter: string | undefined
     feedArray.forEach((item) => {
       if (item.name === name && item.url && item.url.trim()) {
         feedUrl = item.url
         isLegacy = item.legacyFeed ?? false
+        titleFilter = item.filter
       }
     })
 
@@ -333,7 +353,7 @@ async function getByName(
     const feed = await fetchAndParseFeed(feedUrl, isLegacy)
 
     const result: FeedResponse[] = []
-    feed.items.slice(0, 4).forEach((item) => {
+    feed.items.slice(0, FEED_LIMIT).forEach((item) => {
       // Some UOL feeds omit <title> – fall back to plain-text description
       const rawTitle =
         item.title ||
@@ -343,7 +363,7 @@ async function getByName(
 
       if (rawTitle && link) {
         result.push({
-          title: rawTitle,
+          title: applyTitleFilter(rawTitle, titleFilter),
           link,
         })
       }
