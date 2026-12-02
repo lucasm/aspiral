@@ -2,7 +2,7 @@ import { useTranslations } from 'next-intl'
 
 import Button from '@/components/Button'
 import CardsFeat from '@/components/CardsFeat'
-import SvgLogo from '@/components/SvgLogo'
+import { IconAspiral } from '@/components/Icons'
 import { Link } from '@/i18n/routing'
 import WebsiteLayout from '@/layouts/WebsiteLayout'
 import Style from '@/layouts/WebsiteLayout/WebsiteLayout.module.css'
@@ -22,7 +22,7 @@ export default function PageAbout() {
         <div className={Style.container}>
           <Link href="#features">
             <figure className={Style.icon}>
-              <SvgLogo />
+              <IconAspiral />
             </figure>
           </Link>
           <h1>{t('metadata.title')}</h1>

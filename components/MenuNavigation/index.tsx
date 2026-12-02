@@ -6,8 +6,8 @@ import { useEffect, useRef, useState } from 'react'
 
 import { Link } from '@/i18n/routing'
 import { ISearchCategory } from '@/interfaces/search'
-import { normalizeId } from '@/utils/formats'
-import { getCategoryIcon } from '@/utils/handleCategoryIcon'
+import { getCategoryIcon } from '@/utils/getCategoryIcon'
+import { normalizeId } from '@/utils/normalizeId'
 
 import MenuMaxPanel from '../MenuMaxPanel'
 import MenuTapMobile from '../MenuTapMobile'
@@ -24,9 +24,9 @@ const menuCategories = [
   { name: 'Sport' },
   {
     name: 'Culture',
-    children: ['Videos', 'Music', 'Games', 'Books', 'Art'],
+    children: ['Videos', 'Music', 'Games', 'Books', 'Art', 'Celebrity'],
   },
-  { name: 'Celebrity' },
+  //   { name: 'Celebrity' },
   { name: 'Science', children: ['Health'] },
   { name: 'Shopping' },
   { name: 'Local' },

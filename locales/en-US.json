@@ -405,11 +405,16 @@
         },
         {
           "name": "CNN",
-          "action": "https://edition.cnn.com/search?q="
+          "action": "https://edition.cnn.com/search?q=",
+          "videoYoutubeId": "UCupvZG-5ko_eiXAupbDfxWw",
+          "rssUrl": "https://news.google.com/rss/search?q=cnn.com&hl=en-US&gl=US&ceid=US:en",
+          "filter": "- CNN"
         },
         {
-          "name": "NY Times",
-          "action": "https://www.nytimes.com/search?query="
+          "name": "The New York Times",
+          "action": "https://www.nytimes.com/search?query=",
+          "videoYoutubeId": "UCqnbDFdCpuN8CMEg0VuEBqA",
+          "rssUrl": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
         },
         {
           "name": "BBC",
@@ -447,10 +452,6 @@
         {
           "name": "Economist",
           "action": "https://www.economist.com/search?q="
-        },
-        {
-          "name": "Guardian",
-          "action": "https://www.google.co.uk/search?as_sitesearch=www.theguardian.com&q="
         },
         {
           "name": "Fox",
@@ -496,15 +497,6 @@
           "action": "https://flipboard.com/search/"
         },
         {
-          "name": "CNN",
-          "videoYoutubeId": "UCupvZG-5ko_eiXAupbDfxWw",
-          "rssUrl": "https://news.google.com/rss/search?q=when:1d+allinurl:cnn.com&hl=en-US&gl=US&ceid=US:en"
-        },
-        {
-          "name": "nytimes",
-          "videoYoutubeId": "UCqnbDFdCpuN8CMEg0VuEBqA"
-        },
-        {
           "name": "BBCWorldService",
           "videoYoutubeId": "UCQXHTFnQYFTqN0MqmNh9EIA"
         },
@@ -530,10 +522,6 @@
           "name": "Vox",
           "videoYoutubeId": "UCLXo7UDZvByw2ixzpQCufnA",
           "rssUrl": "https://www.vox.com/rss/index.xml"
-        },
-        {
-          "name": "theGuardian",
-          "videoYoutubeId": "UCHpw8xwDNhU9gdohEcJu4aA"
         },
         {
           "name": "markets",
@@ -568,15 +556,8 @@
           "videoYoutubeId": "UC8p1vwvWtl6T73JiExfWs1g"
         },
         {
-          "name": "WashingtonPost",
-          "videoYoutubeId": "UCHd62-u_v4DvJ8TCFtpi4GA"
-        },
-        {
-          "name": "The New York Times",
-          "rssUrl": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-        },
-        {
           "name": "The Washington Post",
+          "videoYoutubeId": "UCHd62-u_v4DvJ8TCFtpi4GA",
           "rssUrl": "https://feeds.washingtonpost.com/rss/world"
         },
         {
@@ -585,7 +566,9 @@
         },
         {
           "name": "The Guardian",
-          "rssUrl": "https://www.theguardian.com/international/rss"
+          "action": "https://www.google.co.uk/search?as_sitesearch=www.theguardian.com&q=",
+          "rssUrl": "https://www.theguardian.com/international/rss",
+          "videoYoutubeId": "UCHpw8xwDNhU9gdohEcJu4aA"
         },
         {
           "name": "Politico",
@@ -618,18 +601,6 @@
         {
           "name": "The Atlantic",
           "rssUrl": "https://www.theatlantic.com/feed/channel/culture/"
-        },
-        {
-          "name": "BBC Verify",
-          "rssUrl": "https://feeds.bbci.co.uk/news/bbcverify/rss.xml"
-        },
-        {
-          "name": "FactCheck",
-          "rssUrl": "https://www.factcheck.org/feed/"
-        },
-        {
-          "name": "PolitiFact",
-          "rssUrl": "https://www.politifact.com/rss/factchecks/"
         }
       ]
     },
@@ -1645,7 +1616,7 @@
         {
           "name": "AFP",
           "rssUrl": "https://news.google.com/rss/search?q=factcheck.afp.com&hl=en-US&gl=US&ceid=US:en",
-          "filter": "AFP Fact Check"
+          "filter": "- AFP Fact Check"
         },
         {
           "name": "Snopes",

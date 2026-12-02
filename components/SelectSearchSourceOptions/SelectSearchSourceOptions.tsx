@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 
 import Select from '@/components/Select'
 import { useSearch } from '@/contexts/SearchContext'
-import { normalizeId } from '@/utils/formats'
+import { normalizeId } from '@/utils/normalizeId'
 
 import Style from './SelectSearchSourceOptions.module.css'
 

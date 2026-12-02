@@ -1,7 +1,7 @@
-import React, { useEffect, ReactNode, useRef, useId } from 'react'
+import React, { ReactNode, useEffect, useId, useRef } from 'react'
 
+import { X } from 'lucide-react'
 import styles from './Modal.module.css'
-import { IconClose } from '../SvgIcons'
 
 interface ModalProps {
   isOpen: boolean
@@ -103,7 +103,7 @@ const Modal = ({
           className={styles['modal-close']}
           onClick={handleClose}
           tabIndex={isOpen ? 0 : -1}>
-          <IconClose />
+          <X />
           Fechar
         </button>
         <div

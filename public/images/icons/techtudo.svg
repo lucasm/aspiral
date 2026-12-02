@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(1.913876,0,0,1.913876,3.187234,-22.086124)">
+        <g transform="matrix(1,0,0,1,-37,0)">
+            <path d="M47.92,11.54L45.12,11.54L45.12,24.82C44.971,26.552 46.268,28.102 48,28.26L50.4,28.26L50.4,25.62L48.9,25.62C48.22,25.62 47.9,25.35 47.9,24.62L47.9,17L50.4,17L50.4,14.18L47.92,14.18L47.92,11.54Z"/>
+        </g>
+        <path d="M2.81,11.54L0,11.54L0,24.82C-0.007,24.907 -0.011,24.994 -0.011,25.081C-0.011,26.733 1.273,28.126 2.92,28.26L5.31,28.26L5.31,25.62L3.8,25.62C3.11,25.62 2.8,25.35 2.8,24.62L2.8,17L5.3,17L5.3,14.18L2.81,14.18L2.81,11.54Z"/>
+    </g>
+</svg>

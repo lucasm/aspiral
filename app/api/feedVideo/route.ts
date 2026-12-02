@@ -36,37 +36,58 @@ interface ILocaleData {
   categories?: ILocaleCategory[]
 }
 
-interface CacheEntry {
-  data: VideoItem[]
-  timestamp: number
-  etag?: string
+interface YouTubeVideoStatisticsResponse {
+  items?: {
+    id: string
+    statistics?: { viewCount?: string }
+  }[]
 }
 
-// In-memory cache per channel (survives across requests in the same process)
-const channelCache = new Map<string, CacheEntry>()
-const CACHE_TTL = 3600000 // 1 hour
+interface YouTubePlaylistResponse {
+  items?: {
+    snippet?: {
+      channelTitle?: string
+      title?: string
+      resourceId?: { videoId?: string }
+      thumbnails?: {
+        maxres?: { url?: string }
+        high?: { url?: string }
+        medium?: { url?: string }
+      }
+    }
+  }[]
+}
+
+const YOUTUBE_CACHE_REVALIDATE_SECONDS = 1800
 
 /**
  * Batch fetch view counts for multiple video IDs in a single API call (1 quota unit total).
  * Returns a map of videoId -> viewCount.
  */
-async function fetchVideoStats(videoIds: string[], apiKey: string): Promise<Map<string, number>> {
+async function fetchVideoStats(
+  videoIds: string[],
+  apiKey: string
+): Promise<Map<string, number>> {
   const stats = new Map<string, number>()
   if (videoIds.length === 0) return stats
 
   const ids = videoIds.join(',')
   const url =
-    `https://www.googleapis.com/youtube/v3/videos` + `?part=statistics&id=${encodeURIComponent(ids)}&key=${encodeURIComponent(apiKey)}`
+    `https://www.googleapis.com/youtube/v3/videos` +
+    `?part=statistics&id=${encodeURIComponent(ids)}&key=${encodeURIComponent(apiKey)}`
 
   try {
     const controller = new AbortController()
     const timeoutId = setTimeout(() => controller.abort(), 8000)
-    const res = await fetch(url, { signal: controller.signal })
+    const res = await fetch(url, {
+      signal: controller.signal,
+      next: { revalidate: YOUTUBE_CACHE_REVALIDATE_SECONDS },
+    })
     clearTimeout(timeoutId)
 
     if (!res.ok) return stats
 
-    const data = await res.json()
+    const data: YouTubeVideoStatisticsResponse = await res.json()
     for (const item of data.items ?? []) {
       const views = parseInt(item.statistics?.viewCount ?? '0', 10)
       stats.set(item.id, views)
@@ -88,57 +109,37 @@ function channelToPlaylistId(channelId: string): string {
 
 /**
  * Fetch the most recent video from a YouTube channel via the Data API v3.
- * Uses ETags for conditional requests to save quota and bandwidth.
+ * The upstream response is cached by Next.js for 30 minutes.
  */
 async function fetchChannelVideos(
   channelId: string,
   channelName: string,
   apiKey: string
 ): Promise<{ videos: VideoItem[]; error?: string }> {
-  const cached = channelCache.get(channelId)
-
-  // Return from cache if still fresh
-  if (cached && Date.now() - cached.timestamp < CACHE_TTL) {
-    return { videos: cached.data }
-  }
-
   const playlistId = channelToPlaylistId(channelId)
   const url =
     `https://www.googleapis.com/youtube/v3/playlistItems` +
     `?part=snippet&maxResults=1&playlistId=${playlistId}&key=${encodeURIComponent(apiKey)}`
 
   try {
-    const headers: HeadersInit = { Accept: 'application/json' }
-
-    // Send stored ETag — if content hasn't changed YouTube returns 304 (costs 0 quota)
-    if (cached?.etag) {
-      headers['If-None-Match'] = cached.etag
-    }
-
     const controller = new AbortController()
     const timeoutId = setTimeout(() => controller.abort(), 8000)
 
-    const res = await fetch(url, { headers, signal: controller.signal })
+    const res = await fetch(url, {
+      signal: controller.signal,
+      next: { revalidate: YOUTUBE_CACHE_REVALIDATE_SECONDS },
+    })
     clearTimeout(timeoutId)
-
-    // 304 Not Modified — our cache is still valid, just refresh the timestamp
-    if (res.status === 304 && cached) {
-      channelCache.set(channelId, { ...cached, timestamp: Date.now() })
-      return { videos: cached.data }
-    }
 
     if (!res.ok) {
       const errBody = await res.text()
       throw new Error(`HTTP ${res.status}: ${errBody.substring(0, 300)}`)
     }
 
-    const data = await res.json()
-    const etag = res.headers.get('ETag') ?? undefined
-    const items: any[] = data.items ?? []
+    const data: YouTubePlaylistResponse = await res.json()
+    const items = data.items ?? []
 
     if (items.length === 0) {
-      // No new videos — fall back to cache if available
-      if (cached) return { videos: cached.data }
       return { videos: [], error: 'No videos found for this channel' }
     }
 
@@ -160,16 +161,13 @@ async function fetchChannelVideos(
       }
     })
 
-    channelCache.set(channelId, { data: videos, timestamp: Date.now(), etag })
     return { videos }
   } catch (error) {
     const message = error instanceof Error ? error.message : 'Unknown error'
-    console.error(`Error fetching channel ${channelName} (${channelId}):`, error)
-
-    // Fall back to stale cache rather than showing nothing
-    if (cached) {
-      return { videos: cached.data, error: `${message} — using cached data` }
-    }
+    console.error(
+      `Error fetching channel ${channelName} (${channelId}):`,
+      error
+    )
 
     return { videos: [], error: message }
   }
@@ -181,7 +179,10 @@ export async function GET(request: NextRequest) {
   const category = searchParams.get('category')
 
   if (!category) {
-    return NextResponse.json({ error: 'Missing required parameter: category' }, { status: 400 })
+    return NextResponse.json(
+      { error: 'Missing required parameter: category' },
+      { status: 400 }
+    )
   }
 
   try {
@@ -238,16 +239,21 @@ export async function GET(request: NextRequest) {
     const statsMap = await fetchVideoStats(videoIds, apiKey)
 
     // Attach rank and sort by it descending
-    const rankedVideos = allVideos.map((v) => ({ ...v, rank: statsMap.get(v.url) ?? 0 })).sort((a, b) => b.rank - a.rank)
+    const rankedVideos = allVideos
+      .map((v) => ({ ...v, rank: statsMap.get(v.url) ?? 0 }))
+      .sort((a, b) => b.rank - a.rank)
 
     const response: VideosResponse = { data: rankedVideos }
     if (errors.length > 0) response.errors = errors
 
     return NextResponse.json(response)
   } catch (error) {
-    console.error('Error in /api/videos:', error)
+    console.error('Error in /api/feedVideo:', error)
     return NextResponse.json(
-      { error: 'Internal server error', message: error instanceof Error ? error.message : 'Unknown error' },
+      {
+        error: 'Internal server error',
+        message: error instanceof Error ? error.message : 'Unknown error',
+      },
       { status: 500 }
     )
   }

@@ -6,7 +6,7 @@ import CardFeed from '@/components/CardFeed/CardFeed'
 import Search from '@/components/Search'
 import WidgetCategories from '@/components/WidgetCategories'
 import WidgetTrends from '@/components/WidgetTrends'
-import WidgetVideoStories from '@/components/WidgetVideoStories'
+import WidgetVideo from '@/components/WidgetVideo'
 import { ISearchCategory } from '@/interfaces/search'
 import AppLayout from '@/layouts/AppLayout'
 import { getLocaleData } from '@/utils/getLocaleData'
@@ -58,18 +58,25 @@ export default async function Page(props: PageProps) {
     notFound()
   }
 
-  const showTrendsFirst = ['home', 'web', 'ai', 'academic', 'social'].includes(
-    selectedCategory.name.toLowerCase()
-  )
+  const showTrendsFirst = [
+    'home',
+    'web',
+    'ai',
+    'academic',
+    'social',
+    'job',
+  ].includes(selectedCategory.name.toLowerCase())
 
   return (
     <AppLayout locale={params.locale} category={selectedCategory}>
       <Search selectedCategory={selectedCategory} />
 
-      {showTrendsFirst && <WidgetTrends title={selectedCategory.name_trends} />}
+      {showTrendsFirst && (
+        <WidgetTrends title={selectedCategory.name_trends ?? ''} />
+      )}
 
       {selectedCategory && (
-        <WidgetVideoStories
+        <WidgetVideo
           locale={params.locale}
           category={selectedCategory}
         />
@@ -78,7 +85,7 @@ export default async function Page(props: PageProps) {
       <CardFeed locale={params.locale} category={selectedCategory} />
 
       {!showTrendsFirst && (
-        <WidgetTrends title={selectedCategory.name_trends} />
+        <WidgetTrends title={selectedCategory.name_trends ?? ''} />
       )}
 
       <WidgetCategories />

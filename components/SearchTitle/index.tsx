@@ -1,6 +1,6 @@
 // import BlurBackground from '@/components/BlurBackground'
 import Welcome from '@/components/Welcome'
-import { getCategoryIcon } from '@/utils/handleCategoryIcon'
+import { getCategoryIcon } from '@/utils/getCategoryIcon'
 
 import Style from './SearchTitle.module.css'
 

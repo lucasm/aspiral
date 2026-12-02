@@ -74,15 +74,34 @@ function getCategoryFeeds(
 }
 
 /**
+ * Normaliza espaços invisíveis (como &nbsp; / \u00A0) e variações de travessão.
+ */
+function normalizeText(text: string): string {
+  return text
+    .replace(/[\u00A0\u200B\u200C\u200D\uFEFF]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+}
+
+/**
  * Remove o sufixo especificado em `filter` do final do título, se presente.
  */
 function applyTitleFilter(title: string, filter?: string): string {
   if (!filter) return title
-  const trimmedTitle = title.trim()
-  if (trimmedTitle.endsWith(filter)) {
-    return trimmedTitle.slice(0, -filter.length).trim()
-  }
-  return title
+
+  const cleanTitle = normalizeText(title)
+  const cleanFilter = normalizeText(filter)
+
+  if (!cleanFilter) return cleanTitle
+
+  // Escapa caracteres especiais de regex e permite qualquer tipo de hífen/travessão
+  const escapedFilter = cleanFilter
+    .replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+    .replace(/[-–—]/g, '[-–—]')
+
+  const suffixRegex = new RegExp(`\\s*${escapedFilter}$`, 'i')
+
+  return cleanTitle.replace(suffixRegex, '').trim()
 }
 
 interface FeedResponse {

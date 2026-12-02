@@ -1,4 +1,4 @@
-import { normalizeId } from '@/utils/formats'
+import { normalizeId } from '@/utils/normalizeId'
 
 const LEGACY_SEARCH_KEY = 'search'
 const LEGACY_CATEGORY_KEY = 'searchCategory'

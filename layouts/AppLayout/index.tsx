@@ -1,6 +1,6 @@
-import CookiesPopup from '@/components/CookiesPopup'
 import Footer from '@/components/Footer'
 import Header from '@/components/Header'
+import PopupCookies from '@/components/PopupCookies'
 import { CookiesConsentContextProvider } from '@/contexts/CookiesConsentContext'
 import { SearchContextProvider } from '@/contexts/SearchContext'
 import { ISearchCategory } from '@/interfaces/search'
@@ -21,7 +21,7 @@ export default function AppLayout({
           <Header locale={locale} category={category} />
           <main>{children}</main>
           <Footer />
-          <CookiesPopup />
+          <PopupCookies />
         </div>
       </SearchContextProvider>
     </CookiesConsentContextProvider>

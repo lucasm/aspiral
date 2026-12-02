@@ -1,6 +1,6 @@
 import { useEffect, useState, useRef, useCallback } from 'react'
 import { FeedError, httpError } from '@/app/api/feedRss/feedErrors'
-import ButtonRetry from '@/components/ButtonRetry'
+import Button from '@/components/Button'
 import Loader from '@/components/Loader'
 
 type Props = {
@@ -47,6 +47,12 @@ export default function CardFeedFetch(props: Readonly<Props>) {
     setErrorMessage(null)
     setRetryCount((c) => c + 1)
   }, [])
+
+  const feedbackSubject = encodeURIComponent(`Error on feed: ${props.name}`)
+  const feedbackBody = encodeURIComponent(
+    `Hey,\n\nFeed "${props.name}" error.\n\n${errorMessage || 'unknown'}\n\nThanks!`
+  )
+  const feedbackUrl = `mailto:feedback@aspiral.app?subject=${feedbackSubject}&body=${feedbackBody}`
 
   const fetchFeed = useCallback(() => {
     if (abortControllerRef.current) {
@@ -102,12 +108,15 @@ export default function CardFeedFetch(props: Readonly<Props>) {
     <ul>
       {errorMessage ? (
         <li>
-          <ButtonRetry
-            onClick={handleRetry}
-            feedName={props.name}
-            errorMessage={errorMessage}
-            showFeedback={hasRetried}
-          />
+          <p>{errorMessage || 'Error: UNKNOWN_ERROR'}</p>
+          <Button color="black" onClick={handleRetry}>
+            ↻ Reload
+          </Button>
+          {hasRetried && (
+            <Button color="black" url={feedbackUrl}>
+              Feedback
+            </Button>
+          )}
         </li>
       ) : (
         data.map((item) => (

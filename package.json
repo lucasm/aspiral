@@ -9,7 +9,7 @@
     "start": "next start",
     "prepare": "lefthook install",
     "typecheck": "tsc --noEmit --incremental false",
-    "lint": "next lint",
+    "lint": "eslint . --ext .js,.jsx,.ts,.tsx",
     "lint2": "eslint . --ext .js,.jsx,.ts,.tsx",
     "format": "prettier --write ."
   },

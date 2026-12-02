@@ -5,9 +5,9 @@ import { ChevronDown } from 'lucide-react'
 import { useRef } from 'react'
 
 import type { ISearch } from '@/interfaces/search'
-import { normalizeId } from '@/utils/formats'
+import { normalizeId } from '@/utils/normalizeId'
 
-import SearchSourceIcon from '../SearchSourceIcon'
+import IconSource from '../IconSource'
 import styles from './SearchSourceSelector.module.css'
 
 interface Props {
@@ -42,7 +42,7 @@ export default function SelectSearchSource({
           <span className={styles.value}>
             {selectedSource && (
               <span className={styles.icon} aria-hidden="true">
-                <SearchSourceIcon name={selectedSource.name} size={20} />
+                <IconSource name={selectedSource.name} size={18} />
               </span>
             )}
             <Select.Value>
@@ -82,7 +82,7 @@ export default function SelectSearchSource({
                     }
                   }}>
                   <span className={styles.icon} aria-hidden="true">
-                    <SearchSourceIcon name={source.name} size={20} />
+                    <IconSource name={source.name} size={18} />
                   </span>
                   <Select.ItemText>
                     <span translate="no" className="notranslate">

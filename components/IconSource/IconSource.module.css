@@ -1,0 +1,22 @@
+.image {
+  display: block;
+  object-fit: contain;
+  filter: var(--svg-filter);
+}
+
+.fallback {
+  display: block;
+  border-radius: 50%;
+  background-color: #fff;
+}
+
+.fallbackBackground {
+  fill: #fff;
+}
+
+.fallbackText {
+  fill: #000;
+  font-size: 4rem;
+  font-family: inherit;
+  font-weight: bold;
+}

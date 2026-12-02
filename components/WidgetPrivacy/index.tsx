@@ -77,7 +77,9 @@ export default function WidgetPrivacy({ className = '', ...props }: DivProps) {
     }
   }
   const { data: dataPrivacy, error: errorPrivacy } = useSWR<IApiPrivacy>(
-    isOpen && domain ? '/api/privacy?url=' + domain : null,
+    isOpen && domain
+      ? `/api/search/privacy?${new URLSearchParams({ url: domain })}`
+      : null,
     fetcher,
     {
       revalidateOnFocus: false,

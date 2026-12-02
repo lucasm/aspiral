@@ -3,7 +3,7 @@ import Link from 'next/link'
 
 import BlurBackground from '@/components/BlurBackground'
 import AppFooter from '@/components/Footer'
-import SvgLogo from '@/components/SvgLogo'
+import { IconAspiral } from '@/components/Icons'
 import Style from './WebsiteLayout.module.css'
 
 export default async function WebsiteLayout({
@@ -18,7 +18,7 @@ export default async function WebsiteLayout({
       <header className={Style.header}>
         <Link href={`/${locale}`} translate="no">
           <div id="logo" className={Style.logo}>
-            <SvgLogo />
+            <IconAspiral />
             Aspiral
           </div>
         </Link>

@@ -7,7 +7,6 @@ import useSWR from 'swr'
 import Button from '@/components/Button'
 import ButtonGeolocation from '@/components/ButtonGeolocation'
 import Card from '@/components/Card'
-import { IconFeedback } from '@/components/SvgIcons'
 import WidgetTemplate from '@/components/WidgetTemplate'
 import { useSearch } from '@/contexts/SearchContext'
 import { ITrends, ITrendsItem } from '@/interfaces/trends'
@@ -246,10 +245,7 @@ export default function SearchTrends({ title }: Readonly<Props>) {
         <Button
           color="black"
           url={`mailto:feedback@aspiral.app?subject=Error on API of category ${category}`}>
-          <>
-            <IconFeedback />
-            {t('feedback.title') + ' API ' + category}
-          </>
+          <>{t('feedback.title') + ' API ' + category}</>
         </Button>
       </WidgetTemplate>
     )

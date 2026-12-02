@@ -8,8 +8,8 @@ import WidgetDropdown from '@/components/WidgetDropdown'
 import { useSearch } from '@/contexts/SearchContext'
 import { fetcher } from '@/utils/http'
 
-import Style from './WidgetCarbon.module.css'
 import LoaderLegacy from '../LoaderLegacy'
+import Style from './WidgetCarbon.module.css'
 
 interface IApiCarbon {
   url: string
@@ -43,7 +43,9 @@ export default function WidgetCarbon({ className = '', ...props }: DivProps) {
   const [percents, setPercents] = useState<string[]>(['30', '70'])
 
   const { data: dataCarbon, error: errorCarbon } = useSWR<IApiCarbon>(
-    isOpen && searchSource?.domain ? '/api/carbon?url=' + searchUrl : null,
+    isOpen && searchSource?.domain
+      ? `/api/search/carbon?${new URLSearchParams({ url: searchUrl })}`
+      : null,
     fetcher,
     {
       revalidateOnFocus: false,

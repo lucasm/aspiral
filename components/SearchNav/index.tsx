@@ -1,7 +1,7 @@
-import { ISearchCategory } from '@/interfaces/search'
 import { Link } from '@/i18n/routing'
-import { normalizeId } from '@/utils/formats'
-import { getCategoryIcon } from '@/utils/handleCategoryIcon'
+import { ISearchCategory } from '@/interfaces/search'
+import { getCategoryIcon } from '@/utils/getCategoryIcon'
+import { normalizeId } from '@/utils/normalizeId'
 
 import Style from './SearchNav.module.css'
 

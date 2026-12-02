@@ -29,7 +29,7 @@ export default function SearchSuggestions({ term, locale }: Readonly<Props>) {
     if (locale && isSuggestionTermEligible && term !== prevTerm) {
       try {
         const response = await axios.get(
-          `/api/suggestions/?locale=${locale}&term=${term}`
+          `/api/search/suggestions?${new URLSearchParams({ locale, term })}`
         )
         setData(response.data)
         setPrevTerm(term) // Atualiza o termo anterior após uma nova busca

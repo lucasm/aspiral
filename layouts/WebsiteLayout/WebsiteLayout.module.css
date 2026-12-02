@@ -17,6 +17,7 @@
   backdrop-filter: blur(15.75px);
   background: var(--background-surface);
   z-index: 9999;
+  /* background: linear-gradient(90deg, rgb(250, 15, 0) 0%, rgb(233, 116, 10) 15.42%, rgb(255, 206, 46) 39.44%, rgb(0, 156, 59) 67.99%, rgb(39, 153, 246) 85.76%, rgb(99, 73, 224) 95.42%, rgb(153, 153, 252) 100%) border-box border-box; */
 }
 /* .header:before {
   content: '';

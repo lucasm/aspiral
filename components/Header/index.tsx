@@ -6,7 +6,7 @@ import { ISearchCategory } from '@/interfaces/search'
 import { getLocaleData } from '@/utils/getLocaleData'
 
 import Button from '../Button'
-import SvgLogo from '../SvgLogo'
+import { IconAspiral } from '../Icons'
 import Style from './Header.module.css'
 
 interface Props {
@@ -22,7 +22,7 @@ const Header = ({ locale, category }: Props) => {
       <div className={Style.buttonsContainer}>
         {/* Logo */}
         <Button url="/" color="transparent" translate="no">
-          <SvgLogo />
+          <IconAspiral />
           Aspiral
         </Button>
       </div>

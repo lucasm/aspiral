@@ -1,17 +1,17 @@
 import { useTranslations } from 'next-intl'
 import { JSX } from 'react'
 
-import {
-  IconFeedback,
-  IconX,
-  IconGitHub,
-  IconDiscord,
-  IconInstagram,
-  IconPatreon,
-  IconKofi,
-} from '../SvgIcons'
-import Styles from './CardsLink.module.css'
+import { MessageSquare } from 'lucide-react'
 import Button from '../Button'
+import {
+  IconDiscord,
+  IconGitHub,
+  IconInstagram,
+  IconKofi,
+  IconPatreon,
+  IconX,
+} from '../Icons'
+import Styles from './CardsLink.module.css'
 
 interface ICardsLink {
   title: string
@@ -46,7 +46,7 @@ export default function CardsLink() {
     {
       title: t('feedback.title'),
       url: t('feedback.url'),
-      icon: <IconFeedback />,
+      icon: <MessageSquare />,
       active: true,
     },
     {

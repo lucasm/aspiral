@@ -2,6 +2,7 @@ import { useLocale, useTranslations } from 'next-intl'
 
 import Link from 'next/link'
 import {
+  IconAspiral,
   IconBluesky,
   IconDiscord,
   IconFacebook,
@@ -10,8 +11,7 @@ import {
   IconLinkedIn,
   IconX,
   IconYoutube,
-} from '../SvgIcons'
-import SvgLogo from '../SvgLogo'
+} from '../Icons'
 import Style from './Footer.module.css'
 
 const Footer = () => {
@@ -25,7 +25,7 @@ const Footer = () => {
         <ul>
           <li>
             <Link href={`/${locale}`} title="Aspiral">
-              <SvgLogo />
+              <IconAspiral />
             </Link>
           </li>
           <li>

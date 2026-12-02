@@ -13,7 +13,7 @@ import SelectSearchSourceOptions from '@/components/SelectSearchSourceOptions/Se
 import Tooltip from '@/components/Tooltip'
 import { useSearch } from '@/contexts/SearchContext'
 import type { ISearchCategory, ISearchChild } from '@/interfaces/search'
-import { normalizeId } from '@/utils/formats'
+import { normalizeId } from '@/utils/normalizeId'
 import { addSearchHistory } from '@/utils/searchHistory'
 import {
   getSearchSourcePreference,
