@@ -61,7 +61,7 @@ const BlurBackground = ({ category }: Readonly<Props>) => {
       className={`
         fixed -top-4 left-1/2 -translate-x-1/2 -z-10
 
-        w-[100%] h-[60%] blur-xl md:blur-2xl opacity-90
+        w-[100%] h-[50%] blur-xl md:blur-2xl opacity-90
 
         ${background}
         `}></div>

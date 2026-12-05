@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g id="g66" transform="matrix(1,0,0,1,0,4.517241)">
+        <g id="path56" transform="matrix(0.551724,0,0,0.551724,0,0.448276)">
+            <path d="M20,21L20,39L38.07,39L38.07,35L24,35L24,32L35,32L35,28L24,28L24,25L38,25L38,21L20,21Z" style="fill-rule:nonzero;"/>
+        </g>
+        <g id="path58" transform="matrix(0.551724,0,0,0.551724,0,0.448276)">
+            <path d="M58,21L40,21L40,25L47,25L47,39L51,39L51,25L58,25L58,21Z" style="fill-rule:nonzero;"/>
+        </g>
+        <g id="path60" transform="matrix(0.551724,0,0,0.551724,0,0.448276)">
+            <path d="M18.05,15L0.66,15L18.05,9L18.05,1L0,1L0,5L17.36,5L0,11L0,19L18.05,19L18.05,15Z" style="fill-rule:nonzero;"/>
+        </g>
+        <g id="path62" transform="matrix(0.551724,0,0,0.551724,0,0.448276)">
+            <path d="M14.07,38.34L8.05,21L0,21L0,39L4,39L4,21.64L10,39L18,39L18,21L14,21L14.07,38.34Z" style="fill-rule:nonzero;"/>
+        </g>
+        <g id="path64" transform="matrix(0.551724,0,0,0.551724,0,0.448276)">
+            <path d="M38,10C38,5.063 33.937,1 29,1L20,1L20,19.05C20,19.05 29,19.05 29,19.05C33.937,19.05 38,14.987 38,10.05C38,10.033 38,10.017 38,10M24,5L29,5C31.743,5 34,7.257 34,10C34,12.743 31.743,15 29,15L24,15L24,5Z" style="fill-rule:nonzero;"/>
+        </g>
+    </g>
+</svg>

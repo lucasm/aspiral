@@ -2,6 +2,10 @@
   background: var(--background-surface);
 }
 
+.label {
+  display: inline;
+}
+
 .containerDropdown {
   z-index: 99999999999;
   display: flex;
@@ -13,4 +17,10 @@
   border-radius: var(--radius-liquid-glass);
   background: var(--background-body);
   box-shadow: var(--shadow-2);
+}
+
+@media screen and (max-width: 1024px) {
+  .label {
+    display: none;
+  }
 }

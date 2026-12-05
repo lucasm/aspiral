@@ -27,9 +27,9 @@
       "url": "https://forms.gle/r6XAyB1ZLn9qzwp16"
     },
     "welcome": {
-      "greeting1": "Vamos lá?",
+      "greeting1": "Boas vindas",
       "greeting2": "A sua internet",
-      "greeting3": "Busca o quê?"
+      "greeting3": "Busca livre"
     },
     "voice": {
       "voice": "Busca por voz",
@@ -62,11 +62,11 @@
     "viewNearbyPlaces": "Ver locais próximos",
     "openApp": "Abrir App",
     "clear": "Limpar",
-    "powered": "Fornecido por",
+    "powered": "Dados fornecidos por",
     "settings": "Conta",
     "theme": "Tema",
     "language": "Idioma",
-    "trends": "Tá todo mundo buscando",
+    "trends": "Buscas em alta",
     "categories": "Descubra algo novo",
     "warnings": {
       "cookies": "Aspiral utiliza cookies para melhorar a sua experiência de navegação. Leia nossa ",
@@ -841,6 +841,10 @@
           "name": "Olympics",
           "rssUrl": "https://news.google.com/rss/search?q=olympics.com/pt&hl=pt-BR&gl=BR&ceid=BR:pt-419",
           "filter": " - Olympics"
+        },
+        {
+          "name": "Esporte News Mundo",
+          "rssUrl": "https://esportenewsmundo.com.br/feed/rss/"
         }
       ]
     },
@@ -1077,6 +1081,10 @@
         {
           "youtubeId": "UCj0O6W8yDuLg3iraAXKgCrQ",
           "name": "Você Sabia?"
+        },
+        {
+          "name": "Núcleo do Conhecimento",
+          "rssUrl": "https://www.nucleodoconhecimento.com.br/feed"
         }
       ]
     },
@@ -1138,6 +1146,14 @@
           "name": "Portal Leodias",
           "rssUrl": "https://portalleodias.com/feed",
           "youtubeId": "UCZ4L4kbUSHhBvw0gXDgh6Vg"
+        },
+        {
+          "name": "Glamour",
+          "rssUrl": "https://glamour.globo.com/rss/glamour"
+        },
+        {
+          "name": "Vogue",
+          "rssUrl": "https://vogue.globo.com/rss/vogue"
         },
         {
           "name": "Hugo Gloss",
@@ -1402,7 +1418,7 @@
           "youtubeId": "UCaSAM5kna2KyX-uVLSGr8PQ"
         },
         {
-          "name": "IsabelaBoscov",
+          "name": "Isabela Boscov",
           "youtubeId": "UCC1QUJZGfqrSGwwYXvZhqig"
         },
         {
@@ -1473,6 +1489,10 @@
         {
           "name": "O Vício",
           "rssUrl": "https://ovicio.com.br/feed"
+        },
+        {
+          "name": "Rolandinho",
+          "youtubeId": "UCImYpCpwl3du7eed_vNecOQ"
         }
       ]
     },
@@ -3018,6 +3038,14 @@
         {
           "name": "Apple Developer",
           "youtubeId": "UCwrVwiJllwhJUKXKmjLcckQ"
+        },
+        {
+          "name": "TabNews",
+          "rssUrl": "https://www.tabnews.com.br/recentes/rss"
+        },
+        {
+          "name": "Rocketseat",
+          "rssUrl": "https://www.rocketseat.com.br/blog/rss/"
         }
       ]
     },

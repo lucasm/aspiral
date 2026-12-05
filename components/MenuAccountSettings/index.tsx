@@ -66,7 +66,7 @@ const MenuAccountSettings = ({ size = 'small' }: Readonly<Props>) => {
           className={[styles.trigger, styles[normalizedSize]].join(' ')}
           aria-label={t('settings') ?? 'Settings'}>
           <User aria-hidden="true" />
-          {t('settings') ?? 'Settings'}
+          <span className={styles.label}>{t('settings') ?? 'Settings'}</span>
         </Button>
       </Popover.Trigger>
 

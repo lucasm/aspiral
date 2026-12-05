@@ -8,7 +8,6 @@ import { ISearchCategory } from '@/interfaces/search'
 
 import buttonStyles from '../Button/Button.module.css'
 import SearchNav from '../SearchNav'
-
 import styles from './MenuTapMobile.module.css'
 
 interface Props {
@@ -24,9 +23,10 @@ const MenuTapMobile = ({ categories, selectedCategory }: Props) => {
       <Popover.Trigger
         className={`${buttonStyles.button} ${buttonStyles.transparent} ${buttonStyles.small} ${styles.trigger} ${
           isOpen ? styles.opened : ''
-        }`}>
+        }`}
+        aria-label="Menu de categorias">
         <LayoutGridCircles aria-hidden="true" />
-        Menu
+        <span className={styles.label}>Menu</span>
       </Popover.Trigger>
 
       <Popover.Portal>

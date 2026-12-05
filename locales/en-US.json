@@ -660,6 +660,125 @@
       ]
     },
     {
+      "name": "Tech",
+      "name_translated": "Technology",
+      "active": true,
+      "name_trends": "Latest in tech",
+      "description": "Follow technology news and trends from trusted sources, like The Verge, TechCrunch, MIT, Wired, and more.",
+      "data": [
+        {
+          "name": "The Verge",
+          "action": "https://www.theverge.com/search?q=",
+          "rssUrl": "http://www.theverge.com/rss/index.xml",
+          "youtubeId": "UCddiUEpeqJcYeBxX1IVBKvQ"
+        },
+        {
+          "name": "TechCrunch",
+          "rssUrl": "https://techcrunch.com/feed/"
+        },
+        {
+          "name": "MIT Technology Review",
+          "rssUrl": "https://www.technologyreview.com/feed"
+        },
+        {
+          "name": "Arstechnica",
+          "rssUrl": "http://feeds.arstechnica.com/arstechnica/index"
+        },
+        {
+          "name": "404 Media",
+          "rssUrl": "https://www.404media.co/rss/"
+        },
+        {
+          "name": "Computerworld",
+          "rssUrl": "https://www.computerworld.com/feed/"
+        },
+        {
+          "name": "VentureBeat",
+          "rssUrl": "https://venturebeat.com/feed",
+          "legacyFeed": true
+        },
+        {
+          "name": "Platformer",
+          "rssUrl": "https://www.platformer.news/rss/"
+        },
+        {
+          "name": "Stratechery",
+          "rssUrl": "https://stratechery.com/feed"
+        },
+        {
+          "name": "Rest of World",
+          "rssUrl": "https://restofworld.org/feed/latest"
+        },
+        {
+          "name": "Wired",
+          "rssUrl": "https://www.wired.com/feed/",
+          "youtubeId": "UCftwRNsjfRo08xYE31tkiyw"
+        },
+        {
+          "name": "CNET",
+          "youtubeId": "UCOmcA3f_RrH6b9NmcNa4tdg",
+          "rssUrl": "https://www.cnet.com/rss/news/"
+        },
+        {
+          "name": "ZDNet",
+          "rssUrl": "https://www.zdnet.com/news/rss.xml"
+        },
+        {
+          "name": "Futurism",
+          "rssUrl": "https://futurism.com/feed"
+        },
+        {
+          "name": "The Next Web",
+          "rssUrl": "https://thenextweb.com/feed/"
+        },
+        {
+          "name": "Gizmodo",
+          "rssUrl": "https://gizmodo.com/feed"
+        },
+        {
+          "name": "Mashable",
+          "rssUrl": "https://mashable.com/feeds/rss/tech"
+        },
+        {
+          "name": "Marques Brownlee",
+          "youtubeId": "UCBJycsmduvYEL83R_U4JriQ"
+        },
+        {
+          "name": "Linus Tech Tips",
+          "youtubeId": "UCXuqSBlHAE6Xw-yeJA0Tunw"
+        },
+        {
+          "name": "TechLinked",
+          "youtubeId": "UCeeFfhMcJa1kjtfZAGskOCA"
+        },
+        {
+          "name": "Engadget",
+          "youtubeId": "UC-6OW5aJYBFM33zXQlBKPNA",
+          "rssUrl": "https://www.engadget.com/rss.xml"
+        },
+        {
+          "name": "Mrwhosetheboss",
+          "youtubeId": "UCMiJRAwDNSNzuYeN2uWa0pA"
+        },
+        {
+          "name": "iJustine",
+          "youtubeId": "UCey_c7U86mJGz1VJWH5CYPA"
+        },
+        {
+          "name": "Unbox Therapy",
+          "youtubeId": "UCsTcErHg8oDvUnTzoqsYeNw"
+        },
+        {
+          "name": "Dave2D",
+          "youtubeId": "UCVYamHliCI9rw1tHR1xbkfw"
+        },
+        {
+          "name": "Two Minute Papers",
+          "youtubeId": "UCbfYPyITQ-7l4upoX8nvctg"
+        }
+      ]
+    },
+    {
       "name": "Sport",
       "active": true,
       "name_trends": "Latest sports",
@@ -756,83 +875,108 @@
       ]
     },
     {
-      "name": "Tech",
-      "name_translated": "Technology",
+      "name": "Celebrity",
       "active": true,
-      "name_trends": "Latest in tech",
-      "description": "Follow technology coverage from trusted sources.",
+      "name_trends": "Trending celebrities",
+      "description": "Search celebrity news from People, Variety, Deadline, TMZ, and more.",
       "data": [
         {
-          "name": "The Verge",
-          "rssUrl": "http://www.theverge.com/rss/index.xml"
+          "name": "People",
+          "action": "https://people.com/search/?q=",
+          "rssUrl": "https://news.google.com/rss/search?q=when:48h+site:people.com+celebrity&hl=en-US&gl=US&ceid=US:en"
         },
         {
-          "name": "TechCrunch",
-          "rssUrl": "https://techcrunch.com/feed/"
+          "name": "Variety",
+          "action": "https://variety.com/?s=",
+          "rssUrl": "https://news.google.com/rss/search?q=when:48h+site:variety.com+celebrity&hl=en-US&gl=US&ceid=US:en"
         },
         {
-          "name": "MIT Technology Review",
-          "rssUrl": "https://www.technologyreview.com/feed"
+          "name": "Deadline",
+          "action": "https://deadline.com/?s=",
+          "rssUrl": "https://news.google.com/rss/search?q=when:48h+site:deadline.com+celebrity&hl=en-US&gl=US&ceid=US:en"
         },
         {
-          "name": "Arstechnica",
-          "rssUrl": "http://feeds.arstechnica.com/arstechnica/index"
+          "name": "The Hollywood Reporter",
+          "action": "https://www.hollywoodreporter.com/?s=",
+          "rssUrl": "https://news.google.com/rss/search?q=when:48h+site:hollywoodreporter.com+celebrity&hl=en-US&gl=US&ceid=US:en"
         },
         {
-          "name": "404 Media",
-          "rssUrl": "https://www.404media.co/rss/"
+          "name": "TMZ",
+          "action": "https://www.tmz.com/search/?q=",
+          "rssUrl": "https://news.google.com/rss/search?q=when:48h+site:tmz.com+celebrity&hl=en-US&gl=US&ceid=US:en"
         },
         {
-          "name": "Computerworld",
-          "rssUrl": "https://www.computerworld.com/feed/"
+          "name": "Entertainment Weekly",
+          "action": "https://ew.com/?s="
         },
         {
-          "name": "VentureBeat",
-          "rssUrl": "https://venturebeat.com/feed"
+          "name": "IMDb",
+          "action": "https://www.imdb.com/find/?q="
+        }
+      ]
+    },
+    {
+      "name": "Shopping",
+      "active": true,
+      "name_trends": "Everybody is buying",
+      "description": "Search products on Amazon, eBay, Walmart, Best Buy, Etsy,Temu, and more.",
+      "data": [
+        {
+          "name": "Amazon",
+          "action": "https://www.amazon.com/s?k=",
+          "additional": "&tag=lucasmdev0d-20"
         },
         {
-          "name": "Platformer",
-          "rssUrl": "https://www.platformer.news/rss/"
+          "name": "Ebay",
+          "action": "https://www.ebay.com/sch/i.html?_nkw="
         },
         {
-          "name": "Stratechery",
-          "rssUrl": "https://stratechery.com/feed"
+          "name": "Walmart",
+          "action": "https://www.walmart.com/search/?query="
         },
         {
-          "name": "Rest of World",
-          "rssUrl": "https://restofworld.org/feed/latest"
+          "name": "Best Buy",
+          "action": "https://www.bestbuy.com/site/searchpage.jsp?st="
         },
         {
-          "name": "Engadget",
-          "rssUrl": "https://www.engadget.com/rss.xml"
+          "name": "Etsy",
+          "action": "https://www.etsy.com/search?q="
         },
         {
-          "name": "Wired",
-          "rssUrl": "https://www.wired.com/feed/"
+          "name": "Homedepot",
+          "action": "https://www.homedepot.com/s/"
         },
         {
-          "name": "ZDNet",
-          "rssUrl": "https://www.zdnet.com/news/rss.xml"
+          "name": "Costco",
+          "action": "https://www.costco.com/s?keyword="
         },
         {
-          "name": "CNET",
-          "rssUrl": "https://www.cnet.com/rss/news/"
+          "name": "Target",
+          "action": "https://www.target.com/s?searchTerm="
         },
         {
-          "name": "Futurism",
-          "rssUrl": "https://futurism.com/feed"
+          "name": "Macys",
+          "action": "https://www.macys.com/shop/featured/"
         },
         {
-          "name": "The Next Web",
-          "rssUrl": "https://thenextweb.com/feed/"
+          "name": "Temu",
+          "action": "https://www.temu.com/search_result.html?search_key="
         },
         {
-          "name": "Gizmodo",
-          "rssUrl": "https://gizmodo.com/rss"
+          "name": "SHEIN",
+          "action": "https://shein.com/pdsearch/"
         },
         {
-          "name": "Mashable",
-          "rssUrl": "https://mashable.com/feeds/rss/tech"
+          "name": "AliExpress",
+          "action": "https://www.aliexpress.com/wholesale?SearchText="
+        },
+        {
+          "name": "Craigslist",
+          "action": "https://craigslist.org/search/sss?query="
+        },
+        {
+          "name": "Groupon",
+          "action": "https://www.groupon.com/search?query="
         }
       ]
     },
@@ -1083,71 +1227,6 @@
         {
           "name": "SoundGuys",
           "youtubeId": "UC3lJL1pUvQ2Ih2qZ-4ozrLw"
-        }
-      ]
-    },
-    {
-      "name": "Shopping",
-      "active": true,
-      "name_trends": "Everybody is buying",
-      "description": "Search products on Amazon, eBay, Walmart, Best Buy, Etsy,Temu, and more.",
-      "data": [
-        {
-          "name": "Amazon",
-          "action": "https://www.amazon.com/s?k=",
-          "additional": "&tag=lucasmdev0d-20"
-        },
-        {
-          "name": "Ebay",
-          "action": "https://www.ebay.com/sch/i.html?_nkw="
-        },
-        {
-          "name": "Walmart",
-          "action": "https://www.walmart.com/search/?query="
-        },
-        {
-          "name": "Best Buy",
-          "action": "https://www.bestbuy.com/site/searchpage.jsp?st="
-        },
-        {
-          "name": "Etsy",
-          "action": "https://www.etsy.com/search?q="
-        },
-        {
-          "name": "Homedepot",
-          "action": "https://www.homedepot.com/s/"
-        },
-        {
-          "name": "Costco",
-          "action": "https://www.costco.com/s?keyword="
-        },
-        {
-          "name": "Target",
-          "action": "https://www.target.com/s?searchTerm="
-        },
-        {
-          "name": "Macys",
-          "action": "https://www.macys.com/shop/featured/"
-        },
-        {
-          "name": "Temu",
-          "action": "https://www.temu.com/search_result.html?search_key="
-        },
-        {
-          "name": "SHEIN",
-          "action": "https://shein.com/pdsearch/"
-        },
-        {
-          "name": "AliExpress",
-          "action": "https://www.aliexpress.com/wholesale?SearchText="
-        },
-        {
-          "name": "Craigslist",
-          "action": "https://craigslist.org/search/sss?query="
-        },
-        {
-          "name": "Groupon",
-          "action": "https://www.groupon.com/search?query="
         }
       ]
     },
@@ -1446,7 +1525,7 @@
           "action": "https://www.tensorflow.org/s/results?hl=pt-br&q="
         },
         {
-          "name": "ThePrimeagen",
+          "name": "The Primeagen",
           "youtubeId": "UC8ENHE5xdFSwx71u3fDH5Xw"
         },
         {
@@ -1458,23 +1537,26 @@
           "youtubeId": "UC8butISFwT-Wl7EV0hUK0BQ"
         },
         {
-          "name": "MicrosoftDeveloper",
-          "youtubeId": "UCsMica-v34Irf9KVTh6xx-g"
+          "name": "Microsoft Developer",
+          "youtubeId": "UCsMica-v34Irf9KVTh6xx-g",
+          "rssUrl": "https://devblogs.microsoft.com/feed"
         },
         {
-          "name": "GoogleDevelopers",
-          "youtubeId": "UC_x5XG1OV2P6uZZ5FSM9Ttw"
+          "name": "Google Developers",
+          "youtubeId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+          "rssUrl": "https://developers.googleblog.com/feed"
         },
         {
-          "name": "AppleDeveloper",
-          "youtubeId": "UCwrVwiJllwhJUKXKmjLcckQ"
+          "name": "Apple Developer",
+          "youtubeId": "UCwrVwiJllwhJUKXKmjLcckQ",
+          "rssUrl": "https://developer.apple.com/news/rss/"
         },
         {
-          "name": "TraversyMedia",
+          "name": "Traversy Media",
           "youtubeId": "UC29ju8bIPH5as8OGnQzwJyA"
         },
         {
-          "name": "NetNinja",
+          "name": "Net Ninja",
           "youtubeId": "UCW5YeuERMmlnqo4oq8vwUpg"
         },
         {
@@ -1482,16 +1564,49 @@
           "youtubeId": "UCZgt6AzoyjslHTC9dz0UoTw"
         },
         {
-          "name": "KevinPowell",
+          "name": "Simplilearn",
+          "youtubeId": "UCsvqVGtbbyHaMoevxPAq9Fg"
+        },
+        {
+          "name": "Tina Huang",
+          "youtubeId": "UC2UXDak6o7rBm23k3Vv5dww"
+        },
+        {
+          "name": "Kevin Powell",
           "youtubeId": "UCJZv4d5rbIKd4QHMPkcABCw"
         },
         {
-          "name": "akshaymarch7",
-          "youtubeId": "UC3N9i_KvKZYP4F84FPIzgPQ"
+          "name": "Tech With Tim",
+          "youtubeId": "UC4JX40jDee_tINbkjycV4Sg"
         },
         {
-          "name": "TechWithTim",
-          "youtubeId": "UC4JX40jDee_tINbkjycV4Sg"
+          "name": "web.dev",
+          "rssUrl": "https://web.dev/static/blog/feed.xml"
+        },
+        {
+          "name": "Codrops",
+          "rssUrl": "https://tympanus.net/codrops/feed/"
+        },
+        {
+          "name": "CSS-Tricks",
+          "rssUrl": "https://css-tricks.com/feed/"
+        },
+        {
+          "name": "Smashing Magazine",
+          "rssUrl": "https://www.smashingmagazine.com/feed/"
+        },
+        {
+          "name": "AWS",
+          "rssUrl": "https://aws.amazon.com/rss",
+          "youtubeId": "UCd6MoB9NC6uYN2grvUNT-Zg"
+        },
+        {
+          "name": "Anthropic",
+          "rssUrl": "https://claude.com/resources/articles/rss.xml"
+        },
+        {
+          "name": "OpenAI",
+          "rssUrl": "https://openai.com/news/rss.xml"
         }
       ]
     },
@@ -1570,7 +1685,7 @@
       "name": "Apps",
       "active": true,
       "name_trends": "Trending apps",
-      "description": "Search apps on Google Play, App Store, Microsoft Store, Chrome Web Store, Meta Quest, Apple Vision Pro, and more.",
+      "description": "Search apps on Google Play, App Store, Microsoft Store, Chrome Web Store, Meta, AlternativeTo, and more.",
       "data": [
         {
           "name": "AlternativeTo",
@@ -1589,16 +1704,16 @@
           "action": "https://apps.microsoft.com/store/search/"
         },
         {
-          "name": "Meta",
-          "action": "https://www.meta.com/experiences/search?q="
-        },
-        {
           "name": "Chrome Web Store",
           "action": "https://chromewebstore.google.com/search/"
         },
         {
           "name": "Firefox Addons",
           "action": "https://addons.mozilla.org/en-US/firefox/search/?q="
+        },
+        {
+          "name": "Meta",
+          "action": "https://www.meta.com/experiences/search?q="
         },
         {
           "name": "Flathub",
@@ -1644,121 +1759,9 @@
         {
           "name": "Indiegogo",
           "action": "https://www.indiegogo.com/explore/all?q="
-        },
-        {
-          "name": "TheVerge",
-          "youtubeId": "UCddiUEpeqJcYeBxX1IVBKvQ"
-        },
-        {
-          "name": "mkbhd",
-          "youtubeId": "UCBJycsmduvYEL83R_U4JriQ"
-        },
-        {
-          "name": "LinusTechTips",
-          "youtubeId": "UCXuqSBlHAE6Xw-yeJA0Tunw"
-        },
-        {
-          "name": "CNET",
-          "youtubeId": "UCOmcA3f_RrH6b9NmcNa4tdg",
-          "rssUrl": "https://www.cnet.com/rss/news/"
-        },
-        {
-          "name": "techlinked",
-          "youtubeId": "UCeeFfhMcJa1kjtfZAGskOCA"
-        },
-        {
-          "name": "WIRED",
-          "youtubeId": "UCftwRNsjfRo08xYE31tkiyw",
-          "rssUrl": "https://www.wired.com/feed/"
-        },
-        {
-          "name": "Engadget",
-          "youtubeId": "UC-6OW5aJYBFM33zXQlBKPNA",
-          "rssUrl": "https://www.engadget.com/rss.xml"
-        },
-        {
-          "name": "Mrwhosetheboss",
-          "youtubeId": "UCMiJRAwDNSNzuYeN2uWa0pA"
-        },
-        {
-          "name": "iJustine",
-          "youtubeId": "UCey_c7U86mJGz1VJWH5CYPA"
-        },
-        {
-          "name": "unboxtherapy",
-          "youtubeId": "UCsTcErHg8oDvUnTzoqsYeNw"
-        },
-        {
-          "name": "Dave2D",
-          "youtubeId": "UCVYamHliCI9rw1tHR1xbkfw"
-        },
-        {
-          "name": "TwoMinutePapers",
-          "youtubeId": "UCbfYPyITQ-7l4upoX8nvctg"
-        },
-        {
-          "name": "The Verge",
-          "rssUrl": "http://www.theverge.com/rss/index.xml"
-        },
-        {
-          "name": "TechCrunch",
-          "rssUrl": "https://techcrunch.com/feed/"
-        },
-        {
-          "name": "MIT Technology Review",
-          "rssUrl": "https://www.technologyreview.com/feed"
-        },
-        {
-          "name": "Arstechnica",
-          "rssUrl": "http://feeds.arstechnica.com/arstechnica/index"
-        },
-        {
-          "name": "404 Media",
-          "rssUrl": "https://www.404media.co/rss/"
-        },
-        {
-          "name": "Computerworld",
-          "rssUrl": "https://www.computerworld.com/feed/"
-        },
-        {
-          "name": "VentureBeat",
-          "rssUrl": "https://venturebeat.com/feed"
-        },
-        {
-          "name": "Platformer",
-          "rssUrl": "https://www.platformer.news/rss/"
-        },
-        {
-          "name": "Stratechery",
-          "rssUrl": "https://stratechery.com/feed"
-        },
-        {
-          "name": "Rest of World",
-          "rssUrl": "https://restofworld.org/feed/latest"
-        },
-        {
-          "name": "ZDNet",
-          "rssUrl": "https://www.zdnet.com/news/rss.xml"
-        },
-        {
-          "name": "Futurism",
-          "rssUrl": "https://futurism.com/feed"
-        },
-        {
-          "name": "The Next Web",
-          "rssUrl": "https://thenextweb.com/feed/"
-        },
-        {
-          "name": "Gizmodo",
-          "rssUrl": "https://gizmodo.com/rss"
-        },
-        {
-          "name": "Mashable",
-          "rssUrl": "https://mashable.com/feeds/rss/tech"
         }
       ]
     },
-
     {
       "name": "Fact-Check",
       "active": true,
@@ -1838,7 +1841,6 @@
         }
       ]
     },
-
     {
       "name": "Science",
       "active": true,
@@ -1942,47 +1944,6 @@
         {
           "name": "ScienceMagazine",
           "youtubeId": "UCv0aU2eKry3kdSTnFa8QAWA"
-        }
-      ]
-    },
-    {
-      "name": "Celebrity",
-      "active": true,
-      "name_trends": "Trending celebrities",
-      "description": "Search celebrity news from People, Variety, Deadline, TMZ, and more.",
-      "data": [
-        {
-          "name": "People",
-          "action": "https://people.com/search/?q=",
-          "rssUrl": "https://news.google.com/rss/search?q=when:48h+site:people.com+celebrity&hl=en-US&gl=US&ceid=US:en"
-        },
-        {
-          "name": "Variety",
-          "action": "https://variety.com/?s=",
-          "rssUrl": "https://news.google.com/rss/search?q=when:48h+site:variety.com+celebrity&hl=en-US&gl=US&ceid=US:en"
-        },
-        {
-          "name": "Deadline",
-          "action": "https://deadline.com/?s=",
-          "rssUrl": "https://news.google.com/rss/search?q=when:48h+site:deadline.com+celebrity&hl=en-US&gl=US&ceid=US:en"
-        },
-        {
-          "name": "The Hollywood Reporter",
-          "action": "https://www.hollywoodreporter.com/?s=",
-          "rssUrl": "https://news.google.com/rss/search?q=when:48h+site:hollywoodreporter.com+celebrity&hl=en-US&gl=US&ceid=US:en"
-        },
-        {
-          "name": "TMZ",
-          "action": "https://www.tmz.com/search/?q=",
-          "rssUrl": "https://news.google.com/rss/search?q=when:48h+site:tmz.com+celebrity&hl=en-US&gl=US&ceid=US:en"
-        },
-        {
-          "name": "Entertainment Weekly",
-          "action": "https://ew.com/?s="
-        },
-        {
-          "name": "IMDb",
-          "action": "https://www.imdb.com/find/?q="
         }
       ]
     },

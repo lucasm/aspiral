@@ -14,7 +14,7 @@ import { fetcher } from '@/utils/http'
 
 import Styles from './WidgetTrends.module.css'
 
-const tagCloudCategories = new Set([
+const simpleListCategories = new Set([
   'Home',
   'AI',
   'Web',
@@ -24,12 +24,6 @@ const tagCloudCategories = new Set([
   'Legal',
 ])
 
-const getTagFontSize = (index: number, count: number) => {
-  if (count < 2) return 1.8
-
-  return 2.2 - Math.sqrt(index / (count - 1)) * 1.2
-}
-
 interface Props {
   title: string
 }
@@ -37,7 +31,7 @@ interface Props {
 export default function SearchTrends({ title }: Readonly<Props>) {
   const t = useTranslations('t')
   const { category, putValue, country, locale, userLocation } = useSearch()
-  const isTagCloud = tagCloudCategories.has(category)
+  const isSimpleList = simpleListCategories.has(category)
   const isDesign = category === 'Design' || category === 'Image'
 
   const handleTrendClick = (item: ITrendsItem) => {
@@ -202,19 +196,17 @@ export default function SearchTrends({ title }: Readonly<Props>) {
         {category === 'Local' && <ButtonGeolocation />}
 
         <ul
-          className={`${classNameContainer} ${isTagCloud ? Styles.tagCloud : ''}`}>
+          className={`${classNameContainer} ${isSimpleList ? Styles.simpleList : ''}`}>
           {dataTrends?.data?.map((item, index) => (
             <li
-              className={isTagCloud ? Styles.tagCloudItem : undefined}
+              className={isSimpleList ? Styles.simpleListItem : undefined}
               key={`${item?.title}-${index}`}>
-              {isTagCloud ? (
+              {isSimpleList ? (
                 <button
-                  className={Styles.tag}
+                  className={Styles.simpleListButton}
                   onClick={() => handleTrendClick(item)}
-                  style={{
-                    fontSize: `${getTagFontSize(index, dataTrends.data.length)}rem`,
-                  }}
                   type="button">
+                  <span className={Styles.simpleListNumber}>{index + 1}</span>{' '}
                   {item.title}
                 </button>
               ) : (
@@ -225,27 +217,24 @@ export default function SearchTrends({ title }: Readonly<Props>) {
                   flexDirection={flexDirection}
                 />
               )}
-              {isDesign &&
-                item.author &&
-                item.authorUrl &&
-                item.photoUrl && (
-                  <p className={Styles.photoAttribution}>
-                    Photo by{' '}
-                    <a
-                      href={item.authorUrl}
-                      target="_blank"
-                      rel="noopener noreferrer">
-                      {item.author}
-                    </a>{' '}
-                    on{' '}
-                    <a
-                      href={item.photoUrl}
-                      target="_blank"
-                      rel="noopener noreferrer">
-                      Unsplash
-                    </a>
-                  </p>
-                )}
+              {isDesign && item.author && item.authorUrl && item.photoUrl && (
+                <p className={Styles.photoAttribution}>
+                  Photo by{' '}
+                  <a
+                    href={item.authorUrl}
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    {item.author}
+                  </a>{' '}
+                  on{' '}
+                  <a
+                    href={item.photoUrl}
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Unsplash
+                  </a>
+                </p>
+              )}
             </li>
           ))}
         </ul>

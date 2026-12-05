@@ -28,3 +28,9 @@
 .trigger[data-state='open'] {
   background: var(--background-surface);
 }
+
+@media screen and (max-width: 1024px) {
+  .label {
+    display: none;
+  }
+}
