@@ -1,6 +1,6 @@
+import Link from 'next/link'
 import { useLocale, useTranslations } from 'next-intl'
 
-import Link from 'next/link'
 import {
   IconAspiral,
   IconBluesky,
@@ -33,7 +33,6 @@ const Footer = () => {
               <Link href={`/${locale}`}>Aspiral</Link> © {year}
             </p>
           </li>
-
           <li>
             <Link href={`/${locale}/about`}>{t('about')}</Link>
           </li>

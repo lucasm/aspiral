@@ -14,19 +14,22 @@ import MenuTapMobile from '../MenuTapMobile'
 import styles from './MenuNavigation.module.css'
 
 const menuCategories = [
-  { name: 'Home', children: ['AI', 'Web', 'Social', 'Academic', 'Legal'] },
+  {
+    name: 'Home',
+    children: ['AI', 'Web', 'Social', 'Academic', 'Legal', 'Apps'],
+  },
   { name: 'News', children: ['Fact-Check'] },
   { name: 'Business', children: ['Startups', 'Job'] },
   {
     name: 'Tech',
-    children: ['Code', 'Design', 'Apps'],
+    children: ['Code', 'Design'],
   },
   { name: 'Sport' },
   {
     name: 'Culture',
-    children: ['Videos', 'Music', 'Games', 'Books', 'Art', 'Celebrity'],
+    children: ['Videos', 'Music', 'Games', 'Books', 'Art'],
   },
-  //   { name: 'Celebrity' },
+  { name: 'Celebrity' },
   { name: 'Science', children: ['Health'] },
   { name: 'Shopping' },
   { name: 'Local' },

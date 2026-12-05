@@ -45,11 +45,13 @@ export default function Search({ selectedCategory }: Readonly<Props>) {
     isMobileViewport,
     refSearchInput,
     inputFocus,
+    resizeSearchInput,
   } = useSearch()
 
   const refSearchButton = useRef<HTMLAnchorElement>(null)
 
-  const [isValid, setIsValid] = useState(false)
+  const [isSearchTooltipDisabled, setIsSearchTooltipDisabled] = useState(false)
+  const isValid = inputValue !== undefined && inputValue !== ''
   const searchName = selectedCategory?.name_translated || selectedCategory?.name
   const searchSources = useMemo(
     () =>
@@ -66,16 +68,9 @@ export default function Search({ selectedCategory }: Readonly<Props>) {
     (inputValue.length >= EXPANDED_INPUT_LENGTH || inputValue.includes('\n'))
   )
 
-  const handleResize = useCallback(() => {
-    if (refSearchInput.current) {
-      refSearchInput.current.style.height = 'auto'
-    }
-  }, [refSearchInput])
-
   const handleReset = () => {
     setInputValue('')
-    setIsValid(false)
-    handleResize()
+    resizeSearchInput()
   }
   const handleSearch = (event: React.MouseEvent<HTMLAnchorElement>) => {
     if (!isValid) {
@@ -85,6 +80,8 @@ export default function Search({ selectedCategory }: Readonly<Props>) {
     }
 
     addSearchHistory(inputValue ?? '')
+    setIsSearchTooltipDisabled(true)
+    event.currentTarget.blur()
   }
   const handleKeyEnter = (event: React.KeyboardEvent<HTMLTextAreaElement>) => {
     if (event.key === 'Enter' && event.shiftKey) {
@@ -120,7 +117,6 @@ export default function Search({ selectedCategory }: Readonly<Props>) {
   )
   const handleValue = (event: React.ChangeEvent<HTMLTextAreaElement>) => {
     setInputValue(event.target.value)
-    setIsValid(event.target.value !== '')
 
     event.target.style.height = 'auto'
     event.target.style.height = event.target.scrollHeight + 'px'
@@ -131,14 +127,14 @@ export default function Search({ selectedCategory }: Readonly<Props>) {
   }
   const handlePlaceholder = () => {
     if (isMobileViewport) {
-      return t('search')
+      return t('search.search')
     }
 
     if (searchSource?.name) {
-      return t('placeholder') + ' ' + searchSource?.name
+      return t('search.placeholder') + ' ' + searchSource?.name
     }
 
-    return t('placeholder')
+    return t('search.placeholder')
   }
   const handleShowWarnings = () => {
     if (selectedCategory?.name === 'Torrent') {
@@ -153,7 +149,7 @@ export default function Search({ selectedCategory }: Readonly<Props>) {
     <SelectSearchSource
       sources={searchSources}
       selectedSourceName={searchSource?.name}
-      ariaLabel={`${t('placeholder')} ${searchSource?.name ?? ''}`}
+      ariaLabel={`${t('search.placeholder')} ${searchSource?.name ?? ''}`}
       onValueChange={handleSelectedSource}
       onSelectionComplete={inputFocus}
     />
@@ -184,9 +180,9 @@ export default function Search({ selectedCategory }: Readonly<Props>) {
   // resize
   useEffect(() => {
     if (isMobileViewport) {
-      handleResize()
+      resizeSearchInput()
     }
-  }, [isMobileViewport])
+  }, [isMobileViewport, resizeSearchInput])
 
   // url
   useEffect(() => {
@@ -198,11 +194,6 @@ export default function Search({ selectedCategory }: Readonly<Props>) {
       setSearchUrl(`${action}${encodeURIComponent(value)}${additional}`)
     }
   }, [inputValue, searchSource, setSearchUrl])
-
-  // Restore action visibility for values loaded from storage or the URL.
-  useEffect(() => {
-    setIsValid(inputValue !== undefined && inputValue !== '')
-  }, [inputValue])
 
   // initial state
   useEffect(() => {
@@ -251,7 +242,7 @@ export default function Search({ selectedCategory }: Readonly<Props>) {
         <div
           className={`${Style.containerInput} ${isExpanded ? Style.expanded : ''}`}
           role="search"
-          aria-label={t('search')}>
+          aria-label={t('search.search')}>
           <div className={Style.searchRow}>
             <div
               className={`${Style.input} ${isExpanded ? Style.expandedInput : ''}`}>
@@ -260,7 +251,7 @@ export default function Search({ selectedCategory }: Readonly<Props>) {
                   id="search"
                   ref={refSearchInput}
                   value={inputValue}
-                  aria-label={t('search')}
+                  aria-label={t('search.search')}
                   className={Style.input}
                   placeholder={handlePlaceholder()}
                   autoComplete="off"
@@ -281,7 +272,10 @@ export default function Search({ selectedCategory }: Readonly<Props>) {
               <div
                 className={`${Style.searchControls} ${isExpanded ? Style.expandedControls : ''}`}>
                 {isExpanded && resetButton}
-                <Tooltip text={t('search')} disable={isMobileViewport}>
+                <Tooltip
+                  text={t('search.search')}
+                  disable={isMobileViewport}
+                  suppress={isSearchTooltipDisabled}>
                   <a
                     ref={refSearchButton}
                     className={Style.searchButton}
@@ -289,6 +283,12 @@ export default function Search({ selectedCategory }: Readonly<Props>) {
                     target="_blank"
                     rel="noopener"
                     onClick={handleSearch}
+                    onFocus={() => setIsSearchTooltipDisabled(false)}
+                    onPointerLeave={() => {
+                      if (document.hasFocus()) {
+                        setIsSearchTooltipDisabled(false)
+                      }
+                    }}
                     style={{
                       opacity:
                         isValid && searchSources.length > 0 ? '1' : '.45',
@@ -298,7 +298,7 @@ export default function Search({ selectedCategory }: Readonly<Props>) {
                           : 'none',
                     }}>
                     <ArrowUpRight aria-hidden="true" />
-                    {t('search')}
+                    {t('search.search')}
                   </a>
                 </Tooltip>
                 <SearchVoice display={!isValid} />

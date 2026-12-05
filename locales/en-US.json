@@ -8,6 +8,16 @@
       "title": "Assistant for the Web & AI",
       "description": "Aspiral is an open source assistant to search and discover content across the Web, AI, and trusted sources. Putting people in control of algorithms."
     },
+    "footerBanners": {
+      "donation": {
+        "title": "Support Aspiral",
+        "description": "Help keep Aspiral independent, free, and growing."
+      },
+      "about": {
+        "title": "About Aspiral",
+        "description": "Meet the open-source assistant helping you rediscover the internet."
+      }
+    },
     "notFound": {
       "title": "Page not found",
       "home": "Go to home"
@@ -17,10 +27,9 @@
       "url": "https://forms.gle/US69JvUT1qxYkiF58"
     },
     "welcome": {
-      "goodMorning": "Good morning",
-      "goodAfternoon": "Good afternoon",
-      "goodEvening": "Good evening",
-      "welcomeBack": "Welcome back"
+      "greeting1": "Let’s roll?",
+      "greeting2": "Your internet",
+      "greeting3": "What’s the vibe?"
     },
     "voice": {
       "voice": "Voice search",
@@ -28,7 +37,9 @@
       "stop": "Stop",
       "allow": "Microphone access failed. Check your browser permissions and try again."
     },
-    "widgetSearch": {
+    "search": {
+      "search": "Search",
+      "placeholder": "Search on",
       "history": "History",
       "historyEmpty": "No searches yet.",
       "clearHistory": "Clear history",
@@ -40,32 +51,27 @@
       "privacy": "Privacy"
     },
     "close": "Close",
-    "copyright": "Aspiral is an open source project with collaborative curation. Trademarks and content belong to their respective owners. Created by",
+    "copyright": "Content sources and trademarks belong to their respective owners. Open source project with collaborative curation. Founded by",
     "about": "About",
     "privacy": "Privacy Policy",
     "terms": "Terms of Use",
     "donate": "Donate",
     "accept": "Accept",
     "reject": "Decline",
-    "learnMore": "Meet Aspiral",
     "viewNearbyPlaces": "View nearby places",
     "openApp": "Open app",
-    "placeholder": "Search on",
-    "search": "Search",
     "clear": "Clear",
     "powered": "Powered by",
-    "settings": "Myset",
+    "settings": "Account",
     "theme": "Theme",
     "language": "Language",
     "contribute": "Contribute",
     "trends": "Trending",
-    "stories": "Stories",
     "categories": "Explore something new",
-    "category": "Mode",
     "warnings": {
       "cookies": "Aspiral uses cookies to ensure you get the best experience. Read our ",
-      "torrent": "Warning: The BitTorrent protocol (.torrent) is a legal peer-to-peer file-sharing technology. However, downloading or distributing copyrighted content without authorization may violate laws such as the DMCA. Keep in mind that your ISP can monitor your activity and IP address. Respect copyright laws and use this tool responsibly and ethically.",
-      "darknet": "Warning: The Darknet is a legal network widely used by researchers, journalists, and people seeking privacy under censorship or surveillance. However, it also hosts unmoderated content, scams, and phishing. Always use a dedicated browser like Tor Browser for .onion links, avoid suspicious sites, and report any illegal activity to the appropriate authorities. Follow local laws and use this tool responsibly and ethically."
+      "torrent": "Be careful. The BitTorrent protocol (.torrent) is a legal peer-to-peer file-sharing technology. However, downloading or distributing copyrighted content without authorization may violate laws such as the DMCA. Keep in mind that your ISP can monitor your activity and IP address. Respect copyright laws and use this tool responsibly and ethically.",
+      "darknet": "Be careful. The Darknet is a network used by researchers, journalists, and individuals seeking privacy — or those living under censorship or mass surveillance regimes. It also hosts unmoderated content, scams, and phishing attempts. Avoid suspicious websites and immediately report any illegal activity to the appropriate authorities. You should use a dedicated browser, such as the Tor Browser, to access .onion links. Respect local laws and use this tool responsibly and ethically."
     },
     "confirm": "Ok",
     "edition": "Edition",
@@ -396,7 +402,6 @@
       "name": "News",
       "active": true,
       "name_trends": "Breaking news",
-      "name_stories": "Top stories",
       "description": "Search and follow trusted news sources, including CNN, NY Times, Reuters, BBC, The Guardian, and more.",
       "data": [
         {
@@ -406,14 +411,14 @@
         {
           "name": "CNN",
           "action": "https://edition.cnn.com/search?q=",
-          "videoYoutubeId": "UCupvZG-5ko_eiXAupbDfxWw",
+          "youtubeId": "UCupvZG-5ko_eiXAupbDfxWw",
           "rssUrl": "https://news.google.com/rss/search?q=cnn.com&hl=en-US&gl=US&ceid=US:en",
           "filter": "- CNN"
         },
         {
           "name": "The New York Times",
           "action": "https://www.nytimes.com/search?query=",
-          "videoYoutubeId": "UCqnbDFdCpuN8CMEg0VuEBqA",
+          "youtubeId": "UCqnbDFdCpuN8CMEg0VuEBqA",
           "rssUrl": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
         },
         {
@@ -428,30 +433,6 @@
         {
           "name": "Reuters",
           "action": "https://www.reuters.com/site-search/?query="
-        },
-        {
-          "name": "WSJ",
-          "action": "https://www.wsj.com/search?query="
-        },
-        {
-          "name": "CNBC",
-          "action": "https://www.cnbc.com/search/?query="
-        },
-        {
-          "name": "Bloomberg",
-          "action": "https://www.bloomberg.com/search?query="
-        },
-        {
-          "name": "Forbes",
-          "action": "https://www.forbes.com/search/?q="
-        },
-        {
-          "name": "FT",
-          "action": "https://www.ft.com/search?q="
-        },
-        {
-          "name": "Economist",
-          "action": "https://www.economist.com/search?q="
         },
         {
           "name": "Fox",
@@ -498,66 +479,62 @@
         },
         {
           "name": "BBCWorldService",
-          "videoYoutubeId": "UCQXHTFnQYFTqN0MqmNh9EIA"
+          "youtubeId": "UCQXHTFnQYFTqN0MqmNh9EIA"
         },
         {
           "name": "business",
-          "videoYoutubeId": "UCUMZ7gohGI9HcU9VNsr2FJQ"
+          "youtubeId": "UCUMZ7gohGI9HcU9VNsr2FJQ"
         },
         {
           "name": "TIME",
-          "videoYoutubeId": "UC8Su5vZCXWRag13H53zWVwA",
+          "youtubeId": "UC8Su5vZCXWRag13H53zWVwA",
           "rssUrl": "http://time.com/feed/"
         },
         {
           "name": "Reuters",
-          "videoYoutubeId": "UChqUTb7kYRX8-EiaN3XFrSQ",
+          "youtubeId": "UChqUTb7kYRX8-EiaN3XFrSQ",
           "rssUrl": "https://news.google.com/rss/search?q=when:48h+allinurl:reuters.com&ceid=US:en&hl=en-US&gl=US"
         },
         {
           "name": "NewsweekMag",
-          "videoYoutubeId": "UC2a35q7eyzkfoIusBzdH4Hw"
+          "youtubeId": "UC2a35q7eyzkfoIusBzdH4Hw"
         },
         {
           "name": "Vox",
-          "videoYoutubeId": "UCLXo7UDZvByw2ixzpQCufnA",
+          "youtubeId": "UCLXo7UDZvByw2ixzpQCufnA",
           "rssUrl": "https://www.vox.com/rss/index.xml"
         },
         {
           "name": "markets",
-          "videoYoutubeId": "UCIALMKvObZNtJ6AmdCLP7Lg"
-        },
-        {
-          "name": "CNBC",
-          "videoYoutubeId": "UCvJJ_dzjViJCoLf5uKUTwoA"
+          "youtubeId": "UCIALMKvObZNtJ6AmdCLP7Lg"
         },
         {
           "name": "ABCNews",
-          "videoYoutubeId": "UCBi2mrWuNuyYy4gbM6fU18Q"
+          "youtubeId": "UCBi2mrWuNuyYy4gbM6fU18Q"
         },
         {
           "name": "NBCNews",
-          "videoYoutubeId": "UCeY0bbntWzzVIaj2z3QigXg"
+          "youtubeId": "UCeY0bbntWzzVIaj2z3QigXg"
         },
         {
           "name": "AssociatedPress",
-          "videoYoutubeId": "UC52X5wxOL_s5yw0dQk7NtgA"
+          "youtubeId": "UC52X5wxOL_s5yw0dQk7NtgA"
         },
         {
           "name": "aljazeeraenglish",
-          "videoYoutubeId": "UCNye-wNBqNL5ZzHSJj3l8Bg"
+          "youtubeId": "UCNye-wNBqNL5ZzHSJj3l8Bg"
         },
         {
           "name": "euronews",
-          "videoYoutubeId": "UCSrZ3UV4jOidv8ppoVuvW9Q"
+          "youtubeId": "UCSrZ3UV4jOidv8ppoVuvW9Q"
         },
         {
           "name": "CBSNews",
-          "videoYoutubeId": "UC8p1vwvWtl6T73JiExfWs1g"
+          "youtubeId": "UC8p1vwvWtl6T73JiExfWs1g"
         },
         {
           "name": "The Washington Post",
-          "videoYoutubeId": "UCHd62-u_v4DvJ8TCFtpi4GA",
+          "youtubeId": "UCHd62-u_v4DvJ8TCFtpi4GA",
           "rssUrl": "https://feeds.washingtonpost.com/rss/world"
         },
         {
@@ -568,7 +545,7 @@
           "name": "The Guardian",
           "action": "https://www.google.co.uk/search?as_sitesearch=www.theguardian.com&q=",
           "rssUrl": "https://www.theguardian.com/international/rss",
-          "videoYoutubeId": "UCHpw8xwDNhU9gdohEcJu4aA"
+          "youtubeId": "UCHpw8xwDNhU9gdohEcJu4aA"
         },
         {
           "name": "Politico",
@@ -605,11 +582,265 @@
       ]
     },
     {
+      "name": "Business",
+      "active": true,
+      "data": [
+        {
+          "name": "Google Finance",
+          "action": "https://google.com/finance/quote/"
+        },
+        {
+          "name": "finviz",
+          "action": "https://finviz.com/search.ashx?p="
+        },
+        {
+          "name": "The Economist",
+          "rssUrl": "https://www.economist.com/finance-and-economics/rss.xml"
+        },
+
+        {
+          "name": "CNBC",
+          "action": "https://www.cnbc.com/search/?query=",
+          "youtubeId": "UCvJJ_dzjViJCoLf5uKUTwoA",
+          "rssUrl": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114",
+          "rssUrlLegacy": "https://www.cnbc.com/id/100003114/device/rss/rss.html"
+        },
+        {
+          "name": "Bloomberg",
+          "action": "https://www.bloomberg.com/search?query=",
+          "rssUrl": "https://news.google.com/rss/search?q=bloomberg.com&ceid=US:en&hl=en-US&gl=US"
+        },
+        {
+          "name": "Forbes",
+          "action": "https://www.forbes.com/search/?q="
+        },
+
+        {
+          "name": "Economist",
+          "action": "https://www.economist.com/search?q="
+        },
+        {
+          "name": "Financial Times",
+          "action": "https://www.ft.com/search?q=",
+          "rssUrl": "https://www.ft.com/world?format=rss"
+        },
+        {
+          "name": "WSJ",
+          "action": "https://www.wsj.com/search?query=",
+          "rssUrl": "https://feeds.a.dj.com/rss/RSSWorldNews.xml"
+        },
+        {
+          "name": "Fortune",
+          "rssUrl": "https://fortune.com/feed/"
+        },
+        {
+          "name": "Fast Company",
+          "rssUrl": "https://www.fastcompany.com/latest/rss"
+        },
+        {
+          "name": "Business Insider",
+          "rssUrl": "https://www.businessinsider.com/rss"
+        },
+        {
+          "name": "Quartz",
+          "rssUrl": "https://qz.com/feed"
+        },
+        {
+          "name": "Forbes",
+          "rssUrl": "https://news.google.com/rss/search?q=when:72h+allinurl:forbes.com&ceid=US:en&hl=en-US&gl=US"
+        },
+        {
+          "name": "Inc",
+          "rssUrl": "https://www.inc.com/rss/"
+        },
+        {
+          "name": "Entrepreneur",
+          "rssUrl": "https://www.entrepreneur.com/latest.rss"
+        }
+      ]
+    },
+    {
+      "name": "Sport",
+      "active": true,
+      "name_trends": "Latest sports",
+      "description": "Follow sports coverage from trusted sources.",
+      "data": [
+        {
+          "name": "ESPN",
+          "rssUrl": "https://www.espn.com/espn/rss/news"
+        },
+        {
+          "name": "Sports Illustrated",
+          "rssUrl": "https://www.si.com/feed"
+        },
+        {
+          "name": "Yahoo Sports",
+          "rssUrl": "https://sports.yahoo.com/rss/"
+        },
+        {
+          "name": "Bleacher Report",
+          "rssUrl": "https://feeds.bleacherreport.com/articles"
+        },
+        {
+          "name": "FOX Sports",
+          "rssUrl": "https://api.foxsports.com/v2/content/optimized-rss?partnerKey=MB0Wehpmuj2lUhuRhQaafhBjAJqaPU244mlTDK1i&aggregateId=7f83e8ca-6701-5ea0-96ee-072636b67336"
+        },
+        {
+          "name": "Deadspin",
+          "rssUrl": "https://deadspin.com/rss"
+        }
+      ]
+    },
+    {
+      "name": "Culture",
+      "active": true,
+      "name_trends": "Culture news",
+      "description": "Follow arts, culture, and entertainment coverage.",
+      "data": [
+        {
+          "name": "New Yorker",
+          "rssUrl": "https://www.newyorker.com/feed/rss"
+        },
+        {
+          "name": "Variety",
+          "rssUrl": "https://variety.com/feed"
+        },
+        {
+          "name": "Hollywood Reporter",
+          "rssUrl": "https://www.hollywoodreporter.com/feed/rss/"
+        },
+        {
+          "name": "Billboard",
+          "rssUrl": "https://www.billboard.com/feed/"
+        },
+        {
+          "name": "EW",
+          "rssUrl": "https://feeds-api.dotdashmeredith.com/v1/rss/google/06e092d0-4dff-468a-93db-8d6a995730b4"
+        },
+        {
+          "name": "IMDb",
+          "rssUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_vz6SvmIkYs1_H3Wv2SKlg"
+        },
+        {
+          "name": "Pitchfork",
+          "rssUrl": "https://pitchfork.com/feed/feed-news/rss"
+        },
+        {
+          "name": "Rolling Stone",
+          "rssUrl": "https://www.rollingstone.com/feed/"
+        },
+        {
+          "name": "AV Club",
+          "rssUrl": "https://www.avclub.com/rss"
+        },
+        {
+          "name": "Vulture",
+          "rssUrl": "https://www.vulture.com/feeds/flipboard.rss"
+        },
+        {
+          "name": "People",
+          "rssUrl": "https://feeds-api.dotdashmeredith.com/v1/rss/google/6bb3396f-8157-4dc5-8fcf-c1bd9d415be8"
+        },
+        {
+          "name": "Vice",
+          "rssUrl": "https://www.vice.com/en/rss"
+        },
+        {
+          "name": "BuzzFeed",
+          "rssUrl": "https://www.buzzfeed.com/feed.xml"
+        },
+        {
+          "name": "Aeon",
+          "rssUrl": "https://aeon.co/feed.rss"
+        }
+      ]
+    },
+    {
+      "name": "Tech",
+      "name_translated": "Technology",
+      "active": true,
+      "name_trends": "Latest in tech",
+      "description": "Follow technology coverage from trusted sources.",
+      "data": [
+        {
+          "name": "The Verge",
+          "rssUrl": "http://www.theverge.com/rss/index.xml"
+        },
+        {
+          "name": "TechCrunch",
+          "rssUrl": "https://techcrunch.com/feed/"
+        },
+        {
+          "name": "MIT Technology Review",
+          "rssUrl": "https://www.technologyreview.com/feed"
+        },
+        {
+          "name": "Arstechnica",
+          "rssUrl": "http://feeds.arstechnica.com/arstechnica/index"
+        },
+        {
+          "name": "404 Media",
+          "rssUrl": "https://www.404media.co/rss/"
+        },
+        {
+          "name": "Computerworld",
+          "rssUrl": "https://www.computerworld.com/feed/"
+        },
+        {
+          "name": "VentureBeat",
+          "rssUrl": "https://venturebeat.com/feed"
+        },
+        {
+          "name": "Platformer",
+          "rssUrl": "https://www.platformer.news/rss/"
+        },
+        {
+          "name": "Stratechery",
+          "rssUrl": "https://stratechery.com/feed"
+        },
+        {
+          "name": "Rest of World",
+          "rssUrl": "https://restofworld.org/feed/latest"
+        },
+        {
+          "name": "Engadget",
+          "rssUrl": "https://www.engadget.com/rss.xml"
+        },
+        {
+          "name": "Wired",
+          "rssUrl": "https://www.wired.com/feed/"
+        },
+        {
+          "name": "ZDNet",
+          "rssUrl": "https://www.zdnet.com/news/rss.xml"
+        },
+        {
+          "name": "CNET",
+          "rssUrl": "https://www.cnet.com/rss/news/"
+        },
+        {
+          "name": "Futurism",
+          "rssUrl": "https://futurism.com/feed"
+        },
+        {
+          "name": "The Next Web",
+          "rssUrl": "https://thenextweb.com/feed/"
+        },
+        {
+          "name": "Gizmodo",
+          "rssUrl": "https://gizmodo.com/rss"
+        },
+        {
+          "name": "Mashable",
+          "rssUrl": "https://mashable.com/feeds/rss/tech"
+        }
+      ]
+    },
+    {
       "name": "Videos",
       "name_translated": "Movie & TV",
       "active": true,
       "name_trends": "Watch something new",
-      "name_stories": "Buzz videos",
       "description": "Search videos on YouTube, Twitch, IMDb, Netflix, Prime Video, Disney+, HBO Max, and more.",
       "data": [
         {
@@ -686,114 +917,43 @@
         },
         {
           "name": "Fandango",
-          "videoYoutubeId": "UCMawOL0n6QekxpuVanT_KRA"
+          "youtubeId": "UCMawOL0n6QekxpuVanT_KRA"
         },
         {
           "name": "imdb",
-          "videoYoutubeId": "UC_vz6SvmIkYs1_H3Wv2SKlg"
+          "youtubeId": "UC_vz6SvmIkYs1_H3Wv2SKlg"
         },
         {
           "name": "RottenTomatoesTRAILERS",
-          "videoYoutubeId": "UCi8e0iOVk1fEOogdfu4YgfA"
+          "youtubeId": "UCi8e0iOVk1fEOogdfu4YgfA"
         },
         {
           "name": "variety",
-          "videoYoutubeId": "UCgRQHK8Ttr1j9xCEpCAlgbQ"
+          "youtubeId": "UCgRQHK8Ttr1j9xCEpCAlgbQ"
         },
         {
           "name": "Netflix",
-          "videoYoutubeId": "UCWOA1ZGywLbqmigxE4Qlvuw"
+          "youtubeId": "UCWOA1ZGywLbqmigxE4Qlvuw"
         },
         {
           "name": "PrimeVideo",
-          "videoYoutubeId": "UCQJWtTnAHhEG5w4uN0udnUQ"
+          "youtubeId": "UCQJWtTnAHhEG5w4uN0udnUQ"
         },
         {
           "name": "disneyplus",
-          "videoYoutubeId": "UCIrgJInjLS2BhlHOMDW7v0g"
+          "youtubeId": "UCIrgJInjLS2BhlHOMDW7v0g"
         },
         {
           "name": "AppleTV",
-          "videoYoutubeId": "UC1Myj674wRVXB9I4c6Hm5zA"
+          "youtubeId": "UC1Myj674wRVXB9I4c6Hm5zA"
         },
         {
           "name": "StreamOnMax",
-          "videoYoutubeId": "UCx-KWLTKlB83hDI6UKECtJQ"
+          "youtubeId": "UCx-KWLTKlB83hDI6UKECtJQ"
         },
         {
           "name": "VICE",
-          "videoYoutubeId": "UCn8zNIfYAQNdrFRrr8oibKw"
-        }
-      ]
-    },
-    {
-      "name": "Design",
-      "active": true,
-      "description": "Search images on Pinterest, Unsplash, GIPHY, Flickr, Pexels, and more.",
-      "data": [
-        {
-          "name": "Pinterest",
-          "action": "https://pinterest.com/search/pins/?q="
-        },
-        {
-          "name": "Unsplash",
-          "action": "https://unsplash.com/s/photos/"
-        },
-        {
-          "name": "GIPHY",
-          "action": "https://giphy.com/search/"
-        },
-        {
-          "name": "Flickr",
-          "action": "https://www.flickr.com/search/?text="
-        },
-        {
-          "name": "Pexels",
-          "action": "https://www.pexels.com/search/"
-        },
-        {
-          "name": "Openverse",
-          "action": "https://openverse.org/search/?q="
-        },
-        {
-          "name": "Freepik",
-          "action": "https://www.freepik.com/search?query="
-        },
-        {
-          "name": "Pixabay",
-          "action": "https://pixabay.com/photos/search/"
-        },
-        {
-          "name": "Adobe Stock",
-          "action": "https://stock.adobe.com/search?k="
-        },
-        {
-          "name": "Getty Images",
-          "action": "https://www.gettyimages.com/photos/"
-        },
-        {
-          "name": "Shutterstock",
-          "action": "https://www.shutterstock.com/search/"
-        },
-        {
-          "name": "500px",
-          "action": "https://500px.com/search?q="
-        },
-        {
-          "name": "Imgur",
-          "action": "https://imgur.com/search?q="
-        },
-        {
-          "name": "DeviantArt",
-          "action": "https://www.deviantart.com/?q="
-        },
-        {
-          "name": "Dribbble",
-          "action": "https://dribbble.com/search?q="
-        },
-        {
-          "name": "Behance",
-          "action": "https://www.behance.net/search?search="
+          "youtubeId": "UCn8zNIfYAQNdrFRrr8oibKw"
         }
       ]
     },
@@ -801,18 +961,17 @@
       "name": "Music",
       "active": true,
       "name_trends": "Listen something new",
-      "name_stories": "Inside the scene",
       "description": "Search across music platforms like Spotify, Apple Music, SoundCloud, YouTube Music, Amazon Music, Deezer, and more.",
       "data": [
         {
           "name": "Spotify",
           "action": "https://open.spotify.com/search/",
-          "videoYoutubeId": "UCRMqQWxCWE0VMvtUElm-rEA"
+          "youtubeId": "UCRMqQWxCWE0VMvtUElm-rEA"
         },
         {
           "name": "Apple Music",
           "action": "https://music.apple.com/search?term=",
-          "videoYoutubeId": "UCBv7HEHuVlNAELGi5XJd85Q"
+          "youtubeId": "UCBv7HEHuVlNAELGi5XJd85Q"
         },
         {
           "name": "SoundCloud",
@@ -825,12 +984,12 @@
         {
           "name": "Amazon Music",
           "action": "https://music.amazon.com/search/",
-          "videoYoutubeId": "UCPqftlDSXpl3V4u044KT88w"
+          "youtubeId": "UCPqftlDSXpl3V4u044KT88w"
         },
         {
           "name": "Deezer",
           "action": "https://www.deezer.com/search/",
-          "videoYoutubeId": "UCwaAZDbtjUxxo_38V_dG7Bg"
+          "youtubeId": "UCwaAZDbtjUxxo_38V_dG7Bg"
         },
         {
           "name": "TIDAL",
@@ -863,7 +1022,7 @@
         {
           "name": "Genius",
           "action": "https://genius.com/search?q=",
-          "videoYoutubeId": "UCyFZMEnm1il5Wv3a6tPscbA"
+          "youtubeId": "UCyFZMEnm1il5Wv3a6tPscbA"
         },
         {
           "name": "Musixmatch",
@@ -883,47 +1042,47 @@
         },
         {
           "name": "pitchfork",
-          "videoYoutubeId": "UC7kI8WjpCfFoMSNDuRh_4lA"
+          "youtubeId": "UC7kI8WjpCfFoMSNDuRh_4lA"
         },
         {
           "name": "npr music",
-          "videoYoutubeId": "UC4eYXhJI4-7wSWc8UNRwD4A"
+          "youtubeId": "UC4eYXhJI4-7wSWc8UNRwD4A"
         },
         {
           "name": "rollingstone",
-          "videoYoutubeId": "UC-JblcinswY50lrUdSaRNEg"
+          "youtubeId": "UC-JblcinswY50lrUdSaRNEg"
         },
         {
           "name": "BBCMusic",
-          "videoYoutubeId": "UCZtDUmC3W7j25XHZWFT_XgQ"
+          "youtubeId": "UCZtDUmC3W7j25XHZWFT_XgQ"
         },
         {
           "name": "altpress",
-          "videoYoutubeId": "UCH_TWswNlSRz9LtnpWOmA2Q"
+          "youtubeId": "UCH_TWswNlSRz9LtnpWOmA2Q"
         },
         {
           "name": "Billboard",
-          "videoYoutubeId": "UCsVcseUYbYjldc-XgcsiEbg"
+          "youtubeId": "UCsVcseUYbYjldc-XgcsiEbg"
         },
         {
           "name": "MTV",
-          "videoYoutubeId": "UCxAICW_LdkfFYwTqTHHE0vg"
+          "youtubeId": "UCxAICW_LdkfFYwTqTHHE0vg"
         },
         {
           "name": "BBC Radio 2",
-          "videoYoutubeId": "UCYw-R4_yue3aGJu1xDO6cog"
+          "youtubeId": "UCYw-R4_yue3aGJu1xDO6cog"
         },
         {
           "name": "1027 KIIS FM",
-          "videoYoutubeId": "UC4-76M8LX89Notl9sRCD6Zg"
+          "youtubeId": "UC4-76M8LX89Notl9sRCD6Zg"
         },
         {
           "name": "kexp",
-          "videoYoutubeId": "UC3I2GFN_F8WudD_2jUZbojA"
+          "youtubeId": "UC3I2GFN_F8WudD_2jUZbojA"
         },
         {
           "name": "SoundGuys",
-          "videoYoutubeId": "UC3lJL1pUvQ2Ih2qZ-4ozrLw"
+          "youtubeId": "UC3lJL1pUvQ2Ih2qZ-4ozrLw"
         }
       ]
     },
@@ -1068,7 +1227,6 @@
       "name": "Academic",
       "active": true,
       "name_trends": "Most cited topics",
-      "name_stories": "Scientific stories",
       "description": "Search academic resources on Google Scholar, Wikipedia, ResearchGate, JSTOR, CORE, PLOS ONE, arXiv, and more.",
       "data": [
         {
@@ -1201,7 +1359,6 @@
       "name": "Code",
       "active": true,
       "name_trends": "Top repositories",
-      "name_stories": "Community updates",
       "description": "Search code on GitHub, Stack Overflow, Sourcegraph, CodePen, and more.",
       "data": [
         {
@@ -1290,51 +1447,122 @@
         },
         {
           "name": "ThePrimeagen",
-          "videoYoutubeId": "UC8ENHE5xdFSwx71u3fDH5Xw"
+          "youtubeId": "UC8ENHE5xdFSwx71u3fDH5Xw"
         },
         {
           "name": "Fireship",
-          "videoYoutubeId": "UCsBjURrPoezykLs9EqgamOA"
+          "youtubeId": "UCsBjURrPoezykLs9EqgamOA"
         },
         {
           "name": "freecodecamp",
-          "videoYoutubeId": "UC8butISFwT-Wl7EV0hUK0BQ"
+          "youtubeId": "UC8butISFwT-Wl7EV0hUK0BQ"
         },
         {
           "name": "MicrosoftDeveloper",
-          "videoYoutubeId": "UCsMica-v34Irf9KVTh6xx-g"
+          "youtubeId": "UCsMica-v34Irf9KVTh6xx-g"
         },
         {
           "name": "GoogleDevelopers",
-          "videoYoutubeId": "UC_x5XG1OV2P6uZZ5FSM9Ttw"
+          "youtubeId": "UC_x5XG1OV2P6uZZ5FSM9Ttw"
         },
         {
           "name": "AppleDeveloper",
-          "videoYoutubeId": "UCwrVwiJllwhJUKXKmjLcckQ"
+          "youtubeId": "UCwrVwiJllwhJUKXKmjLcckQ"
         },
         {
           "name": "TraversyMedia",
-          "videoYoutubeId": "UC29ju8bIPH5as8OGnQzwJyA"
+          "youtubeId": "UC29ju8bIPH5as8OGnQzwJyA"
         },
         {
           "name": "NetNinja",
-          "videoYoutubeId": "UCW5YeuERMmlnqo4oq8vwUpg"
+          "youtubeId": "UCW5YeuERMmlnqo4oq8vwUpg"
         },
         {
           "name": "ByteByteGo",
-          "videoYoutubeId": "UCZgt6AzoyjslHTC9dz0UoTw"
+          "youtubeId": "UCZgt6AzoyjslHTC9dz0UoTw"
         },
         {
           "name": "KevinPowell",
-          "videoYoutubeId": "UCJZv4d5rbIKd4QHMPkcABCw"
+          "youtubeId": "UCJZv4d5rbIKd4QHMPkcABCw"
         },
         {
           "name": "akshaymarch7",
-          "videoYoutubeId": "UC3N9i_KvKZYP4F84FPIzgPQ"
+          "youtubeId": "UC3N9i_KvKZYP4F84FPIzgPQ"
         },
         {
           "name": "TechWithTim",
-          "videoYoutubeId": "UC4JX40jDee_tINbkjycV4Sg"
+          "youtubeId": "UC4JX40jDee_tINbkjycV4Sg"
+        }
+      ]
+    },
+    {
+      "name": "Design",
+      "active": true,
+      "description": "Search images on Pinterest, Unsplash, GIPHY, Flickr, Pexels, and more.",
+      "data": [
+        {
+          "name": "Pinterest",
+          "action": "https://pinterest.com/search/pins/?q="
+        },
+        {
+          "name": "Unsplash",
+          "action": "https://unsplash.com/s/photos/"
+        },
+        {
+          "name": "GIPHY",
+          "action": "https://giphy.com/search/"
+        },
+        {
+          "name": "Flickr",
+          "action": "https://www.flickr.com/search/?text="
+        },
+        {
+          "name": "Pexels",
+          "action": "https://www.pexels.com/search/"
+        },
+        {
+          "name": "Openverse",
+          "action": "https://openverse.org/search/?q="
+        },
+        {
+          "name": "Freepik",
+          "action": "https://www.freepik.com/search?query="
+        },
+        {
+          "name": "Pixabay",
+          "action": "https://pixabay.com/photos/search/"
+        },
+        {
+          "name": "Adobe Stock",
+          "action": "https://stock.adobe.com/search?k="
+        },
+        {
+          "name": "Getty Images",
+          "action": "https://www.gettyimages.com/photos/"
+        },
+        {
+          "name": "Shutterstock",
+          "action": "https://www.shutterstock.com/search/"
+        },
+        {
+          "name": "500px",
+          "action": "https://500px.com/search?q="
+        },
+        {
+          "name": "Imgur",
+          "action": "https://imgur.com/search?q="
+        },
+        {
+          "name": "DeviantArt",
+          "action": "https://www.deviantart.com/?q="
+        },
+        {
+          "name": "Dribbble",
+          "action": "https://dribbble.com/search?q="
+        },
+        {
+          "name": "Behance",
+          "action": "https://www.behance.net/search?search="
         }
       ]
     },
@@ -1342,7 +1570,6 @@
       "name": "Apps",
       "active": true,
       "name_trends": "Trending apps",
-      "name_stories": "Tech news",
       "description": "Search apps on Google Play, App Store, Microsoft Store, Chrome Web Store, Meta Quest, Apple Vision Pro, and more.",
       "data": [
         {
@@ -1420,54 +1647,54 @@
         },
         {
           "name": "TheVerge",
-          "videoYoutubeId": "UCddiUEpeqJcYeBxX1IVBKvQ"
+          "youtubeId": "UCddiUEpeqJcYeBxX1IVBKvQ"
         },
         {
           "name": "mkbhd",
-          "videoYoutubeId": "UCBJycsmduvYEL83R_U4JriQ"
+          "youtubeId": "UCBJycsmduvYEL83R_U4JriQ"
         },
         {
           "name": "LinusTechTips",
-          "videoYoutubeId": "UCXuqSBlHAE6Xw-yeJA0Tunw"
+          "youtubeId": "UCXuqSBlHAE6Xw-yeJA0Tunw"
         },
         {
           "name": "CNET",
-          "videoYoutubeId": "UCOmcA3f_RrH6b9NmcNa4tdg",
+          "youtubeId": "UCOmcA3f_RrH6b9NmcNa4tdg",
           "rssUrl": "https://www.cnet.com/rss/news/"
         },
         {
           "name": "techlinked",
-          "videoYoutubeId": "UCeeFfhMcJa1kjtfZAGskOCA"
+          "youtubeId": "UCeeFfhMcJa1kjtfZAGskOCA"
         },
         {
           "name": "WIRED",
-          "videoYoutubeId": "UCftwRNsjfRo08xYE31tkiyw",
+          "youtubeId": "UCftwRNsjfRo08xYE31tkiyw",
           "rssUrl": "https://www.wired.com/feed/"
         },
         {
           "name": "Engadget",
-          "videoYoutubeId": "UC-6OW5aJYBFM33zXQlBKPNA",
+          "youtubeId": "UC-6OW5aJYBFM33zXQlBKPNA",
           "rssUrl": "https://www.engadget.com/rss.xml"
         },
         {
           "name": "Mrwhosetheboss",
-          "videoYoutubeId": "UCMiJRAwDNSNzuYeN2uWa0pA"
+          "youtubeId": "UCMiJRAwDNSNzuYeN2uWa0pA"
         },
         {
           "name": "iJustine",
-          "videoYoutubeId": "UCey_c7U86mJGz1VJWH5CYPA"
+          "youtubeId": "UCey_c7U86mJGz1VJWH5CYPA"
         },
         {
           "name": "unboxtherapy",
-          "videoYoutubeId": "UCsTcErHg8oDvUnTzoqsYeNw"
+          "youtubeId": "UCsTcErHg8oDvUnTzoqsYeNw"
         },
         {
           "name": "Dave2D",
-          "videoYoutubeId": "UCVYamHliCI9rw1tHR1xbkfw"
+          "youtubeId": "UCVYamHliCI9rw1tHR1xbkfw"
         },
         {
           "name": "TwoMinutePapers",
-          "videoYoutubeId": "UCbfYPyITQ-7l4upoX8nvctg"
+          "youtubeId": "UCbfYPyITQ-7l4upoX8nvctg"
         },
         {
           "name": "The Verge",
@@ -1531,74 +1758,11 @@
         }
       ]
     },
-    {
-      "name": "Business",
-      "active": true,
-      "data": [
-        {
-          "name": "Google Finance",
-          "action": "https://google.com/finance/quote/"
-        },
-        {
-          "name": "finviz",
-          "action": "https://finviz.com/search.ashx?p="
-        },
-        {
-          "name": "The Economist",
-          "rssUrl": "https://www.economist.com/finance-and-economics/rss.xml"
-        },
-        {
-          "name": "Financial Times",
-          "rssUrl": "https://www.ft.com/world?format=rss"
-        },
-        {
-          "name": "WSJ",
-          "rssUrl": "https://feeds.a.dj.com/rss/RSSWorldNews.xml"
-        },
-        {
-          "name": "Bloomberg",
-          "rssUrl": "https://news.google.com/rss/search?q=when:24h+allinurl:bloomberg.com&ceid=US:en&hl=en-US&gl=US"
-        },
-        {
-          "name": "Fortune",
-          "rssUrl": "https://fortune.com/feed/"
-        },
-        {
-          "name": "CNBC",
-          "rssUrl": "https://www.cnbc.com/id/100003114/device/rss/rss.html"
-        },
-        {
-          "name": "Fast Company",
-          "rssUrl": "https://www.fastcompany.com/latest/rss"
-        },
-        {
-          "name": "Business Insider",
-          "rssUrl": "https://www.businessinsider.com/rss"
-        },
-        {
-          "name": "Quartz",
-          "rssUrl": "https://qz.com/feed"
-        },
-        {
-          "name": "Forbes",
-          "rssUrl": "https://news.google.com/rss/search?q=when:72h+allinurl:forbes.com&ceid=US:en&hl=en-US&gl=US"
-        },
-        {
-          "name": "Inc",
-          "rssUrl": "https://www.inc.com/rss/"
-        },
-        {
-          "name": "Entrepreneur",
-          "rssUrl": "https://www.entrepreneur.com/latest.rss"
-        }
-      ]
-    },
+
     {
       "name": "Fact-Check",
-      "name_translated": "Factcheck",
       "active": true,
       "name_trends": "Breaking checks",
-      "name_stories": "Verified stories",
       "description": "Fact-checking and verification",
       "data": [
         {
@@ -1624,109 +1788,11 @@
         }
       ]
     },
-    {
-      "name": "Sport",
-      "active": true,
-      "name_trends": "Latest sports",
-      "name_stories": "Top stories",
-      "description": "Follow sports coverage from trusted sources.",
-      "data": [
-        {
-          "name": "ESPN",
-          "rssUrl": "https://www.espn.com/espn/rss/news"
-        },
-        {
-          "name": "FOX Sports",
-          "rssUrl": "https://api.foxsports.com/v2/content/optimized-rss?partnerKey=MB0Wehpmuj2lUhuRhQaafhBjAJqaPU244mlTDK1i&aggregateId=7f83e8ca-6701-5ea0-96ee-072636b67336"
-        },
-        {
-          "name": "Yahoo Sports",
-          "rssUrl": "https://sports.yahoo.com/rss/"
-        },
-        {
-          "name": "Bleacher Report",
-          "rssUrl": "https://feeds.bleacherreport.com/articles"
-        },
-        {
-          "name": "90min",
-          "rssUrl": "https://www.90min.com/posts.rss"
-        },
-        {
-          "name": "Deadspin",
-          "rssUrl": "https://deadspin.com/rss"
-        }
-      ]
-    },
-    {
-      "name": "Culture",
-      "active": true,
-      "name_trends": "Culture news",
-      "name_stories": "Top stories",
-      "description": "Follow arts, culture, and entertainment coverage.",
-      "data": [
-        {
-          "name": "New Yorker",
-          "rssUrl": "https://www.newyorker.com/feed/rss"
-        },
-        {
-          "name": "Variety",
-          "rssUrl": "https://variety.com/feed"
-        },
-        {
-          "name": "Hollywood Reporter",
-          "rssUrl": "https://www.hollywoodreporter.com/feed/rss/"
-        },
-        {
-          "name": "Billboard",
-          "rssUrl": "https://www.billboard.com/feed/"
-        },
-        {
-          "name": "EW",
-          "rssUrl": "https://feeds-api.dotdashmeredith.com/v1/rss/google/06e092d0-4dff-468a-93db-8d6a995730b4"
-        },
-        {
-          "name": "IMDb",
-          "rssUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_vz6SvmIkYs1_H3Wv2SKlg"
-        },
-        {
-          "name": "Pitchfork",
-          "rssUrl": "https://pitchfork.com/feed/feed-news/rss"
-        },
-        {
-          "name": "Rolling Stone",
-          "rssUrl": "https://www.rollingstone.com/feed/"
-        },
-        {
-          "name": "AV Club",
-          "rssUrl": "https://www.avclub.com/rss"
-        },
-        {
-          "name": "Vulture",
-          "rssUrl": "https://www.vulture.com/feeds/flipboard.rss"
-        },
-        {
-          "name": "People",
-          "rssUrl": "https://feeds-api.dotdashmeredith.com/v1/rss/google/6bb3396f-8157-4dc5-8fcf-c1bd9d415be8"
-        },
-        {
-          "name": "Vice",
-          "rssUrl": "https://www.vice.com/en/rss"
-        },
-        {
-          "name": "BuzzFeed",
-          "rssUrl": "https://www.buzzfeed.com/feed.xml"
-        },
-        {
-          "name": "Aeon",
-          "rssUrl": "https://aeon.co/feed.rss"
-        }
-      ]
-    },
+
     {
       "name": "Games",
       "active": true,
       "name_trends": "Latest gaming news",
-      "name_stories": "Top stories",
       "description": "Follow gaming coverage.",
       "data": [
         {
@@ -1739,7 +1805,8 @@
         },
         {
           "name": "Kotaku",
-          "rssUrl": "https://kotaku.com/rss"
+          "rssUrl": "https://kotaku.com/feed",
+          "legacy": true
         },
         {
           "name": "GameSpot",
@@ -1750,7 +1817,7 @@
           "rssUrl": "https://www.pcgamer.com/rss"
         },
         {
-          "name": "RPS",
+          "name": "Rock Paper Shotgun",
           "rssUrl": "https://www.rockpapershotgun.com/feed"
         }
       ]
@@ -1759,7 +1826,6 @@
       "name": "Startups",
       "active": true,
       "name_trends": "Trending discoveries",
-      "name_stories": "Popular stories",
       "description": "Discover independent and community-driven stories.",
       "data": [
         {
@@ -1772,93 +1838,11 @@
         }
       ]
     },
-    {
-      "name": "Tech",
-      "name_translated": "Technology",
-      "active": true,
-      "name_trends": "Latest in tech",
-      "name_stories": "Top tech stories",
-      "description": "Follow technology coverage from trusted sources.",
-      "data": [
-        {
-          "name": "The Verge",
-          "rssUrl": "http://www.theverge.com/rss/index.xml"
-        },
-        {
-          "name": "TechCrunch",
-          "rssUrl": "https://techcrunch.com/feed/"
-        },
-        {
-          "name": "MIT Technology Review",
-          "rssUrl": "https://www.technologyreview.com/feed"
-        },
-        {
-          "name": "Arstechnica",
-          "rssUrl": "http://feeds.arstechnica.com/arstechnica/index"
-        },
-        {
-          "name": "404 Media",
-          "rssUrl": "https://www.404media.co/rss/"
-        },
-        {
-          "name": "Computerworld",
-          "rssUrl": "https://www.computerworld.com/feed/"
-        },
-        {
-          "name": "VentureBeat",
-          "rssUrl": "https://venturebeat.com/feed"
-        },
-        {
-          "name": "Platformer",
-          "rssUrl": "https://www.platformer.news/rss/"
-        },
-        {
-          "name": "Stratechery",
-          "rssUrl": "https://stratechery.com/feed"
-        },
-        {
-          "name": "Rest of World",
-          "rssUrl": "https://restofworld.org/feed/latest"
-        },
-        {
-          "name": "Engadget",
-          "rssUrl": "https://www.engadget.com/rss.xml"
-        },
-        {
-          "name": "Wired",
-          "rssUrl": "https://www.wired.com/feed/"
-        },
-        {
-          "name": "ZDNet",
-          "rssUrl": "https://www.zdnet.com/news/rss.xml"
-        },
-        {
-          "name": "CNET",
-          "rssUrl": "https://www.cnet.com/rss/news/"
-        },
-        {
-          "name": "Futurism",
-          "rssUrl": "https://futurism.com/feed"
-        },
-        {
-          "name": "The Next Web",
-          "rssUrl": "https://thenextweb.com/feed/"
-        },
-        {
-          "name": "Gizmodo",
-          "rssUrl": "https://gizmodo.com/rss"
-        },
-        {
-          "name": "Mashable",
-          "rssUrl": "https://mashable.com/feeds/rss/tech"
-        }
-      ]
-    },
+
     {
       "name": "Science",
       "active": true,
       "name_trends": "Latest in science",
-      "name_stories": "Science stories",
       "description": "Explore science news and research from NASA, Nature, Science, Scientific American, and more.",
       "data": [
         {
@@ -1868,7 +1852,7 @@
         {
           "name": "NASA",
           "action": "https://www.nasa.gov/search/?q=",
-          "videoYoutubeId": "UCLA_DiR1FfKNvjuUpBHmylQ"
+          "youtubeId": "UCLA_DiR1FfKNvjuUpBHmylQ"
         },
         {
           "name": "LiveScience",
@@ -1925,39 +1909,39 @@
         },
         {
           "name": "NatureVideoChannel",
-          "videoYoutubeId": "UC7c8mE90qCtu11z47U0KErg"
+          "youtubeId": "UC7c8mE90qCtu11z47U0KErg"
         },
         {
           "name": "NewScientist",
-          "videoYoutubeId": "UCt5OA3LingpZBeEyPYmputQ"
+          "youtubeId": "UCt5OA3LingpZBeEyPYmputQ"
         },
         {
           "name": "scientificamerican",
-          "videoYoutubeId": "UC_xYMXx_-mAzheKyEtwtCAQ"
+          "youtubeId": "UC_xYMXx_-mAzheKyEtwtCAQ"
         },
         {
           "name": "TheRoyalInstitution",
-          "videoYoutubeId": "UCYeF244yNGuFefuFKqxIAXw"
+          "youtubeId": "UCYeF244yNGuFefuFKqxIAXw"
         },
         {
           "name": "QuantaScienceChannel",
-          "videoYoutubeId": "UCTpmmkp1E4nmZqWPS-dl5bg"
+          "youtubeId": "UCTpmmkp1E4nmZqWPS-dl5bg"
         },
         {
           "name": "bigthink",
-          "videoYoutubeId": "UCvQECJukTDE2i6aCoMnS-Vg"
+          "youtubeId": "UCvQECJukTDE2i6aCoMnS-Vg"
         },
         {
           "name": "kurzgesagt",
-          "videoYoutubeId": "UCsXVk37bltHxD1rDPwtNM8Q"
+          "youtubeId": "UCsXVk37bltHxD1rDPwtNM8Q"
         },
         {
           "name": "veritasium",
-          "videoYoutubeId": "UCHnyfMqiRRG1u-2MsSQLbXA"
+          "youtubeId": "UCHnyfMqiRRG1u-2MsSQLbXA"
         },
         {
           "name": "ScienceMagazine",
-          "videoYoutubeId": "UCv0aU2eKry3kdSTnFa8QAWA"
+          "youtubeId": "UCv0aU2eKry3kdSTnFa8QAWA"
         }
       ]
     },
@@ -1965,7 +1949,6 @@
       "name": "Celebrity",
       "active": true,
       "name_trends": "Trending celebrities",
-      "name_stories": "Celebrity news",
       "description": "Search celebrity news from People, Variety, Deadline, TMZ, and more.",
       "data": [
         {

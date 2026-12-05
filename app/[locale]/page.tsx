@@ -1,6 +1,5 @@
 import { notFound } from 'next/navigation'
 
-import Banner from '@/components/Banner'
 import CardFeed from '@/components/CardFeed/CardFeed'
 import Search from '@/components/Search'
 import WidgetCategories from '@/components/WidgetCategories'
@@ -33,7 +32,6 @@ export default async function Page(props: {
       )}
       <CardFeed locale={locale} category={selectedCategory} />
       <WidgetCategories />
-      <Banner />
     </AppLayout>
   )
 }

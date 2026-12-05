@@ -1,6 +1,6 @@
+import { TriangleExclamationPoint } from 'lucide-react'
 import { JSX } from 'react'
 
-import { CircleExclamationPoint } from 'lucide-react'
 import Styles from './Alert.module.css'
 
 type Props = {
@@ -10,7 +10,7 @@ type Props = {
 export default function Alert(props: Readonly<Props>) {
   return (
     <div className={Styles.container}>
-      <CircleExclamationPoint />
+      <TriangleExclamationPoint />
       {props.children}
     </div>
   )

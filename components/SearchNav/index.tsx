@@ -7,7 +7,7 @@ import Style from './SearchNav.module.css'
 
 interface Props {
   data: { categories: ISearchCategory[] }
-  variant?: 'vertical' | 'cards'
+  variant?: 'vertical' | 'cards' | 'horizontal'
   selectedCategory?: ISearchCategory
 }
 
@@ -27,13 +27,20 @@ const SearchNav = ({ data, variant, selectedCategory }: Props) => {
               <li key={index}>
                 <Link
                   className={hasActiveClass(category?.name) ? Style.active : ''}
-                  href={'/' + normalizeId(category?.name)}>
-                  <figure>
-                    {(() => {
-                      const IconComponent = getCategoryIcon(category?.name)
-                      return <IconComponent />
-                    })()}
-                  </figure>
+                  href={
+                    variant === 'horizontal' &&
+                    category.name.toLowerCase() === 'home'
+                      ? '/'
+                      : '/' + normalizeId(category?.name)
+                  }>
+                  {variant !== 'horizontal' && (
+                    <figure>
+                      {(() => {
+                        const IconComponent = getCategoryIcon(category?.name)
+                        return <IconComponent />
+                      })()}
+                    </figure>
+                  )}
                   <span>{category?.name_translated || category?.name}</span>
                 </Link>
               </li>

@@ -11,43 +11,47 @@ export async function GET(request: Request): Promise<NextResponse> {
         title: 'Serviços públicos',
         data: [
           {
-            title: 'Assinatura - gov.br',
+            title: 'Assinatura Gov.br',
             url: 'https://www.gov.br/pt-br/servicos/assinatura-eletronica',
           },
           {
-            title: 'Reclamação - Consumidor.gov.br',
+            title: 'Abrir reclamação Consumidor.gov.br',
             url: 'https://www.consumidor.gov.br/pages/principal/',
           },
           {
-            title: 'Imposto de Renda - Receita Federal',
+            title: 'Abrir reclamação ReclameAqui.com.br',
+            url: 'https://www.reclameaqui.com.br/',
+          },
+          {
+            title: 'Imposto de Renda Receita Federal',
             url: 'https://www.gov.br/pt-br/servicos/consultar-meu-imposto-de-renda',
           },
           {
-            title: 'Restituição - Receita Federal',
+            title: 'Restituição de Imposto de Renda',
             url: 'https://www.gov.br/pt-br/servicos/consultar-restituicao-de-imposto-de-renda',
           },
           {
-            title: 'Dívidas e Pendências Fiscais - Receita Federal',
+            title: 'Dívidas e Pendências Fiscais',
             url: 'https://www.gov.br/pt-br/servicos/consultar-dividas-e-pendencias-fiscais',
           },
           {
-            title: 'Certidão de Regularidade Fiscal - Receita Federal',
+            title: 'Certidão de Regularidade Fiscal',
             url: 'https://www.gov.br/pt-br/servicos/emitir-certidao-de-regularidade-fiscal',
           },
           {
-            title: 'Valores a Receber - Banco Central',
+            title: 'Valores a Receber BC',
             url: 'https://www.gov.br/pt-br/servicos/consultar-e-solicitar-a-devolucao-de-valores-a-receber',
           },
           {
-            title: 'Registrato - Banco Central',
+            title: 'Registrato BC',
             url: 'https://www.bcb.gov.br/meubc/registrato',
           },
           {
-            title: 'Relatório de Empréstimos e Financiamentos - Banco Central',
+            title: 'Relatório de Empréstimos e Financiamentos BC',
             url: 'https://www.bcb.gov.br/meubc/relatorioemprestimofinanciamento',
           },
           {
-            title: 'Extrato FGTS - Caixa',
+            title: 'Extrato FGTS Caixa',
             url: 'https://www.caixa.gov.br/beneficios-trabalhador/fgts/extrato-fgts/Paginas/default.aspx',
           },
           {
@@ -59,36 +63,35 @@ export async function GET(request: Request): Promise<NextResponse> {
             url: 'https://meususdigital.saude.gov.br/',
           },
           {
-            title: 'Apoiar ou Propor Ideais Legislativas - Senado Federal',
+            title: 'Apoiar ou Propor Ideais Legislativas - Senado',
             url: 'https://www12.senado.leg.br/ecidadania/principalideia',
           },
           {
-            title: 'Opinar em Propostas Legislativas - Câmara dos Deputados',
+            title: 'Opinar em Propostas Legislativas - Câmara',
             url: 'https://www.camara.leg.br/enquetes/',
           },
           {
-            title: 'Portal da Transparência - Senado Federal',
+            title: 'Transparência - Senado',
             url: 'https://senado.leg.br/transparencia',
           },
           {
-            title: 'Portal da Transparência - Câmara dos Deputados',
+            title: 'Transparência - Câmara',
             url: 'https://camara.leg.br/transparencia',
           },
           {
-            title: 'Portal da Transparência - Governo Federal',
+            title: 'Transparência - Governo',
             url: 'https://portaldatransparencia.gov.br/',
           },
           {
-            title: 'Acesso à informação, denúncia, crítica ou elogio - Fala.BR',
+            title: 'Acesso à Informação e Denúncias Fala.BR',
             url: 'https://falabr.cgu.gov.br/',
           },
           {
-            title:
-              'Requerimento à Lei Geral de Proteção de Dados (LGPD) - ANPD',
+            title: 'Lei Geral de Proteção de Dados LGPD ANPD',
             url: 'https://www.gov.br/pt-br/servicos/abrir-requerimento-relacionado-a-lgpd',
           },
           {
-            title: 'Autoatendimento Eleitoral - TSE',
+            title: 'Atendimento Eleitoral TSE',
             url: 'https://www.tse.jus.br/servicos-eleitorais/autoatendimento-eleitoral#/',
           },
           {
@@ -96,11 +99,11 @@ export async function GET(request: Request): Promise<NextResponse> {
             url: 'https://www.registrocivil.org.br/',
           },
           {
-            title: 'Emitir Passaporte',
+            title: 'Passaporte',
             url: 'https://www.gov.br/pt-br/servicos/obter-passaporte-comum-para-brasileiro',
           },
           {
-            title: 'Consultar CPF',
+            title: 'CPF',
             url: 'https://www.gov.br/pt-br/servicos/consultar-cadastro-de-pessoas-fisicas',
           },
           {
@@ -116,7 +119,7 @@ export async function GET(request: Request): Promise<NextResponse> {
             url: 'https://www.gov.br/pt-br/servicos/inscrever-ou-atualizar-cadastro-nacional-de-pessoas-juridicas',
           },
           {
-            title: 'Obter Carteira de Trabalho e Previdência Social (CTPS)',
+            title: 'Carteira de Trabalho e Previdência Social CTPS',
             url: 'https://www.gov.br/pt-br/servicos/obter-a-carteira-de-trabalho',
           },
         ],

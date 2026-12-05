@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(0.5,0,0,0.5,0,0)">
+        <clipPath id="_clip1">
+            <path d="M-5,-5L69,-5L69,69L-5,69L-5,-5ZM35.106,49.6L32.754,49.6C28.991,49.6 28.05,48.502 28.05,46.048L28.05,32.262L33.799,32.523C36.621,32.68 37.666,33.253 38.242,37.484L40.175,37.484L40.175,24.794L38.242,24.794C37.666,29.076 36.62,29.808 33.799,29.912L28.049,30.173L28.049,17.901C28.049,15.343 29.148,14.35 32.074,14.35L36.202,14.35C40.802,14.35 41.637,16.282 42.788,21.139L44.878,21.139L44.878,12L16.762,12L16.762,13.828C19.69,14.454 21.101,15.498 21.101,17.64L21.101,46.048C21.101,48.502 19.691,49.495 16.501,50.172L16.501,52L45.298,52L46.5,41.503L44.148,41.503C42.318,47.613 41.638,49.597 35.106,49.597L35.106,49.6Z"/>
+        </clipPath>
+        <g clip-path="url(#_clip1)">
+            <rect x="0" y="0" width="64" height="64" style="fill-rule:nonzero;"/>
+        </g>
+    </g>
+</svg>

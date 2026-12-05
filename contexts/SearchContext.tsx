@@ -40,6 +40,7 @@ interface ISearchContext {
   isMobileViewport: boolean
   sizeWindow: { width: number; height: number }
   inputFocus: () => void
+  resizeSearchInput: () => void
 }
 
 // create Context for global state
@@ -84,6 +85,12 @@ export function SearchContextProvider({
       inputElement.focus()
     }
   }, [refSearchInput])
+  const resizeSearchInput = useCallback(() => {
+    const inputElement = refSearchInput.current
+    if (inputElement) {
+      inputElement.style.height = 'auto'
+    }
+  }, [])
   const scrollToTop = () => {
     if (!isBrowserClientSide) return
     window.scrollTo({ top: 0, behavior: 'smooth' })
@@ -190,6 +197,7 @@ export function SearchContextProvider({
       isMobileViewport,
       sizeWindow,
       inputFocus,
+      resizeSearchInput,
     }),
     [
       refSearchInput,
@@ -215,6 +223,7 @@ export function SearchContextProvider({
       isMobileViewport,
       sizeWindow,
       inputFocus,
+      resizeSearchInput,
     ]
   )
 

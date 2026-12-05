@@ -1,10 +1,10 @@
 import type { Viewport } from 'next'
-import { hasLocale, NextIntlClientProvider } from 'next-intl'
-import { getMessages, getTranslations } from 'next-intl/server'
-import { ThemeProvider } from 'next-themes'
 import { IBM_Plex_Sans, Plus_Jakarta_Sans } from 'next/font/google'
 import { cookies } from 'next/headers'
 import { notFound } from 'next/navigation'
+import { hasLocale, NextIntlClientProvider } from 'next-intl'
+import { getMessages, getTranslations } from 'next-intl/server'
+import { ThemeProvider } from 'next-themes'
 import './global.css'
 
 import ScriptsTelemetry from '@/components/ScriptsTelemetry'
@@ -18,7 +18,7 @@ const fontFamily = Plus_Jakarta_Sans({
 
 const ibmPlexSans = IBM_Plex_Sans({
   subsets: ['latin'],
-  weight: ['400'],
+  weight: ['500'],
   variable: '--font-ibm-plex-sans',
 })
 

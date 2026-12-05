@@ -47,8 +47,8 @@ const WidgetVideo = ({ locale, category }: Readonly<Props>) => {
         .flatMap((source) => [source, ...(source.child ?? [])])
         .filter(
           (source) =>
-            typeof source.videoYoutubeId === 'string' &&
-            source.videoYoutubeId.trim().length > 0
+            typeof source.youtubeId === 'string' &&
+            source.youtubeId.trim().length > 0
         ),
     [category.data]
   )

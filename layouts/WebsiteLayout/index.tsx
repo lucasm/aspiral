@@ -1,9 +1,11 @@
-import { getLocale, getTranslations } from 'next-intl/server'
 import Link from 'next/link'
+import { getLocale, getTranslations } from 'next-intl/server'
 
+import Banner from '@/components/Banner'
 import BlurBackground from '@/components/BlurBackground'
 import AppFooter from '@/components/Footer'
 import { IconAspiral } from '@/components/Icons'
+
 import Style from './WebsiteLayout.module.css'
 
 export default async function WebsiteLayout({
@@ -43,6 +45,7 @@ export default async function WebsiteLayout({
         {children}
       </main>
 
+      <Banner />
       <AppFooter />
     </div>
   )

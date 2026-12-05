@@ -23,7 +23,7 @@ interface VideosResponse {
 
 interface IVideoSource {
   name: string
-  videoYoutubeId?: string
+  youtubeId?: string
   child?: IVideoSource[]
 }
 
@@ -193,7 +193,7 @@ export async function GET(request: NextRequest) {
     const channels =
       selectedCategory?.data?.flatMap((source) =>
         [source, ...(source.child ?? [])].flatMap((videoSource) => {
-          const id = videoSource.videoYoutubeId?.trim()
+          const id = videoSource.youtubeId?.trim()
           return id ? [{ id, title: videoSource.name }] : []
         })
       ) ?? []

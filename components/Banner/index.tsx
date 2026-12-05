@@ -1,3 +1,4 @@
+import { Pointer, HeartHandshake } from 'lucide-react'
 import { useTranslations } from 'next-intl'
 
 import Button from '@/components/Button'
@@ -9,22 +10,47 @@ export default function Banner() {
 
   return (
     <section className={Styles.container}>
-      <div className={Styles.containerBanner}>
-        <div>
-          <h3>{t('metadata.title')}</h3>
-          <p>{t('metadata.description')}</p>
+      <article className={Styles.containerBanner}>
+        <div className={Styles.content}>
+          <h2>{t('footerBanners.donation.title')}</h2>
+          <p>{t('footerBanners.donation.description')}</p>
         </div>
 
-        <div className={Styles.buttonsContainer}>
-          <Button url="/about" color="black" size="medium">
-            <>{t('about')}</>
-          </Button>
+        <HeartHandshake
+          aria-hidden="true"
+          className={`${Styles.icon}`}
+          strokeWidth={1.5}
+        />
 
-          <Button url="/contribute" color="black" size="medium">
-            <>{t('contribute')}</>
-          </Button>
+        <Button
+          url="/contribute"
+          color="black"
+          size="medium"
+          className={Styles.action}>
+          {t('contribute')}
+        </Button>
+      </article>
+
+      <article className={Styles.containerBanner}>
+        <div className={Styles.content}>
+          <h2>{t('footerBanners.about.title')}</h2>
+          <p>{t('footerBanners.about.description')}</p>
         </div>
-      </div>
+
+        <Pointer
+          aria-hidden="true"
+          className={`${Styles.icon}`}
+          strokeWidth={1.5}
+        />
+
+        <Button
+          url="/about"
+          color="black"
+          size="medium"
+          className={Styles.action}>
+          {t('about')}
+        </Button>
+      </article>
     </section>
   )
 }

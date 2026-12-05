@@ -15,7 +15,7 @@ feitas no servidor; a chave não é enviada ao navegador.
 | `locale` | Não | Define os dados de categorias e canais. O padrão é `pt-BR`. |
 
 As categorias e os canais vêm de `locales/<locale>.json`. A rota considera cada
-fonte e seus itens diretos em `child`; entradas sem `videoYoutubeId` são
+fonte e seus itens diretos em `child`; entradas sem `youtubeId` são
 ignoradas.
 
 ## Consulta ao YouTube

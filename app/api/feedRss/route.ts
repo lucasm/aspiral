@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server'
 import Parser from 'rss-parser'
+
 import { FeedError } from './feedErrors'
 
 const parser = new Parser({
@@ -8,7 +9,7 @@ const parser = new Parser({
     item: [['description', 'description']],
   },
 })
-const FEED_LIMIT = 5
+const FEED_LIMIT = 4
 const ISO_CHARSET_RE = /charset\s*=\s*iso-8859-1/i
 const XML_ENCODING_RE = /<\?xml[^>]+encoding\s*=\s*["']([^"']+)["']/i
 
@@ -76,8 +77,29 @@ function getCategoryFeeds(
 /**
  * Normaliza espaços invisíveis (como &nbsp; / \u00A0) e variações de travessão.
  */
+function decodeNumericEntities(text: string): string {
+  return text.replace(/&#(x[0-9a-f]+|\d+);/gi, (entity, code: string) => {
+    const isHex = code[0].toLowerCase() === 'x'
+    const codePoint = Number.parseInt(
+      isHex ? code.slice(1) : code,
+      isHex ? 16 : 10
+    )
+
+    if (
+      !Number.isInteger(codePoint) ||
+      codePoint < 0 ||
+      codePoint > 0x10ffff ||
+      (codePoint >= 0xd800 && codePoint <= 0xdfff)
+    ) {
+      return entity
+    }
+
+    return String.fromCodePoint(codePoint)
+  })
+}
+
 function normalizeText(text: string): string {
-  return text
+  return decodeNumericEntities(text)
     .replace(/[\u00A0\u200B\u200C\u200D\uFEFF]/g, ' ')
     .replace(/\s+/g, ' ')
     .trim()
@@ -87,7 +109,7 @@ function normalizeText(text: string): string {
  * Remove o sufixo especificado em `filter` do final do título, se presente.
  */
 function applyTitleFilter(title: string, filter?: string): string {
-  if (!filter) return title
+  if (!filter) return decodeNumericEntities(title)
 
   const cleanTitle = normalizeText(title)
   const cleanFilter = normalizeText(filter)
@@ -114,6 +136,8 @@ interface FeedResponse {
   title?: string
   link?: string
 }
+
+type FeedItem = Parser.Item & { description?: string }
 
 /**
  * Detect whether raw XML bytes are ISO-8859-1 encoded.
@@ -164,7 +188,7 @@ async function fetchAndParseFeed(
     // Modern feeds: use standard parseURL
     try {
       return await parser.parseURL(url)
-    } catch (parseError) {
+    } catch {
       // If parseURL fails, try manual fetch with detailed logging
       console.log(`[FEED] parseURL failed, trying manual fetch...`)
       const response = await fetch(url, {
@@ -273,7 +297,7 @@ async function getByCategory(
     }
     const ids: string[] = []
     const filters: Array<string | undefined> = []
-    const theFeed: Array<{ title: string | undefined; items: any[] }> = []
+    const theFeed: Array<{ title: string | undefined; items: FeedItem[] }> = []
 
     // Parse all RSS feeds in parallel, cada um com retry independente
     const feeds = await Promise.all(
@@ -303,8 +327,7 @@ async function getByCategory(
       for (const item of theFeed[i].items) {
         // Some UOL feeds omit <title> – fall back to plain-text description
         const rawTitle =
-          item.title ||
-          (item.description ? stripHtml(item.description as string) : '')
+          item.title || (item.description ? stripHtml(item.description) : '')
         // Some UOL feeds omit <link> – fall back to <guid>
         const link = item.link || item.guid || ''
 
@@ -375,8 +398,7 @@ async function getByName(
     feed.items.slice(0, FEED_LIMIT).forEach((item) => {
       // Some UOL feeds omit <title> – fall back to plain-text description
       const rawTitle =
-        item.title ||
-        (item.description ? stripHtml(item.description as string) : '')
+        item.title || (item.description ? stripHtml(item.description) : '')
       // Some UOL feeds omit <link> – fall back to <guid>
       const link = item.link || item.guid || ''
 

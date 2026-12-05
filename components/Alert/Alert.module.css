@@ -12,7 +12,7 @@
   text-align: left;
   gap: 2rem;
   background: var(--background-surface);
-  max-width: var(--max-size-container-2);
+  max-width: 1072px;
 }
 
 .container svg {

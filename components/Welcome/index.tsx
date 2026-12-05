@@ -1,27 +1,26 @@
+'use client'
+
 import { useTranslations } from 'next-intl'
+import { startTransition, useEffect, useState } from 'react'
+
+const greetingKeys = [
+  'welcome.greeting1',
+  'welcome.greeting2',
+  'welcome.greeting3',
+] as const
 
 const Welcome = () => {
   const t = useTranslations('t')
-  const nowDate = new Date()
-  const hours = nowDate.getHours()
+  const [greetingKey, setGreetingKey] = useState<(typeof greetingKeys)[number]>(
+    greetingKeys[0]
+  )
 
-  // Define message based on the time of day
-  function getGreetingByHour(hour: number): string {
-    if (hour >= 0 && hour < 4) {
-      return t('welcome.welcomeBack')
-    }
+  useEffect(() => {
+    const randomIndex = Math.floor(Math.random() * greetingKeys.length)
+    startTransition(() => setGreetingKey(greetingKeys[randomIndex]))
+  }, [])
 
-    if (hour >= 4 && hour < 12) {
-      return t('welcome.goodMorning')
-    }
-
-    if (hour >= 12 && hour < 18) {
-      return t('welcome.goodAfternoon')
-    }
-
-    return t('welcome.goodEvening')
-  }
-  const greeting = getGreetingByHour(hours)
+  const greeting = t(greetingKey)
 
   return <h1>{greeting}</h1>
 }

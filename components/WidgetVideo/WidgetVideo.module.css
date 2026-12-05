@@ -293,7 +293,7 @@
 /* Video title bar */
 .videoTitle {
   padding: 0.5rem 0.75rem 0.75rem 0.75rem;
-  font-size: 0.85rem;
+  font-size: var(--font-size-small);
   font-weight: 500;
   line-height: 1.25;
   color: #fff;

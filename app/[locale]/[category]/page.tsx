@@ -1,7 +1,6 @@
 import { notFound } from 'next/navigation'
 import { Metadata } from 'next/types'
 
-import Banner from '@/components/Banner'
 import CardFeed from '@/components/CardFeed/CardFeed'
 import Search from '@/components/Search'
 import WidgetCategories from '@/components/WidgetCategories'
@@ -76,10 +75,7 @@ export default async function Page(props: PageProps) {
       )}
 
       {selectedCategory && (
-        <WidgetVideo
-          locale={params.locale}
-          category={selectedCategory}
-        />
+        <WidgetVideo locale={params.locale} category={selectedCategory} />
       )}
 
       <CardFeed locale={params.locale} category={selectedCategory} />
@@ -89,8 +85,6 @@ export default async function Page(props: PageProps) {
       )}
 
       <WidgetCategories />
-
-      <Banner />
     </AppLayout>
   )
 }

@@ -19,7 +19,7 @@
 .container h1 {
   letter-spacing: -0.25rem;
   /* font-family: IBM Plex Sans; */
-  font-size: 4rem;
+  font-size: 5rem;
   font-weight: 600;
   line-height: initial;
   color: var(--color-text-black);

@@ -63,7 +63,7 @@ export default function WidgetSearchSettings() {
         aria-haspopup="dialog"
         onClick={() => setDialogView('source')}>
         <SearchExclamationPoint />
-        {t('widgetSearch.source')}
+        {t('search.source')}
       </Button>
 
       <Button
@@ -72,7 +72,7 @@ export default function WidgetSearchSettings() {
         size="small"
         color="gray">
         <History />
-        {t('widgetSearch.history')}
+        {t('search.history')}
       </Button>
 
       <dialog
@@ -94,15 +94,13 @@ export default function WidgetSearchSettings() {
             <section>
               <h2 id="widget-search-title">
                 {dialogView === 'history'
-                  ? t('widgetSearch.history')
+                  ? t('search.history')
                   : searchSource?.name
-                    ? `${t('widgetSearch.source')}: ${searchSource.name}`
-                    : t('widgetSearch.source')}
+                    ? `${t('search.source')}: ${searchSource.name}`
+                    : t('search.source')}
               </h2>
               {dialogView === 'source' && (
-                <p id="widget-search-description">
-                  {t('widgetSearch.description')}
-                </p>
+                <p id="widget-search-description">{t('search.description')}</p>
               )}
             </section>
 
@@ -122,7 +120,7 @@ export default function WidgetSearchSettings() {
                 rel="noreferrer noopener"
                 target="_blank">
                 <LockKeyhole />
-                {t('widgetSearch.security')}
+                {t('search.security')}
               </a>
 
               <a
@@ -130,7 +128,7 @@ export default function WidgetSearchSettings() {
                 rel="noreferrer noopener"
                 target="_blank">
                 <ShieldCheck />
-                {t('widgetSearch.privacy')}
+                {t('search.privacy')}
               </a>
 
               <a
@@ -138,7 +136,7 @@ export default function WidgetSearchSettings() {
                 rel="noreferrer noopener"
                 target="_blank">
                 <Earth />
-                {t('widgetSearch.carbon')}
+                {t('search.carbon')}
               </a>
             </nav>
           )}
@@ -160,16 +158,14 @@ export default function WidgetSearchSettings() {
                 ))}
               </ul>
             ) : (
-              <p className={Styles.historyEmpty}>
-                {t('widgetSearch.historyEmpty')}
-              </p>
+              <p className={Styles.historyEmpty}>{t('search.historyEmpty')}</p>
             ))}
 
           {dialogView === 'history' && (
             <>
               <Button size="small" color="black" onClick={handleClearHistory}>
                 <Trash2 aria-hidden="true" />
-                {t('widgetSearch.clearHistory')}
+                {t('search.clearHistory')}
               </Button>
 
               <Button
@@ -177,7 +173,7 @@ export default function WidgetSearchSettings() {
                 color="black"
                 onClick={handleClearSearchSources}>
                 <Trash2 aria-hidden="true" />
-                {t('widgetSearch.clearSources')}
+                {t('search.clearSources')}
               </Button>
             </>
           )}

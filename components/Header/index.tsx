@@ -1,13 +1,14 @@
 'use client'
 
 import MenuAccountSettings from '@/components/MenuAccountSettings'
-import MenuNavigation from '@/components/MenuNavigation'
+// import MenuNavigation from '@/components/MenuNavigation'
 import { ISearchCategory } from '@/interfaces/search'
 import { getLocaleData } from '@/utils/getLocaleData'
 
 import Button from '../Button'
 import { IconAspiral } from '../Icons'
 import Style from './Header.module.css'
+import MenuTapMobile from '../MenuTapMobile'
 
 interface Props {
   locale: string
@@ -27,12 +28,16 @@ const Header = ({ locale, category }: Props) => {
         </Button>
       </div>
 
-      <MenuNavigation
+      {/* <MenuNavigation
         categories={data.categories}
         selectedCategory={category}
-      />
+      /> */}
 
       <div className={Style.buttonsContainer}>
+        <MenuTapMobile
+          categories={data.categories}
+          selectedCategory={category}
+        />
         <MenuAccountSettings size="small" />
       </div>
     </header>

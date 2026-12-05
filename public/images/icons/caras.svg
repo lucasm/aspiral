@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(1.137159,0,0,1.137159,7.051628,-6.702766)">
+        <g id="Camada_x0020_1">
+            <path d="M8.707,22.855L8.707,28.216C8.707,28.977 8.605,30.004 7.869,30.004C7.133,30.004 7.033,28.977 7.033,28.216L7.033,11.713C7.033,10.952 7.133,9.925 7.869,9.925C8.605,9.925 8.707,10.952 8.707,11.713L8.707,15.972L13.427,15.972L13.427,10.838C13.427,7.227 10.781,5.894 7.869,5.894C4.957,5.894 2.312,7.227 2.312,10.838L2.312,29.091C2.312,32.704 4.957,34.035 7.869,34.035C10.781,34.035 13.427,32.704 13.427,29.091L13.427,22.855L8.707,22.855Z"/>
+        </g>
+    </g>
+</svg>

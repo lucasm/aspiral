@@ -98,7 +98,7 @@ const MenuAccountSettings = ({ size = 'small' }: Readonly<Props>) => {
             </section>
 
             <section className={styles.setting}>
-              <h3>{t('search')}</h3>
+              <h3>{t('search.search')}</h3>
               <WidgetSearchSettings />
             </section>
 

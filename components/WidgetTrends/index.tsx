@@ -38,6 +38,7 @@ export default function SearchTrends({ title }: Readonly<Props>) {
   const t = useTranslations('t')
   const { category, putValue, country, locale, userLocation } = useSearch()
   const isTagCloud = tagCloudCategories.has(category)
+  const isDesign = category === 'Design' || category === 'Image'
 
   const handleTrendClick = (item: ITrendsItem) => {
     if (item.url) {
@@ -65,7 +66,7 @@ export default function SearchTrends({ title }: Readonly<Props>) {
       return locale ? `/api/trends/videos/?country=${locale}` : null
     }
 
-    if (category === 'Image') {
+    if (isDesign) {
       return `/api/trends/images`
     }
 
@@ -97,12 +98,21 @@ export default function SearchTrends({ title }: Readonly<Props>) {
       return country ? `/api/trends/jobs?country=${country}` : null
     }
 
-    if (category === 'News') {
-      return country ? `/api/trends/news?country=${country}` : null
-    }
-
-    if (category === 'Finance') {
-      return country ? `/api/trends/finance?country=${country}` : null
+    if (
+      category === 'Business' ||
+      category === 'Finance' ||
+      category === 'News' ||
+      category === 'Sport'
+    ) {
+      const rssCategory =
+        category === 'News'
+          ? 'news'
+          : category === 'Sport'
+            ? 'sport'
+            : 'business'
+      return country
+        ? `/api/trends/rss?category=${rssCategory}&country=${country}`
+        : null
     }
 
     if (category === 'Legal') {
@@ -113,13 +123,17 @@ export default function SearchTrends({ title }: Readonly<Props>) {
       return country ? `/api/trends/apps?country=${country}` : null
     }
 
+    if (category === 'Books') {
+      return country ? `/api/trends/books?country=${country}` : null
+    }
+
     if (category === 'Games') {
       // Mantém a exigência de `country` como no seu código original
       return country ? `/api/trends/games` : null
     }
 
     return null
-  }, [category, country, locale, userLocation])
+  }, [category, country, locale, userLocation, isDesign])
 
   // Opções específicas (ex.: Local não revalida ao focar)
   const swrOptions =
@@ -135,17 +149,15 @@ export default function SearchTrends({ title }: Readonly<Props>) {
     const base = [Styles.container]
 
     switch (category) {
-      case 'Code':
-        base.push(Styles.grid2)
-        break
-
-      case 'Videos':
       case 'Music':
       case 'Shopping':
+      case 'Code':
+      case 'Apps':
         base.push(Styles.grid4)
         break
 
-      case 'Apps':
+      case 'Videos':
+      case 'Books':
         base.push(Styles.grid5)
         break
 
@@ -164,16 +176,18 @@ export default function SearchTrends({ title }: Readonly<Props>) {
 
   const flexDirection = useMemo<'row' | 'column'>(() => {
     const isColumn =
+      category === 'Business' ||
       category === 'Finance' ||
       category === 'News' ||
+      category === 'Sport' ||
       category === 'Videos' ||
-      category === 'Image' ||
+      isDesign ||
       category === 'Music' ||
+      category === 'Books' ||
       category === 'Games' ||
-      category === 'Shopping' ||
-      category === 'Apps'
+      category === 'Shopping'
     return isColumn ? 'column' : 'row'
-  }, [category])
+  }, [category, isDesign])
 
   if (dataTrends || category === 'Local') {
     const credits = dataTrends?.credits_title
@@ -211,7 +225,7 @@ export default function SearchTrends({ title }: Readonly<Props>) {
                   flexDirection={flexDirection}
                 />
               )}
-              {category === 'Image' &&
+              {isDesign &&
                 item.author &&
                 item.authorUrl &&
                 item.photoUrl && (

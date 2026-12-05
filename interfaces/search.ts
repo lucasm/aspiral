@@ -2,7 +2,6 @@ export interface ISearchCategory {
   name: string
   name_translated?: string
   name_trends?: string
-  name_stories?: string
   name_seo?: string
   description?: string
   active: boolean
@@ -18,7 +17,7 @@ export interface ISearch {
   color?: string
   siteUrl?: string
   rssUrl?: string
-  videoYoutubeId?: string
+  youtubeId?: string
   legacyFeed?: boolean
   child?: ISearchChild[]
   additional?: string
@@ -31,5 +30,5 @@ export interface ISearchChild {
   action: string
   query?: string
   additional?: string
-  videoYoutubeId?: string
+  youtubeId?: string
 }

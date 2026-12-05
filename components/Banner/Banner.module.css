@@ -1,70 +1,65 @@
 .container {
-  margin: 4rem auto;
-  max-width: var(--max-size-container-2);
-  width: calc(100% - 4rem);
-  background: var(--background-surface);
-  border-radius: var(--radius-liquid-glass);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  width: calc(100% - 3rem);
+  margin: 3rem auto;
 }
-/* .containerBanner::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-  overflow: hidden;
-  border-radius: var(--radius-liquid-glass);
-  -webkit-box-shadow: var(--box-shadow-liquid-glass);
-  box-shadow: var(--box-shadow-liquid-glass);
-} */
 
 .containerBanner {
-  position: relative;
-  padding: 6rem;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  width: 100%;
+  max-width: 100%;
+  gap: 2rem;
+  padding: clamp(1.25rem, 3vw, 3rem);
+  border-radius: var(--radius-liquid-glass);
+  background: var(--background-surface);
   text-align: center;
   text-wrap: balance;
 }
 
-.containerBanner > * {
-  position: relative;
-  z-index: 1;
+.content {
+  width: 100%;
+  margin: 0;
 }
 
-.containerBanner h3 {
-  line-height: 1.2;
-  margin-bottom: 2rem;
+.containerBanner h2 {
+  margin-bottom: 1rem;
+  color: var(--color-text-black);
   font-size: var(--font-size-2);
-  color: var(--color-text-black);
+  line-height: 1.2;
 }
+
 .containerBanner p {
-  margin-bottom: 0.75rem;
+  margin-bottom: 0;
+  color: var(--color-text-black);
   font-size: var(--font-size);
+}
+
+.icon {
+  width: clamp(5rem, 10vw, 9rem);
+  height: clamp(5rem, 10vw, 9rem);
+  place-self: center;
   color: var(--color-text-black);
 }
 
-.buttonsContainer {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem;
+.action {
+  width: 100%;
+  align-self: end;
   justify-content: center;
-  align-items: center;
-  margin-top: 1rem;
 }
 
-@media screen and (max-width: 576px) {
+@media screen and (max-width: 1200px) {
   .container {
-    width: calc(100% - 2rem);
+    grid-template-columns: 1fr;
+    grid-auto-rows: 1fr;
+    gap: 1rem;
+    margin: 2rem auto;
   }
-  .containerBanner h3 {
-    font-size: var(--font-size-3);
-    margin-bottom: 1.5rem;
-  }
-  .containerBanner p {
-    font-size: var(--font-size-small);
-  }
+
   .containerBanner {
-    padding: 3rem 2rem;
+    gap: 1rem;
+    padding: clamp(1.25rem, 4vw, 2.5rem);
   }
 }

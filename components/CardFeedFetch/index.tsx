@@ -1,7 +1,8 @@
-import { useEffect, useState, useRef, useCallback } from 'react'
 import { FeedError, httpError } from '@/app/api/feedRss/feedErrors'
 import Button from '@/components/Button'
 import Loader from '@/components/Loader'
+import { RotateCw } from 'lucide-react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 
 type Props = {
   readonly locale: string
@@ -107,13 +108,19 @@ export default function CardFeedFetch(props: Readonly<Props>) {
   return (
     <ul>
       {errorMessage ? (
-        <li>
+        <li
+          style={{
+            display: 'flex',
+            gap: '1rem',
+            flexWrap: 'wrap',
+          }}>
           <p>{errorMessage || 'Error: UNKNOWN_ERROR'}</p>
           <Button color="black" onClick={handleRetry}>
-            ↻ Reload
+            <RotateCw size={16} />
+            Reload
           </Button>
           {hasRetried && (
-            <Button color="black" url={feedbackUrl}>
+            <Button color="white" url={feedbackUrl}>
               Feedback
             </Button>
           )}

@@ -37,7 +37,6 @@
   white-space: nowrap;
   padding: 0 0.75rem;
   height: 2rem;
-  font-weight: 500;
   font-size: var(--font-size-small);
 }
 
@@ -141,15 +140,18 @@
 
 .parentLink,
 .subcategoryList a {
-  display: block;
-  padding: 0.5rem;
+  display: inline-flex;
+  width: 100%;
+  padding: 0 0.75rem;
+  height: 2.25rem;
+  align-items: center;
   color: var(--color-text-black);
   text-decoration: none;
 }
 
-.parentLink {
+/* .parentLink {
   font-weight: 600;
-}
+} */
 
 .subcategoryList {
   list-style: none;
