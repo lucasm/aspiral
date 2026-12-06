@@ -40,9 +40,9 @@ const rssFeeds: Record<RssCategory, CountryFeedConfiguration> = {
       itemLimit: 16,
     },
     default: {
-      url: 'https://techcrunch.com/feed/',
-      creditsTitle: 'TechCrunch',
-      creditsUrl: 'https://techcrunch.com/',
+      url: 'https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114',
+      creditsTitle: 'CNBC',
+      creditsUrl: 'https://cnbc.com/',
       itemLimit: 16,
     },
   },

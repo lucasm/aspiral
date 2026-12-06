@@ -402,7 +402,7 @@
       "name": "News",
       "active": true,
       "name_trends": "Breaking news",
-      "description": "Search and follow trusted news sources, including CNN, NY Times, Reuters, BBC, The Guardian, and more.",
+      "description": "Search and follow trusted news sources, including CNN, New York Times, Reuters, BBC, and more.",
       "data": [
         {
           "name": "Google News",
@@ -424,40 +424,37 @@
         {
           "name": "BBC",
           "action": "https://www.bbc.co.uk/search?q=",
-          "rssUrl": "https://feeds.bbci.co.uk/news/world/rss.xml"
+          "rssUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+          "youtubeId": "UCQXHTFnQYFTqN0MqmNh9EIA"
         },
         {
-          "name": "AP",
-          "action": "https://www.ap.org/?s="
+          "name": "Vox",
+          "action": "https://www.vox.com/search?q=",
+          "youtubeId": "UCLXo7UDZvByw2ixzpQCufnA",
+          "rssUrl": "https://www.vox.com/rss/index.xml"
+        },
+        {
+          "name": "Associated Press",
+          "action": "https://www.ap.org/?s=",
+          "youtubeId": "UC52X5wxOL_s5yw0dQk7NtgA",
+          "rssUrl": "https://news.google.com/rss/search?q=apnews.com&hl=en-US&gl=US&ceid=US:en",
+          "filter": "- AP News"
         },
         {
           "name": "Reuters",
           "action": "https://www.reuters.com/site-search/?query="
         },
         {
-          "name": "Fox",
-          "action": "https://www.foxnews.com/search-results/search#q="
-        },
-        {
-          "name": "Wash Post",
-          "action": "https://www.washingtonpost.com/search/?query="
-        },
-        {
           "name": "Time",
-          "action": "https://time.com/search/?q="
+          "action": "https://time.com/search/?q=",
+          "youtubeId": "UC8Su5vZCXWRag13H53zWVwA",
+          "rssUrl": "http://time.com/feed/"
         },
         {
           "name": "Newsweek",
-          "action": "https://search.newsweek.com/?q="
-        },
-        {
-          "name": "Vox",
-          "action": "https://www.vox.com/search?q="
-        },
-        {
-          "name": "Aljazeera",
-          "action": "https://www.aljazeera.com/search/?q=",
-          "rssUrl": "http://www.aljazeera.com/xml/rss/all.xml"
+          "action": "https://search.newsweek.com/?q=",
+          "rssUrl": "https://www.newsweek.com/rss",
+          "youtubeId": "UC2a35q7eyzkfoIusBzdH4Hw"
         },
         {
           "name": "AFP",
@@ -467,79 +464,45 @@
         {
           "name": "DW",
           "action": "https://www.dw.com/search/?item=",
-          "rssUrl": "https://news.google.com/rss/search?q=when:24h+allinurl:dw.com&hl=en-US&gl=US&ceid=US:en"
+          "rssUrl": "https://news.google.com/rss/search?q=dw.com&hl=en-US&gl=US&ceid=US:en",
+          "filter": "- DW.com"
         },
         {
-          "name": "Feedly",
-          "action": "https://feedly.com/i/search/"
-        },
-        {
-          "name": "Flipboard",
-          "action": "https://flipboard.com/search/"
-        },
-        {
-          "name": "BBCWorldService",
-          "youtubeId": "UCQXHTFnQYFTqN0MqmNh9EIA"
-        },
-        {
-          "name": "business",
-          "youtubeId": "UCUMZ7gohGI9HcU9VNsr2FJQ"
-        },
-        {
-          "name": "TIME",
-          "youtubeId": "UC8Su5vZCXWRag13H53zWVwA",
-          "rssUrl": "http://time.com/feed/"
+          "name": "Aljazeera",
+          "action": "https://www.aljazeera.com/search/?q=",
+          "rssUrl": "http://www.aljazeera.com/xml/rss/all.xml",
+          "youtubeId": "UCNye-wNBqNL5ZzHSJj3l8Bg"
         },
         {
           "name": "Reuters",
           "youtubeId": "UChqUTb7kYRX8-EiaN3XFrSQ",
-          "rssUrl": "https://news.google.com/rss/search?q=when:48h+allinurl:reuters.com&ceid=US:en&hl=en-US&gl=US"
+          "rssUrl": "https://news.google.com/rss/search?q=reuters.com&ceid=US:en&hl=en-US&gl=US",
+          "filter": "- Reuters"
         },
         {
-          "name": "NewsweekMag",
-          "youtubeId": "UC2a35q7eyzkfoIusBzdH4Hw"
-        },
-        {
-          "name": "Vox",
-          "youtubeId": "UCLXo7UDZvByw2ixzpQCufnA",
-          "rssUrl": "https://www.vox.com/rss/index.xml"
-        },
-        {
-          "name": "markets",
-          "youtubeId": "UCIALMKvObZNtJ6AmdCLP7Lg"
-        },
-        {
-          "name": "ABCNews",
+          "name": "ABC News",
           "youtubeId": "UCBi2mrWuNuyYy4gbM6fU18Q"
         },
         {
-          "name": "NBCNews",
+          "name": "CBS News",
+          "youtubeId": "UC8p1vwvWtl6T73JiExfWs1g",
+          "rssUrl": "https://www.cbsnews.com/latest/rss/main"
+        },
+        {
+          "name": "NBC News",
+          "rssUrl": "https://www.nbcnews.com/feed",
           "youtubeId": "UCeY0bbntWzzVIaj2z3QigXg"
         },
         {
-          "name": "AssociatedPress",
-          "youtubeId": "UC52X5wxOL_s5yw0dQk7NtgA"
+          "name": "Fox News",
+          "action": "https://www.foxnews.com/search-results/search#q=",
+          "rssUrl": "https://moxie.foxnews.com/google-publisher/latest.xml"
         },
         {
-          "name": "aljazeeraenglish",
-          "youtubeId": "UCNye-wNBqNL5ZzHSJj3l8Bg"
-        },
-        {
-          "name": "euronews",
-          "youtubeId": "UCSrZ3UV4jOidv8ppoVuvW9Q"
-        },
-        {
-          "name": "CBSNews",
-          "youtubeId": "UC8p1vwvWtl6T73JiExfWs1g"
-        },
-        {
-          "name": "The Washington Post",
+          "name": "Washington Post",
+          "action": "https://www.washingtonpost.com/search/?query=",
           "youtubeId": "UCHd62-u_v4DvJ8TCFtpi4GA",
           "rssUrl": "https://feeds.washingtonpost.com/rss/world"
-        },
-        {
-          "name": "Associated Press",
-          "rssUrl": "https://news.google.com/rss/search?q=when:24h+allinurl:apnews.com&hl=en-US&gl=US&ceid=US:en"
         },
         {
           "name": "The Guardian",
@@ -552,38 +515,57 @@
           "rssUrl": "https://www.politico.com/rss/politicopicks.xml"
         },
         {
-          "name": "NBC News",
-          "rssUrl": "https://www.nbcnews.com/feed"
-        },
-        {
           "name": "Slate",
           "rssUrl": "https://slate.com/feeds/news-and-politics.rss"
-        },
-        {
-          "name": "Jacobin",
-          "rssUrl": "https://jacobin.com/feed/"
         },
         {
           "name": "The Intercept",
           "rssUrl": "https://theintercept.com/feed/?lang=en"
         },
         {
-          "name": "New Republic",
+          "name": "The New Republic",
           "rssUrl": "https://newrepublic.com/rss.xml"
+        },
+        {
+          "name": "The Atlantic",
+          "rssUrl": "https://www.theatlantic.com/feed/channel/culture/"
         },
         {
           "name": "Mother Jones",
           "rssUrl": "https://www.motherjones.com/feed"
         },
         {
-          "name": "The Atlantic",
-          "rssUrl": "https://www.theatlantic.com/feed/channel/culture/"
+          "name": "Jacobin",
+          "rssUrl": "https://jacobin.com/feed/"
+        },
+        {
+          "name": "The Nation",
+          "rssUrl": "https://www.thenation.com/feed/?post_type=article"
+        },
+        {
+          "name": "Euronews",
+          "youtubeId": "UCSrZ3UV4jOidv8ppoVuvW9Q",
+          "rssUrl": "https://www.euronews.com/rss"
+        },
+        {
+          "name": "The Hill",
+          "rssUrl": "https://thehill.com/feed/"
+        },
+        {
+          "name": "Feedly",
+          "action": "https://feedly.com/i/search/"
+        },
+        {
+          "name": "Flipboard",
+          "action": "https://flipboard.com/search/"
         }
       ]
     },
     {
       "name": "Business",
       "active": true,
+      "name_trends": "Business news",
+      "description": "Follow business and finance news from trusted sources, including Bloomberg, Forbes, CNBC, and more.",
       "data": [
         {
           "name": "Google Finance",
@@ -595,9 +577,9 @@
         },
         {
           "name": "The Economist",
-          "rssUrl": "https://www.economist.com/finance-and-economics/rss.xml"
+          "rssUrl": "https://www.economist.com/finance-and-economics/rss.xml",
+          "youtubeId": "UC0p5jTq6Xx_DosDFxVXnWaQ"
         },
-
         {
           "name": "CNBC",
           "action": "https://www.cnbc.com/search/?query=",
@@ -608,13 +590,14 @@
         {
           "name": "Bloomberg",
           "action": "https://www.bloomberg.com/search?query=",
-          "rssUrl": "https://news.google.com/rss/search?q=bloomberg.com&ceid=US:en&hl=en-US&gl=US"
+          "rssUrl": "https://news.google.com/rss/search?q=bloomberg.com&ceid=US:en&hl=en-US&gl=US",
+          "filter": " - Bloomberg.com",
+          "youtubeId": "UCUMZ7gohGI9HcU9VNsr2FJQ"
         },
         {
           "name": "Forbes",
           "action": "https://www.forbes.com/search/?q="
         },
-
         {
           "name": "Economist",
           "action": "https://www.economist.com/search?q="
@@ -622,12 +605,14 @@
         {
           "name": "Financial Times",
           "action": "https://www.ft.com/search?q=",
-          "rssUrl": "https://www.ft.com/world?format=rss"
+          "rssUrl": "https://www.ft.com/world?format=rss",
+          "youtubeId": "UCoUxsWakJucWg46KW5RsvPw"
         },
         {
           "name": "WSJ",
           "action": "https://www.wsj.com/search?query=",
-          "rssUrl": "https://feeds.a.dj.com/rss/RSSWorldNews.xml"
+          "rssUrl": "https://feeds.a.dj.com/rss/RSSWorldNews.xml",
+          "youtubeId": "UCK7tptUDHh-RYDsdxO1-5QQ"
         },
         {
           "name": "Fortune",
@@ -635,11 +620,13 @@
         },
         {
           "name": "Fast Company",
-          "rssUrl": "https://www.fastcompany.com/latest/rss"
+          "rssUrl": "https://www.fastcompany.com/latest/rss",
+          "youtubeId": "UCqeXB2WsPdzcdCdP-bUc52g"
         },
         {
           "name": "Business Insider",
-          "rssUrl": "https://www.businessinsider.com/rss"
+          "rssUrl": "https://www.businessinsider.com/rss",
+          "youtubeId": "UCcyq283he07B7_KUX07mmtA"
         },
         {
           "name": "Quartz",
@@ -647,7 +634,8 @@
         },
         {
           "name": "Forbes",
-          "rssUrl": "https://news.google.com/rss/search?q=when:72h+allinurl:forbes.com&ceid=US:en&hl=en-US&gl=US"
+          "rssUrl": "https://news.google.com/rss/search?q=when:72h+allinurl:forbes.com&ceid=US:en&hl=en-US&gl=US",
+          "youtubeId": "UCmh7afBz-uWwOSSNTqUBAhg"
         },
         {
           "name": "Inc",
@@ -656,6 +644,36 @@
         {
           "name": "Entrepreneur",
           "rssUrl": "https://www.entrepreneur.com/latest.rss"
+        },
+        {
+          "name": "Mark Tilbury",
+          "youtubeId": "UCxgAuX3XZROujMmGphN_scA"
+        },
+        {
+          "name": "Nikhil Kamath",
+          "youtubeId": "UCnC8SAZzQiBGYVSKZ_S3y4Q"
+        },
+        {
+          "name": "Yahoo Finance",
+          "action": "https://finance.yahoo.com/lookup?s=",
+          "rssUrl": "https://news.google.com/rss/search?q=finance.yahoo.com&hl=en-US&ceid=US:en&gl=US",
+          "filter": " - Yahoo Finance",
+          "youtubeId": "UCEAZeUIeJs0IjQiqTCdVSIg"
+        },
+        {
+          "name": "Investopedia",
+          "action": " https://www.investopedia.com/search?q=",
+          "rssUrl": "https://feeds-api.dotdashmeredith.com/v1/rss/google/f6a0e92b-be8d-4abb-9106-703b04059e19"
+        },
+        {
+          "name": "markets",
+          "youtubeId": "UCIALMKvObZNtJ6AmdCLP7Lg"
+        },
+        {
+          "name": "Harvard Business Review",
+          "rssUrl": "https://news.google.com/rss/search?q=hbr.org&hl=en-US&ceid=US:en&gl=US",
+          "filter": "- Harvard Business Review",
+          "youtubeId": "UCWo4IA01TXzBeGJJKWHOG9g"
         }
       ]
     },
@@ -775,6 +793,14 @@
         {
           "name": "Two Minute Papers",
           "youtubeId": "UCbfYPyITQ-7l4upoX8nvctg"
+        },
+        {
+          "name": "The Information",
+          "rssUrl": "https://www.theinformation.com/feed"
+        },
+        {
+          "name": "Tech Policy Press",
+          "rssUrl": "https://feeds.captivate.fm/techpolicypress/"
         }
       ]
     },
@@ -786,15 +812,18 @@
       "data": [
         {
           "name": "ESPN",
-          "rssUrl": "https://www.espn.com/espn/rss/news"
+          "rssUrl": "https://www.espn.com/espn/rss/news",
+          "youtubeId": "UCiWLfSweyRNmLpgEHekhoAg"
         },
         {
           "name": "Sports Illustrated",
-          "rssUrl": "https://www.si.com/feed"
+          "rssUrl": "https://www.si.com/feed",
+          "youtubeId": "UCPAt6z5uX_c5Eo_cSNROzYw"
         },
         {
           "name": "Yahoo Sports",
-          "rssUrl": "https://sports.yahoo.com/rss/"
+          "rssUrl": "https://sports.yahoo.com/rss/",
+          "youtubeId": "UCi9ACGG8NptsQhaMyezITEw"
         },
         {
           "name": "Bleacher Report",
@@ -807,6 +836,49 @@
         {
           "name": "Deadspin",
           "rssUrl": "https://deadspin.com/rss"
+        },
+        {
+          "name": "SB Nation",
+          "rssUrl": "https://www.sbnation.com/rss/index.xml",
+          "youtubeId": "UCDRmGMSgrtZkOsh_NQl4_xw"
+        },
+        {
+          "name": "Olympics",
+          "rssUrl": "https://news.google.com/rss/search?q=olympics.com/en/news&ceid=US:en&hl=en-US&gl=US",
+          "filter": "- Olympics.com",
+          "youtubeId": "UCTl3QQTvqHFjurroKxexy2Q"
+        },
+        {
+          "name": "NBC Sports",
+          "rssUrl": "https://www.nbcsports.com/index.atom"
+        },
+        {
+          "name": "CBS Sports",
+          "rssUrl": "https://www.cbssports.com/rss/headlines/"
+        },
+        {
+          "name": "The Athletic",
+          "rssUrl": "https://www.nytimes.com/athletic/rss/news/"
+        },
+        {
+          "name": "House of Highlights",
+          "youtubeId": "UCqQo7ewe87aYAe7ub5UqXMw"
+        },
+        {
+          "name": "WWE",
+          "youtubeId": "UCJ5v_MCY6GNUBTO8-D3XoAg"
+        },
+        {
+          "name": "NBA",
+          "youtubeId": "UCWJ2lWNubArHWmf3FIHbfcQ"
+        },
+        {
+          "name": "UFC",
+          "youtubeId": "UCvgfXK4nTYKudb0rFR6noLA"
+        },
+        {
+          "name": "NFL",
+          "youtubeId": "UCDVYQ4Zhbm3S2dlz7P1GBDg"
         }
       ]
     },

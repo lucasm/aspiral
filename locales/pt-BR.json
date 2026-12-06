@@ -735,6 +735,14 @@
         {
           "name": "TudoCelular",
           "rssUrl": "https://www.tudocelular.com/feed/"
+        },
+        {
+          "name": "Convergência Digital",
+          "rssUrl": "https://convergenciadigital.com.br/feed/"
+        },
+        {
+          "name": "Pplware",
+          "rssUrl": "https://pplware.sapo.pt/feed/"
         }
       ]
     },
