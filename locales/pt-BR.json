@@ -67,10 +67,10 @@
     "theme": "Tema",
     "language": "Idioma",
     "trends": "Buscas em alta",
-    "categories": "Descubra algo novo",
+    "categories": "Explore algo novo",
     "warnings": {
       "cookies": "Aspiral utiliza cookies para melhorar a sua experiência de navegação. Leia nossa ",
-      "torrent": "Aviso: O protocolo BitTorrent (.torrent) é usado para compartilhamento de arquivos na internet. Contudo, obter conteúdo protegido por direitos autorais sem a permissão do autor ou detentor legal é crime no Brasil, segundo a Lei de Direitos Autorais (Lei 9.610/98). Evite consequências legais."
+      "torrent": "Tenha atenção: o protocolo BitTorrent (.torrent) é uma tecnologia legal de compartilhamento de arquivos ponto a ponto (peer-to-peer). No entanto, baixar ou distribuir conteúdo protegido por direitos autorais sem autorização pode violar a Lei de Direitos Autorais (Lei 9.610/98) no Brasil. Lembre-se de que seu provedor de internet pode monitorar seu endereço IP e sua atividade online. Respeite as leis e utilize esta ferramenta de forma responsável e ética."
     }
   },
   "categories": [
@@ -802,7 +802,6 @@
           "action": "https://trivela.com.br/?s=",
           "rssUrl": "https://trivela.com.br/feed/"
         },
-
         {
           "name": "CazéTV",
           "rssUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZiYbVptd3PVPf4f6eR6UaQ",
@@ -3000,10 +2999,6 @@
           "youtubeId": "UC_-uuuZbY0AAt9CViNzvc-Q"
         },
         {
-          "name": "alura",
-          "youtubeId": "UCo7EHzKF2zDFWszw7Dg4mPw"
-        },
-        {
           "name": "cod3r",
           "youtubeId": "UCcMcmtNSSQECjKsJA1XH5MQ"
         },
@@ -3050,6 +3045,11 @@
         {
           "name": "TabNews",
           "rssUrl": "https://www.tabnews.com.br/recentes/rss"
+        },
+        {
+          "name": "Alura",
+          "youtubeId": "UCo7EHzKF2zDFWszw7Dg4mPw",
+          "rssUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCo7EHzKF2zDFWszw7Dg4mPw"
         },
         {
           "name": "Rocketseat",
