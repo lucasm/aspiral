@@ -1,13 +1,5 @@
 'use client'
 
-import { useTranslations } from 'next-intl'
-import { useEffect, useRef, useState } from 'react'
-
-import Button from '@/components/Button'
-import { useSearch } from '@/contexts/SearchContext'
-import { clearSearchHistory, getSearchHistory } from '@/utils/searchHistory'
-import { clearSearchSourcePreferences } from '@/utils/searchSourcePreference'
-
 import {
   Earth,
   History,
@@ -17,6 +9,13 @@ import {
   Trash2,
   X,
 } from 'lucide-react'
+import { useTranslations } from 'next-intl'
+import { useEffect, useRef, useState } from 'react'
+
+import Button from '@/components/Button'
+import { useSearch } from '@/contexts/SearchContext'
+import { clearSearchHistory, getSearchHistory } from '@/utils/searchHistory'
+import { clearSearchSourcePreferences } from '@/utils/searchSourcePreference'
 
 import Styles from './WidgetSearchSettings.module.css'
 

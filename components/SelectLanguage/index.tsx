@@ -1,8 +1,8 @@
-import { usePathname, useRouter } from '@/i18n/routing'
-import { useLocale } from 'next-intl'
+import { Languages } from 'lucide-react'
+import { useLocale, useTranslations } from 'next-intl'
 
 import Select from '@/components/Select'
-import { Languages } from 'lucide-react'
+import { usePathname, useRouter } from '@/i18n/routing'
 
 interface Option {
   label: string
@@ -10,6 +10,7 @@ interface Option {
 }
 
 const SelectLanguage = () => {
+  const t = useTranslations('t')
   const router = useRouter()
   const pathname = usePathname()
   const locale = useLocale()
@@ -38,7 +39,7 @@ const SelectLanguage = () => {
       id="language"
       onChange={handleChange}
       value={locale}
-      label="Language"
+      label={t('language')}
       icon={<Languages />}
     />
   )

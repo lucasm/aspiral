@@ -34,7 +34,7 @@ const MenuTapMobile = ({ categories, selectedCategory }: Props) => {
           aria-label="Menu de categorias"
           className={styles.containerDropdown}
           id="mobile-search-navigation"
-          align="center"
+          align="end"
           side="bottom"
           sideOffset={16}>
           <nav

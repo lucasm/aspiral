@@ -46,16 +46,7 @@ const Footer = () => {
             <Link href={`/${locale}/terms`}>{t('terms')}</Link>
           </li>
           <li>
-            <p>
-              {t('copyright')}
-              {/* <a
-                href="https://lucasmaues.com/?utm_source=aspiral&utm_medium=footer"
-                target="_blank"
-                rel="noopener">
-                {' '}
-                Lucas Maués
-              </a> */}
-            </p>
+            <p>{t('copyright')}</p>
           </li>
         </ul>
 

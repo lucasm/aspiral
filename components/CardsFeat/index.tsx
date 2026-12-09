@@ -46,7 +46,7 @@ const features: Feature[] = [
   },
   {
     icon: ShieldCheck,
-    title: 'Search Verification',
+    title: 'Search Source Verification',
     description:
       'Compare estimated privacy, security, and carbon-footprint levels for each search source.',
   },

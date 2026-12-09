@@ -10,11 +10,11 @@
     },
     "footerBanners": {
       "donation": {
-        "title": "Support Aspiral",
+        "title": "Support us",
         "description": "Help keep Aspiral independent, free, and growing."
       },
       "about": {
-        "title": "About Aspiral",
+        "title": "Expore the best of internet",
         "description": "Meet the open-source assistant helping you rediscover the internet."
       }
     },
@@ -40,22 +40,21 @@
     "search": {
       "search": "Search",
       "placeholder": "Search on",
-      "history": "History",
+      "history": "Search History",
       "historyEmpty": "No searches yet.",
       "clearHistory": "Clear history",
       "clearSources": "Clear search sources",
       "description": "Verify the reputation of the selected search source.",
-      "source": "Source",
-      "carbon": "Carbon",
+      "source": "Search Source",
+      "carbon": "Carbon Footprint",
       "security": "Security",
       "privacy": "Privacy"
     },
     "close": "Close",
-    "copyright": "Content sources and trademarks belong to their respective owners. Open source project with collaborative curation. Founded by",
+    "copyright": "Aspiral is an open-source Web and AI assistant with collaborative curation. External content and trademarks are displayed and belong to their respective owners.",
     "about": "About",
     "privacy": "Privacy Policy",
     "terms": "Terms of Use",
-    "donate": "Donate",
     "accept": "Accept",
     "reject": "Decline",
     "viewNearbyPlaces": "View nearby places",
@@ -70,8 +69,8 @@
     "categories": "Explore something new",
     "warnings": {
       "cookies": "Aspiral uses cookies to ensure you get the best experience. Read our ",
-      "torrent": "Be careful. The BitTorrent protocol (.torrent) is a legal peer-to-peer file-sharing technology. However, downloading or distributing copyrighted content without authorization may violate laws such as the DMCA. Keep in mind that your ISP can monitor your activity and IP address. Respect copyright laws and use this tool responsibly and ethically.",
-      "darknet": "Be careful. The Darknet is a network used by researchers, journalists, and individuals seeking privacy — or those living under censorship or mass surveillance regimes. It also hosts unmoderated content, scams, and phishing attempts. Avoid suspicious websites and immediately report any illegal activity to the appropriate authorities. You should use a dedicated browser, such as the Tor Browser, to access .onion links. Respect local laws and use this tool responsibly and ethically."
+      "torrent": "Warning: The BitTorrent (.torrent) protocol is a peer-to-peer (P2P) file-sharing technology that requires compatible software to work, such as uTorrent or Transmission. Keep in mind that you may be exposed to security risks, and your internet service provider may monitor your IP address and activity without a secure network or VPN. Downloading or distributing copyrighted content without authorization violates copyright law, like the Digital Millennium Copyright Act (DMCA). Use this tool responsibly and seek only authorized content.",
+      "darknet": "Warning: The Darknet is a network not indexed by traditional search engines, that requires compatible software to access, such as Tor Browser, to open .onion sites. While widely used by researchers, journalists, and individuals seeking privacy under censorship or surveillance, it also hosts unmoderated content, scams, and phishing attempts. Report any illegal activity to the appropriate authorities, and use this tool responsibly in accordance with local laws."
     },
     "confirm": "Ok",
     "edition": "Edition",

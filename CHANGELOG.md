@@ -4,7 +4,7 @@ All notable changes on [Findto.app](https://findto.app) will be documented in th
 ## [Unreleased]
 - Privacy, Terms and Licenses
 - Offline support
-- Donate button
+- Contribute button
 - Privacy Rank powered by Ranking Digital Rights, EFF and other privacy reports.
 
 ## 0.0.2 - 2019-06-16

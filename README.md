@@ -10,7 +10,7 @@
 
 <p align="center">
 <a href="https://github.com/lucasm/aspiral/issues" target="_blank"><img alt="Issues" src="https://img.shields.io/github/issues/lucasm/aspiral?color=ff7676&logo=github&logoColor=white"></a>
-<a href="https://patreon.com/aspiral" target="_blank"><img alt="Support" src="https://img.shields.io/badge/patreon-donate-ffe571?logo=patreon&logoColor=white"></a>
+<a href="https://patreon.com/aspiral" target="_blank"><img alt="Support" src="https://img.shields.io/badge/patreon-contribute-ffe571?logo=patreon&logoColor=white"></a>
 <a href="https://github.com/lucasm/aspiral/releases" target="_blank"><img alt="GitHub release" src="https://img.shields.io/github/v/release/lucasm/aspiral?label=version&color=7dffad&logo=github&logoColor=white"></a>
 <a href="https://github.com/lucasm/aspiral" target="_blank"><img alt="GitHub repo size" src="https://img.shields.io/github/repo-size/lucasm/aspiral?label=size&color=64b9ff&logo=github&logoColor=white"></a>
 <a href="https://github.com/lucasm/aspiral/wiki" target="_blank"><img alt="Translations" src="https://img.shields.io/badge/translations-4-dba2ff?logo=json&logoColor=white"></a>
@@ -68,15 +68,15 @@ All content and search sources available on Aspiral are curated by the community
 
 Contributions are welcome. Please, check opened [issues](https://github.com/lucasm/aspiral/issues) before send pull requests.
 
-## Donate
+## Contribute
 
-Make a donation to support Aspiral.
+Make a contribution to support Aspiral.
 
 - [GitHub Sponsors](https://github.com/sponsors/lucasm)
 - [Patreon](https://patreon.com/aspiral)
 - [Ko-fi](https://ko-fi.com/aspiralapp)
 
-**_ Donate and get your name or banner here _**
+**_ Contribute and get your name or banner here _**
 
 ## Special Thanks
 

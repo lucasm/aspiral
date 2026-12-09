@@ -1,7 +1,7 @@
 .content {
   z-index: 1000;
   width: auto;
-  padding: 2rem;
+  padding: 2rem 1.5rem;
   border-radius: var(--radius-liquid-glass);
   background: var(--background-body);
   box-shadow: var(--shadow-2);
@@ -13,20 +13,6 @@
   display: flex;
   gap: 1rem;
   flex-direction: column;
-}
-
-.containerSettings h3 {
-  font-size: var(--font-size);
-}
-
-.setting {
-  display: flex;
-  gap: 0.5rem;
-  flex-direction: column;
-}
-
-.trigger[data-state='open'] {
-  background: var(--background-surface);
 }
 
 @media screen and (max-width: 1024px) {

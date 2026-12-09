@@ -40,11 +40,11 @@
     "search": {
       "search": "Busca",
       "placeholder": "Buscar com",
-      "history": "Histórico",
+      "history": "Histórico de Busca",
       "historyEmpty": "Nenhuma busca registrada ainda.",
       "clearHistory": "Limpar histórico",
       "clearSources": "Limpar fontes preferidas",
-      "source": "Fonte",
+      "source": "Fonte de Busca",
       "description": "Verifique detalhes da fonte selecionada.",
       "carbon": "Nível de emissão de carbono",
       "security": "Nível de segurança",
@@ -56,7 +56,6 @@
     "contribute": "Contribuir",
     "privacy": "Política de Privacidade",
     "terms": "Termos de Uso",
-    "donate": "Doar",
     "accept": "Aceitar",
     "reject": "Rejeitar",
     "viewNearbyPlaces": "Ver locais próximos",
@@ -70,7 +69,7 @@
     "categories": "Explore algo novo",
     "warnings": {
       "cookies": "Aspiral utiliza cookies para melhorar a sua experiência de navegação. Leia nossa ",
-      "torrent": "Tenha atenção: o protocolo BitTorrent (.torrent) é uma tecnologia legal de compartilhamento de arquivos ponto a ponto (peer-to-peer). No entanto, baixar ou distribuir conteúdo protegido por direitos autorais sem autorização pode violar a Lei de Direitos Autorais (Lei 9.610/98) no Brasil. Lembre-se de que seu provedor de internet pode monitorar seu endereço IP e sua atividade online. Respeite as leis e utilize esta ferramenta de forma responsável e ética."
+      "torrent": "Atenção: O protocolo BitTorrent (.torrent) é uma tecnologia de compartilhamento de arquivos ponto a ponto (P2P) que exige um software compatível para funcionar. Lembre-se de que você pode se expor a riscos de segurança e seu provedor de internet pode monitorar seu endereço IP e sua atividade sem uma rede segura ou VPN. Baixar ou distribuir conteúdo protegido sem autorização viola a Lei de Direitos Autorais (Lei 9.610/98). Use esta ferramenta com responsabilidade e busque apenas conteúdos autorizados."
     }
   },
   "categories": [
@@ -1043,10 +1042,6 @@
         {
           "name": "Revista Ciência & Cultura",
           "rssUrl": "https://revistacienciaecultura.org.br/?feed=rss2"
-        },
-        {
-          "youtubeId": "UCt_4wzTQqmcUvemNkeO0plA",
-          "name": "Ei Nerd"
         },
         {
           "youtubeId": "UCteW9b13yFu8Kf8hnt12__A",
