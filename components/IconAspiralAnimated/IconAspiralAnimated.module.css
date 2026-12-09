@@ -1,0 +1,163 @@
+.stage {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: clamp(2rem, 8vh, 5rem);
+  width: 100%;
+  min-height: clamp(38rem, 68vw, 52rem);
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.globe {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 0;
+  width: min(68vw, 42rem);
+  aspect-ratio: 1;
+  overflow: hidden;
+  transform: translate(-50%, -50%);
+  border: 1px solid var(--color-black-translucent);
+  border-radius: 50%;
+  background: var(--background-surface);
+  color: var(--color-text-black);
+  box-shadow: 0 0 2rem var(--color-black-translucent);
+}
+
+.globeCanvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+}
+
+.bands {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(2rem, 8vh, 5rem);
+  width: 100%;
+}
+
+.band {
+  width: 100%;
+  overflow: hidden;
+  padding: 0.5rem 0;
+}
+
+.track {
+  display: flex;
+  width: max-content;
+  animation: marquee 48s linear infinite;
+  will-change: transform;
+}
+
+.band1 .track {
+  animation-duration: 48s;
+}
+
+.band2 .track {
+  animation-duration: 58s;
+  animation-direction: reverse;
+}
+
+.band3 .track {
+  animation-duration: 52s;
+}
+
+.group {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: clamp(0.75rem, 2vw, 1.5rem);
+  margin: 0;
+  padding: 0 1rem 0 0;
+  list-style: none;
+}
+
+.group a {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 1.5rem 2rem;
+  border: 1px solid transparent;
+  border-radius: var(--radius-full);
+  background: var(--background-surface);
+  color: var(--color-text-black);
+  font-size: 1.2rem;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.group svg {
+  flex: none;
+  width: 1.3rem;
+  height: 1.3rem;
+}
+
+.group a:hover,
+.group a:focus-visible {
+  background: var(--color-text-black);
+  color: var(--color-bg-white);
+}
+
+.band:hover .track,
+.band:focus-within .track {
+  animation-play-state: paused;
+}
+
+@keyframes marquee {
+  to {
+    transform: translateX(-20%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .track {
+    animation: none;
+    transform: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .stage {
+    min-height: clamp(30rem, 85vh, 38rem);
+  }
+
+  .globe {
+    width: min(78vw, 23rem);
+  }
+
+  .bands {
+    gap: clamp(2.5rem, 8vh, 4rem);
+  }
+
+  .group {
+    gap: 0.65rem;
+    padding-right: 0.65rem;
+  }
+
+  .group a {
+    padding: 0.6rem 0.8rem;
+    font-size: 0.8rem;
+  }
+
+  .group svg {
+    width: 1.05rem;
+    height: 1.05rem;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+  .group a {
+    font-size: 1rem;
+  }
+
+  .group svg {
+    width: 1.2rem;
+    height: 1.2rem;
+  }
+}

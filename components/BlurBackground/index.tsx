@@ -22,6 +22,7 @@ const BlurBackground = ({ category }: Readonly<Props>) => {
     case 'Business':
     case 'Job':
     case 'Startups':
+    case 'Real-State':
       background = 'bg-[var(--color-green)]'
       break
     case 'Sport':

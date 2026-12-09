@@ -12,7 +12,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0 1.5rem;
+  padding: 0 1rem;
   -webkit-backdrop-filter: blur(15.75px);
   backdrop-filter: blur(15.75px);
   background: var(--background-surface);
@@ -43,8 +43,9 @@
 
 .logo {
   display: flex;
-  height: 4.5rem;
+  height: 3.75rem;
   gap: 0.6rem;
+  margin-left: 0.5rem;
   align-items: center;
 }
 
@@ -160,20 +161,18 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 6rem;
-  height: 6rem;
+  width: auto;
+  height: auto;
   margin: 1.5rem auto;
-  background: var(--color-white);
-  border-radius: 33.333%;
-  transition: var(--transition);
+  background: transparent;
 }
 .icon:hover {
   transform: translateY(-0.25rem);
 }
 .icon svg {
-  width: 4rem;
-  height: 4rem;
-  color: var(--color-black);
+  width: 25vw;
+  height: 25vw;
+  color: var(--background-surface);
 }
 
 /* Card Duos */
@@ -203,15 +202,6 @@
     font-size: var(--font-size);
   }
 
-  .icon {
-    width: 10rem;
-    height: 10rem;
-  }
-  .icon svg {
-    width: 5rem;
-    height: 5rem;
-  }
-
   .container {
     padding: 6rem 2rem;
   }
@@ -233,7 +223,7 @@
 
 @media only screen and (min-width: 1024px) {
   .header {
-    padding: 0 2rem;
+    padding: 0 1rem;
   }
 
   .page section article li,

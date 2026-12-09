@@ -6,11 +6,11 @@
   "t": {
     "metadata": {
       "title": "Assistente para Web e IA",
-      "description": "Aspiral é um assistente para Web e IA, com curadoria humana e fontes confiáveis. Você no controle, não os algoritmos. Redescubra a internet."
+      "description": "Redescubra a internet com Aspiral. Busque em vários motores de busca e inteligência artificial ao mesmo tempo, veja tendências em alta, explore conteúdos e muito mais."
     },
     "footerBanners": {
       "donation": {
-        "title": "Doe agora",
+        "title": "Contribua agora",
         "description": "Ajude a manter o Aspiral independente, gratuito e em constante evolução."
       },
       "about": {
@@ -51,9 +51,9 @@
       "privacy": "Nível de privacidade"
     },
     "close": "Fechar",
-    "copyright": "Conteúdos e marcas registradas pertencem aos seus respectivos proprietários. Projeto de código aberto com curadoria colaborativa. Fundado por",
-    "about": "Quem Somos",
-    "contribute": "Fazer Doação",
+    "copyright": "Aspiral é um assistente para Web e IA, de código aberto e curadoria colaborativa. Conteúdos externos e marcas registradas são apresentados e pertencem aos seus respectivos proprietários.",
+    "about": "Sobre",
+    "contribute": "Contribuir",
     "privacy": "Política de Privacidade",
     "terms": "Termos de Uso",
     "donate": "Doar",
@@ -148,6 +148,139 @@
         {
           "name": "GOV.BR",
           "action": "https://www.gov.br/pt-br/search?SearchableText="
+        }
+      ]
+    },
+    {
+      "name": "Web",
+      "name_seo": "Web — Buscador e Tendências",
+      "active": true,
+      "description": "Busque em vários motores de busca: Google, Bing, DuckDuckGo, Brave, Startpage, Yahoo e mais. Veja tendências de buscas em alta.",
+      "data": [
+        {
+          "name": "Google",
+          "action": "https://www.google.com/search?q="
+        },
+        {
+          "name": "Bing",
+          "action": "https://www.bing.com/search?q="
+        },
+        {
+          "name": "DuckDuckGo",
+          "action": "https://duckduckgo.com/?q="
+        },
+        {
+          "name": "Brave",
+          "action": "https://search.brave.com/search?q="
+        },
+        {
+          "name": "Startpage",
+          "action": "https://www.startpage.com/do/asearch?query="
+        },
+        {
+          "name": "Yahoo",
+          "action": "https://br.search.yahoo.com/search?p="
+        },
+        {
+          "name": "You",
+          "action": "https://you.com/search?q="
+        },
+        {
+          "name": "Ecosia",
+          "action": "https://www.ecosia.org/search?q="
+        },
+        {
+          "name": "SearXNG",
+          "action": "https://opnxng.com/search?q="
+        },
+        {
+          "name": "Info",
+          "action": "https://www.info.com/serp?q="
+        },
+        {
+          "name": "Yep",
+          "action": "https://yep.com/web?q="
+        },
+        {
+          "name": "Yandex",
+          "action": "https://www.yandex.com/search/?text="
+        },
+        {
+          "name": "Baidu",
+          "action": "https://www.baidu.com/s?wd="
+        }
+      ]
+    },
+    {
+      "name": "AI",
+      "name_translated": "IA",
+      "name_seo": "IA — Buscador em Inteligência Artificial",
+      "active": true,
+      "description": "Busque em várias IAs ao mesmo tempo: ChatGPT, Gemini, Copilot, Claude, Grok, DeepSeek e mais. Veja tendências de buscas em alta.",
+      "data": [
+        {
+          "name": "ChatGPT",
+          "action": "https://chatgpt.com/?q="
+        },
+        {
+          "name": "Perplexity",
+          "action": "https://www.perplexity.ai/?q="
+        },
+        {
+          "name": "HuggingChat",
+          "action": "https://huggingface.co/chat/?q="
+        },
+        {
+          "name": "Mistral",
+          "action": "https://chat.mistral.ai/chat?q="
+        },
+        {
+          "name": "Copilot",
+          "action": "https://copilot.microsoft.com/?q="
+        },
+        {
+          "name": "Gemini",
+          "action": "https://gemini.google.com/app?q="
+        },
+        {
+          "name": "Grok",
+          "action": "https://grok.com/?q="
+        },
+        {
+          "name": "Claude",
+          "action": "https://claude.ai/new?q="
+        },
+        {
+          "name": "DeepSeek",
+          "action": "https://chat.deepseek.com/?q="
+        },
+        {
+          "name": "Meta AI",
+          "action": "https://www.meta.ai/?q="
+        },
+        {
+          "name": "You",
+          "action": "https://you.com/search?fromSearchBar=true&tbm=youchat&q="
+        },
+        {
+          "name": "Qwen",
+          "action": "https://chat.qwen.ai/?q="
+        },
+        {
+          "name": "iAsk",
+          "action": "https://iask.ai/q?mode=question&q="
+        },
+        {
+          "name": "Firefly",
+          "action": "https://firefly.adobe.com/generate/images?prompt="
+        },
+        {
+          "name": "Falcon",
+          "action": "https://chat.falconllm.tii.ae/?q="
+        },
+        {
+          "name": "Maritaca",
+          "action": "https://chat.maritaca.ai/?q="
         }
       ]
     },
@@ -266,6 +399,12 @@
           "rssUrl": "https://apublica.org/category/portugues/feed/"
         },
         {
+          "name": "TMC",
+          "action": "https://tmc.com.br/?s=",
+          "rssUrl": "https://tmc.com.br/politica/feed/",
+          "youtubeId": "UCkhe-I4rdFGrTHEQAsOXP9w"
+        },
+        {
           "name": "Feedly",
           "action": "https://feedly.com/i/discover/sources/search/feed/"
         },
@@ -281,12 +420,6 @@
         {
           "name": "TV Cultura",
           "youtubeId": "UCXdXYG8dUmEv6jhEji_lSHg"
-        },
-        {
-          "name": "TMC",
-          "action": "https://tmc.com.br/?s=",
-          "rssUrl": "https://tmc.com.br/politica/feed/",
-          "youtubeId": "UCkhe-I4rdFGrTHEQAsOXP9w"
         },
         {
           "name": "Record News",
@@ -1714,6 +1847,10 @@
           "additional": "&tab=book"
         },
         {
+          "name": "Wattpad",
+          "action": "https://www.wattpad.com/search/"
+        },
+        {
           "name": "Quatro Cinco Um",
           "rssUrl": "https://www.quatrocincoum.com.br/feed"
         },
@@ -1818,6 +1955,10 @@
         {
           "name": "Sympla",
           "action": "https://www.sympla.com.br/eventos?s="
+        },
+        {
+          "name": "Ticketmaster",
+          "action": "https://www.ticketmaster.com.br/list/"
         },
         {
           "name": "Eventim",
@@ -2776,6 +2917,47 @@
       ]
     },
     {
+      "name": "Real-State",
+      "name_translated": "Imóveis",
+      "name_seo": "Imóveis — Buscador de Imóveis",
+      "description": "Busque imóveis para compra, venda e aluguel em diversos portais de imobiliária.",
+      "active": true,
+      "data": [
+        {
+          "name": "ZAP Imóveis",
+          "action": "https://www.zapimoveis.com.br/busca/?q="
+        },
+        {
+          "name": "Viva Real",
+          "action": "https://www.vivareal.com.br/busca/?q="
+        },
+        {
+          "name": "OLX Imóveis",
+          "action": "https://www.olx.com.br/imoveis?o=1&q="
+        },
+        {
+          "name": "Imovelweb",
+          "action": "https://www.imovelweb.com.br/busca?q="
+        },
+        {
+          "name": "Quinto Andar",
+          "action": "https://www.quintoandar.com.br/busca?q="
+        },
+        {
+          "name": "Lopes",
+          "action": "https://www.lopes.com.br/busca?q="
+        },
+        {
+          "name": "Chaves na Mão",
+          "action": "https://www.chavesnamao.com.br/busca?q="
+        },
+        {
+          "name": "Agente Imóvel",
+          "action": "https://www.agenteimovel.com.br/busca?q="
+        }
+      ]
+    },
+    {
       "name": "Health",
       "name_translated": "Saúde",
       "name_seo": "Saúde — Notícias sobre Saúde e Medicina",
@@ -3158,209 +3340,6 @@
       ]
     },
     {
-      "name": "Apps",
-      "name_translated": "Aplicativos",
-      "name_seo": "Aplicativos — Buscador de Apps e Tendências",
-      "name_trends": "Aplicativos populares",
-      "active": true,
-      "description": "Pesquise aplicativos e extensões: Google Play, App Store, Microsoft Store, Chrome Web Store, e mais.",
-      "data": [
-        {
-          "name": "Google Play",
-          "action": "https://play.google.com/store/search?q="
-        },
-        {
-          "name": "App Store",
-          "action": "https://apps.apple.com/iphone/search?term="
-        },
-        {
-          "name": "AlternativeTo",
-          "action": "https://alternativeto.net/browse/search/?q="
-        },
-        {
-          "name": "Microsoft Store",
-          "action": "https://apps.microsoft.com/search?query="
-        },
-        {
-          "name": "Chrome Web Store",
-          "action": "https://chromewebstore.google.com/search/"
-        },
-        {
-          "name": "Firefox Addons",
-          "action": "https://addons.mozilla.org/en-US/firefox/search/?q="
-        },
-        {
-          "name": "Flathub",
-          "action": "https://flathub.org/pt-BR/apps/search?q="
-        },
-        {
-          "name": "Snap Store",
-          "action": "https://snapcraft.io/search?q="
-        },
-        {
-          "name": "Meta",
-          "action": "https://www.meta.com/experiences/search?q="
-        },
-        {
-          "name": "Softonic",
-          "action": "https://www.softonic.com.br/s/"
-        },
-        {
-          "name": "Uptodown",
-          "action": "https://br.uptodown.com/android/search?query="
-        },
-        {
-          "name": "SourceForge",
-          "action": "https://sourceforge.net/directory/?q="
-        },
-        {
-          "name": "Galaxy Store",
-          "action": "https://galaxystore.samsung.com/search?q="
-        },
-        {
-          "name": "AppGallery",
-          "action": "https://appgallery.huawei.com/#/search/"
-        },
-        {
-          "name": "Product Hunt",
-          "action": "https://www.producthunt.com/search?q="
-        }
-      ]
-    },
-    {
-      "name": "Web",
-      "name_seo": "Web — Buscador e Tendências",
-      "active": true,
-      "description": "Busque em vários motores de busca: Google, Bing, DuckDuckGo, Brave, Startpage, Yahoo e mais. Veja tendências de buscas em alta.",
-      "data": [
-        {
-          "name": "Google",
-          "action": "https://www.google.com/search?q="
-        },
-        {
-          "name": "Bing",
-          "action": "https://www.bing.com/search?q="
-        },
-        {
-          "name": "DuckDuckGo",
-          "action": "https://duckduckgo.com/?q="
-        },
-        {
-          "name": "Brave",
-          "action": "https://search.brave.com/search?q="
-        },
-        {
-          "name": "Startpage",
-          "action": "https://www.startpage.com/do/asearch?query="
-        },
-        {
-          "name": "Yahoo",
-          "action": "https://br.search.yahoo.com/search?p="
-        },
-        {
-          "name": "You",
-          "action": "https://you.com/search?q="
-        },
-        {
-          "name": "Ecosia",
-          "action": "https://www.ecosia.org/search?q="
-        },
-        {
-          "name": "SearXNG",
-          "action": "https://opnxng.com/search?q="
-        },
-        {
-          "name": "Info",
-          "action": "https://www.info.com/serp?q="
-        },
-        {
-          "name": "Yep",
-          "action": "https://yep.com/web?q="
-        },
-        {
-          "name": "Yandex",
-          "action": "https://www.yandex.com/search/?text="
-        },
-        {
-          "name": "Baidu",
-          "action": "https://www.baidu.com/s?wd="
-        }
-      ]
-    },
-    {
-      "name": "AI",
-      "name_translated": "IA",
-      "name_seo": "IA — Buscador em Inteligência Artificial",
-      "active": true,
-      "description": "Busque em várias IAs ao mesmo tempo: ChatGPT, Gemini, Copilot, Claude, Grok, DeepSeek e mais. Veja tendências de buscas em alta.",
-      "data": [
-        {
-          "name": "ChatGPT",
-          "action": "https://chatgpt.com/?q="
-        },
-        {
-          "name": "Perplexity",
-          "action": "https://www.perplexity.ai/?q="
-        },
-        {
-          "name": "HuggingChat",
-          "action": "https://huggingface.co/chat/?q="
-        },
-        {
-          "name": "Mistral",
-          "action": "https://chat.mistral.ai/chat?q="
-        },
-        {
-          "name": "Copilot",
-          "action": "https://copilot.microsoft.com/?q="
-        },
-        {
-          "name": "Gemini",
-          "action": "https://gemini.google.com/app?q="
-        },
-        {
-          "name": "Grok",
-          "action": "https://grok.com/?q="
-        },
-        {
-          "name": "Claude",
-          "action": "https://claude.ai/new?q="
-        },
-        {
-          "name": "DeepSeek",
-          "action": "https://chat.deepseek.com/?q="
-        },
-        {
-          "name": "Meta AI",
-          "action": "https://www.meta.ai/?q="
-        },
-        {
-          "name": "You",
-          "action": "https://you.com/search?fromSearchBar=true&tbm=youchat&q="
-        },
-        {
-          "name": "Qwen",
-          "action": "https://chat.qwen.ai/?q="
-        },
-        {
-          "name": "iAsk",
-          "action": "https://iask.ai/q?mode=question&q="
-        },
-        {
-          "name": "Firefly",
-          "action": "https://firefly.adobe.com/generate/images?prompt="
-        },
-        {
-          "name": "Falcon",
-          "action": "https://chat.falconllm.tii.ae/?q="
-        },
-        {
-          "name": "Maritaca",
-          "action": "https://chat.maritaca.ai/?q="
-        }
-      ]
-    },
-    {
       "name": "Social",
       "name_translated": "Social",
       "name_seo": "Social — Buscador em Redes Sociais e Tendências",
@@ -3439,10 +3418,76 @@
         {
           "name": "Substack",
           "action": "https://substack.com/search/"
+        }
+      ]
+    },
+    {
+      "name": "Apps",
+      "name_translated": "Aplicativos",
+      "name_seo": "Aplicativos — Buscador de Apps e Tendências",
+      "name_trends": "Aplicativos populares",
+      "active": true,
+      "description": "Pesquise aplicativos e extensões: Google Play, App Store, Microsoft Store, Chrome Web Store, e mais.",
+      "data": [
+        {
+          "name": "Google Play",
+          "action": "https://play.google.com/store/search?q="
         },
         {
-          "name": "Wattpad",
-          "action": "https://www.wattpad.com/search/"
+          "name": "App Store",
+          "action": "https://apps.apple.com/iphone/search?term="
+        },
+        {
+          "name": "AlternativeTo",
+          "action": "https://alternativeto.net/browse/search/?q="
+        },
+        {
+          "name": "Microsoft Store",
+          "action": "https://apps.microsoft.com/search?query="
+        },
+        {
+          "name": "Chrome Web Store",
+          "action": "https://chromewebstore.google.com/search/"
+        },
+        {
+          "name": "Firefox Addons",
+          "action": "https://addons.mozilla.org/en-US/firefox/search/?q="
+        },
+        {
+          "name": "Flathub",
+          "action": "https://flathub.org/pt-BR/apps/search?q="
+        },
+        {
+          "name": "Snap Store",
+          "action": "https://snapcraft.io/search?q="
+        },
+        {
+          "name": "Meta",
+          "action": "https://www.meta.com/experiences/search?q="
+        },
+        {
+          "name": "Softonic",
+          "action": "https://www.softonic.com.br/s/"
+        },
+        {
+          "name": "Uptodown",
+          "action": "https://br.uptodown.com/android/search?query="
+        },
+        {
+          "name": "SourceForge",
+          "action": "https://sourceforge.net/directory/?q="
+        },
+        {
+          "name": "Galaxy Store",
+          "action": "https://galaxystore.samsung.com/search?q="
+        },
+        {
+          "name": "AppGallery",
+          "action": "https://appgallery.huawei.com/#/search/"
+        },
+        {
+          "name": "Product Hunt",
+          "action": "https://www.producthunt.com/search?q="
         }
       ]
     },

@@ -87,8 +87,9 @@
 
 /* Horizontal */
 .horizontal .active {
-  background: var(--background-surface) !important;
-  border-color: var(--background-surface) !important;
+  background: var(--color-text-black) !important;
+  border-color: var(--color-text-black) !important;
+  color: var(--color-bg-white) !important;
   opacity: 1 !important;
 }
 .horizontal {
@@ -111,12 +112,13 @@
 }
 .horizontal a {
   align-items: center;
-  border: 1px solid var(--color-gray);
   border-radius: var(--radius-full);
   color: var(--color-text-black);
+  background: var(--background-surface);
+  border: 1px solid transparent;
   font-size: var(--font-size-small);
   font-weight: 600;
-  min-height: 2.625rem;
+  min-height: 2.5rem;
   padding: 0 1rem;
   white-space: nowrap;
 }

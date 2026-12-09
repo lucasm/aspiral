@@ -48,14 +48,13 @@ const Footer = () => {
           <li>
             <p>
               {t('copyright')}
-              <a
+              {/* <a
                 href="https://lucasmaues.com/?utm_source=aspiral&utm_medium=footer"
                 target="_blank"
                 rel="noopener">
                 {' '}
                 Lucas Maués
-              </a>
-              .
+              </a> */}
             </p>
           </li>
         </ul>

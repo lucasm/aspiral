@@ -12,6 +12,7 @@ import {
   TextWrap,
   TrendingUp,
 } from 'lucide-react'
+
 import Style from './CardsFeat.module.css'
 
 interface Feature {
@@ -31,7 +32,7 @@ const features: Feature[] = [
   {
     icon: Rss,
     title: 'News Feed',
-    description: 'Follow trusted news sources chosen by the community.',
+    description: 'Curated and trusted news sources chosen by the community.',
   },
   {
     icon: CircleFadingPlay,
@@ -40,12 +41,12 @@ const features: Feature[] = [
   },
   {
     icon: TrendingUp,
-    title: 'Trends',
+    title: 'Trending Now',
     description: 'See what is trending near you in real time.',
   },
   {
     icon: ShieldCheck,
-    title: 'Search Source Info',
+    title: 'Search Verification',
     description:
       'Compare estimated privacy, security, and carbon-footprint levels for each search source.',
   },
@@ -87,24 +88,19 @@ const features: Feature[] = [
 
 export default function CardsFeat() {
   return (
-    <div className={Style.container}>
-      <h2>Search on your terms</h2>
-      <p>Explore trusted sources and make informed choices.</p>
-
-      <ul className={Style.card}>
-        {features.map((feature) => (
-          <li key={feature.title}>
-            <figure aria-hidden="true">
-              <feature.icon />
-            </figure>
-            <h3>{feature.title}</h3>
-            <p>{feature.description}</p>
-            {feature.status && (
-              <span className={Style.status}>{feature.status}</span>
-            )}
-          </li>
-        ))}
-      </ul>
-    </div>
+    <ul className={Style.card}>
+      {features.map((feature) => (
+        <li key={feature.title}>
+          <figure aria-hidden="true">
+            <feature.icon />
+          </figure>
+          <h3>{feature.title}</h3>
+          <p>{feature.description}</p>
+          {feature.status && (
+            <span className={Style.status}>{feature.status}</span>
+          )}
+        </li>
+      ))}
+    </ul>
   )
 }

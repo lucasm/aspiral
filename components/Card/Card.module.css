@@ -9,7 +9,7 @@
   padding: 0;
   background: var(--background-surface);
   color: var(--color-text-black);
-  border-radius: 1rem;
+  border-radius: var(--radius);
   text-align: left;
 }
 .card:hover,
@@ -28,7 +28,7 @@
   overflow: hidden;
   position: relative;
   display: block;
-  border-radius: 0.5rem;
+  border-radius: 0;
   filter: grayscale(100%);
   background: white;
 }

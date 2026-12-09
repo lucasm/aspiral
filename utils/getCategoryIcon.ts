@@ -15,6 +15,7 @@ import {
   Handbag,
   Heart,
   Hexagon,
+  House,
   Image,
   Landmark,
   MapPin,
@@ -91,6 +92,8 @@ export const getCategoryIcon = (
       return CircleCheckBig
     case 'Startups':
       return Rocket
+    case 'Real-State':
+      return House
     case 'Books':
       return Book
     default:

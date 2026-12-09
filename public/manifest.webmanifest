@@ -1,7 +1,7 @@
 {
   "name": "Aspiral",
   "short_name": "Aspiral",
-  "description": "Your new homepage for the best of the web, AI, and content.",
+  "description": "The Open Source Assistant for the Web and AI",
   "start_url": "/?utm_source=pwa",
   "id": "/?utm_source=pwa",
   "display": "standalone",

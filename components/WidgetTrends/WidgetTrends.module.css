@@ -46,7 +46,7 @@
   flex: 0 0 4rem;
   width: 4rem;
   height: 4rem;
-  border-radius: var(--radius);
+  border-radius: 0rem;
   filter: grayscale(1) contrast(0.8) brightness(1.2);
 }
 
