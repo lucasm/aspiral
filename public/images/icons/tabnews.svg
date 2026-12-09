@@ -1,7 +1,1 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg width="100%" height="100%" viewBox="0 0 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
-    <g transform="matrix(1.600003,0,0,1.600003,-3.19991,-3.200038)">
-        <path d="M19,4C20.657,4 22,5.343 22,7L22,17C22,18.657 20.657,20 19,20L5,20C3.343,20 2,18.657 2,17L2,7C2,5.343 3.343,4 5,4L19,4ZM20,9.625L13,9.625C12.448,9.625 11.844,9.205 11.652,8.687L10.654,6L5,6C4.448,6 4,6.448 4,7L4,17C4,17.552 4.448,18 5,18L19,18C19.552,18 20,17.552 20,17L20,9.625Z"/>
-    </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2" viewBox="0 0 32 32"><path d="M27.2 3.2A4.8 4.8 0 0 1 32 8v16a4.8 4.8 0 0 1-4.8 4.8H4.8A4.8 4.8 0 0 1 0 24V8a4.8 4.8 0 0 1 4.8-4.8zm1.6 9H17.6c-.883 0-1.85-.672-2.157-1.5l-1.596-4.3H4.8A1.6 1.6 0 0 0 3.2 8v16a1.6 1.6 0 0 0 1.6 1.6h22.4a1.6 1.6 0 0 0 1.6-1.6z"/></svg>

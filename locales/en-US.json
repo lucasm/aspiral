@@ -908,10 +908,6 @@
           "rssUrl": "https://feeds-api.dotdashmeredith.com/v1/rss/google/06e092d0-4dff-468a-93db-8d6a995730b4"
         },
         {
-          "name": "IMDb",
-          "rssUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_vz6SvmIkYs1_H3Wv2SKlg"
-        },
-        {
           "name": "Pitchfork",
           "rssUrl": "https://pitchfork.com/feed/feed-news/rss"
         },
@@ -979,10 +975,6 @@
         {
           "name": "Entertainment Weekly",
           "action": "https://ew.com/?s="
-        },
-        {
-          "name": "IMDb",
-          "action": "https://www.imdb.com/find/?q="
         }
       ]
     },
@@ -1056,7 +1048,7 @@
       "name_translated": "Movie & TV",
       "active": true,
       "name_trends": "Watch something new",
-      "description": "Search videos on YouTube, Twitch, IMDb, Netflix, Prime Video, Disney+, HBO Max, and more.",
+      "description": "Search videos on YouTube, JustWatch, IMDb, Netflix, Prime Video, Disney+, HBO Max, and more.",
       "data": [
         {
           "name": "YouTube",
@@ -1068,23 +1060,28 @@
         },
         {
           "name": "Netflix",
-          "action": "https://www.netflix.com/search?q="
+          "action": "https://www.netflix.com/search?q=",
+          "youtubeId": "UCWOA1ZGywLbqmigxE4Qlvuw"
         },
         {
           "name": "Prime Video",
-          "action": "https://www.primevideo.com/region/na/search/?phrase="
+          "action": "https://www.primevideo.com/region/na/search/?phrase=",
+          "youtubeId": "UCQJWtTnAHhEG5w4uN0udnUQ"
         },
         {
           "name": "Disney+",
-          "action": "https://disneyplus.com/?q="
+          "action": "https://disneyplus.com/?q=",
+          "youtubeId": "UCIrgJInjLS2BhlHOMDW7v0g"
         },
         {
           "name": "HBO Max",
-          "action": "https://play.hbomax.com/search?q="
+          "action": "https://play.hbomax.com/search?q=",
+          "youtubeId": "UCx-KWLTKlB83hDI6UKECtJQ"
         },
         {
-          "name": "Apple TV+",
-          "action": "https://tv.apple.com/search?term="
+          "name": "Apple TV",
+          "action": "https://tv.apple.com/search?term=",
+          "youtubeId": "UC1Myj674wRVXB9I4c6Hm5zA"
         },
         {
           "name": "MUBI",
@@ -1108,11 +1105,14 @@
         },
         {
           "name": "Letterboxd",
-          "action": "https://letterboxd.com/search/"
+          "action": "https://letterboxd.com/search/",
+          "rssUrl": "https://letterboxd.com/journal/rss/"
         },
         {
           "name": "IMDb",
-          "action": "https://www.imdb.com/find/?q="
+          "action": "https://www.imdb.com/find/?q=",
+          "youtubeId": "UC_vz6SvmIkYs1_H3Wv2SKlg",
+          "rssUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_vz6SvmIkYs1_H3Wv2SKlg"
         },
         {
           "name": "TMDB",
@@ -1135,36 +1135,12 @@
           "youtubeId": "UCMawOL0n6QekxpuVanT_KRA"
         },
         {
-          "name": "imdb",
-          "youtubeId": "UC_vz6SvmIkYs1_H3Wv2SKlg"
-        },
-        {
-          "name": "RottenTomatoesTRAILERS",
+          "name": "Rotten Tomatoes",
           "youtubeId": "UCi8e0iOVk1fEOogdfu4YgfA"
         },
         {
           "name": "variety",
           "youtubeId": "UCgRQHK8Ttr1j9xCEpCAlgbQ"
-        },
-        {
-          "name": "Netflix",
-          "youtubeId": "UCWOA1ZGywLbqmigxE4Qlvuw"
-        },
-        {
-          "name": "PrimeVideo",
-          "youtubeId": "UCQJWtTnAHhEG5w4uN0udnUQ"
-        },
-        {
-          "name": "disneyplus",
-          "youtubeId": "UCIrgJInjLS2BhlHOMDW7v0g"
-        },
-        {
-          "name": "AppleTV",
-          "youtubeId": "UC1Myj674wRVXB9I4c6Hm5zA"
-        },
-        {
-          "name": "StreamOnMax",
-          "youtubeId": "UCx-KWLTKlB83hDI6UKECtJQ"
         },
         {
           "name": "VICE",
@@ -1256,28 +1232,45 @@
           "action": "https://audius.co/search/?q="
         },
         {
-          "name": "pitchfork",
+          "name": "Pitchfork",
+          "rssUrl": "https://pitchfork.com/feed/rss",
           "youtubeId": "UC7kI8WjpCfFoMSNDuRh_4lA"
         },
         {
-          "name": "npr music",
+          "name": "Billboard",
+          "rssUrl": "https://www.billboard.com/feed/rss/",
+          "youtubeId": "UCsVcseUYbYjldc-XgcsiEbg"
+        },
+        {
+          "name": "NPR",
+          "rssUrl": "https://feeds.npr.org/1039/rss.xml",
           "youtubeId": "UC4eYXhJI4-7wSWc8UNRwD4A"
         },
         {
-          "name": "rollingstone",
+          "name": "Rolling Stone",
+          "rssUrl": "https://www.rollingstone.com/feed/rss/",
           "youtubeId": "UC-JblcinswY50lrUdSaRNEg"
         },
         {
-          "name": "BBCMusic",
+          "name": "NME",
+          "rssUrl": "https://www.nme.com/feed"
+        },
+        {
+          "name": "BBC Music",
           "youtubeId": "UCZtDUmC3W7j25XHZWFT_XgQ"
         },
         {
-          "name": "altpress",
+          "name": "Alternative Press",
+          "rssUrl": "https://www.altpress.com/feed/",
           "youtubeId": "UCH_TWswNlSRz9LtnpWOmA2Q"
         },
         {
-          "name": "Billboard",
-          "youtubeId": "UCsVcseUYbYjldc-XgcsiEbg"
+          "name": "Spin",
+          "rssUrl": "https://www.spinmagazine.com/feed"
+        },
+        {
+          "name": "AllMusic",
+          "rssUrl": "https://www.allmusic.com/rss"
         },
         {
           "name": "MTV",
@@ -1382,6 +1375,10 @@
         {
           "name": "Google Scholar",
           "action": "https://scholar.google.com/scholar?q="
+        },
+        {
+          "name": "OpenAlex",
+          "action": "https://openalex.org/works?search.title_abstract_keywords="
         },
         {
           "name": "Wikipedia",
@@ -1673,11 +1670,13 @@
         },
         {
           "name": "Anthropic",
-          "rssUrl": "https://claude.com/resources/articles/rss.xml"
+          "rssUrl": "https://claude.com/resources/articles/rss.xml",
+          "youtubeId": "UCrDwWp7EBBv4NwvScIpBDOA"
         },
         {
           "name": "OpenAI",
-          "rssUrl": "https://openai.com/news/rss.xml"
+          "rssUrl": "https://openai.com/news/rss.xml",
+          "youtubeId": "UCXZCJLdBC09xxGZ6gcdrc6A"
         }
       ]
     },
@@ -1862,7 +1861,6 @@
         }
       ]
     },
-
     {
       "name": "Games",
       "active": true,
@@ -1935,16 +1933,18 @@
         {
           "name": "Nature",
           "action": "https://www.nature.com/search?q=",
-          "rssUrl": "https://www.nature.com/nature.rss"
+          "rssUrl": "https://www.nature.com/nature.rss",
+          "youtubeId": "UC7c8mE90qCtu11z47U0KErg"
         },
         {
           "name": "Scientific American",
           "action": "https://www.scientificamerican.com/search/?q=",
-          "rssUrl": "http://rss.sciam.com/ScientificAmerican-Global"
+          "rssUrl": "http://rss.sciam.com/ScientificAmerican-Global",
+          "youtubeId": "UC_xYMXx_-mAzheKyEtwtCAQ"
         },
         {
-          "name": "Discover",
-          "rssUrl": "https://feeds.feedburner.com/AllDiscovermagazinecomContent"
+          "name": "Discover Magazine",
+          "rssUrl": "https://www.discovermagazine.com/rss/all"
         },
         {
           "name": "Futurity",
@@ -1957,12 +1957,14 @@
         {
           "name": "New Scientist",
           "action": "https://www.newscientist.com/search/?q=",
-          "rssUrl": "https://www.newscientist.com/feed/home/"
+          "rssUrl": "https://www.newscientist.com/feed/home/",
+          "youtubeId": "UCt5OA3LingpZBeEyPYmputQ"
         },
         {
           "name": "Science Magazine",
           "action": "https://www.science.org/action/doSearch?AllField=",
-          "rssUrl": "https://www.science.org/rss/news_current.xml"
+          "rssUrl": "https://www.science.org/action/showFeed?type=axatoc&feed=rss&jc=science",
+          "youtubeId": "UCv0aU2eKry3kdSTnFa8QAWA"
         },
         {
           "name": "WebMD",
@@ -1974,47 +1976,28 @@
         },
         {
           "name": "Quanta Magazine",
-          "rssUrl": "https://api.quantamagazine.org/feed/"
+          "rssUrl": "https://www.quantamagazine.org/feed/",
+          "youtubeId": "UCTpmmkp1E4nmZqWPS-dl5bg"
         },
         {
           "name": "Nautilus",
           "rssUrl": "https://nautil.us/feed/"
         },
         {
-          "name": "NatureVideoChannel",
-          "youtubeId": "UC7c8mE90qCtu11z47U0KErg"
-        },
-        {
-          "name": "NewScientist",
-          "youtubeId": "UCt5OA3LingpZBeEyPYmputQ"
-        },
-        {
-          "name": "scientificamerican",
-          "youtubeId": "UC_xYMXx_-mAzheKyEtwtCAQ"
-        },
-        {
-          "name": "TheRoyalInstitution",
+          "name": "The Royal Institution",
           "youtubeId": "UCYeF244yNGuFefuFKqxIAXw"
         },
         {
-          "name": "QuantaScienceChannel",
-          "youtubeId": "UCTpmmkp1E4nmZqWPS-dl5bg"
-        },
-        {
-          "name": "bigthink",
+          "name": "Big Think",
           "youtubeId": "UCvQECJukTDE2i6aCoMnS-Vg"
         },
         {
-          "name": "kurzgesagt",
+          "name": "Kurzgesagt",
           "youtubeId": "UCsXVk37bltHxD1rDPwtNM8Q"
         },
         {
-          "name": "veritasium",
+          "name": "Veritasium",
           "youtubeId": "UCHnyfMqiRRG1u-2MsSQLbXA"
-        },
-        {
-          "name": "ScienceMagazine",
-          "youtubeId": "UCv0aU2eKry3kdSTnFa8QAWA"
         }
       ]
     },

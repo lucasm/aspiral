@@ -1,0 +1,28 @@
+# Aspiral
+
+> Aspiral is an open-source assistant for searching and discovering content across the Web, AI tools, and curated trusted sources. It prioritizes privacy, accessibility, community curation, and direct links to original sources.
+
+Base URL: https://aspiral.app/
+
+Aspiral is a user-controlled search portal, not an index or publisher of third-party results. Search requests can open multiple external services simultaneously. External services may apply their own privacy, copyright, and availability policies.
+
+## Main pages
+
+- [Open Aspiral](en-US/): Start a decentralized Web and AI search.
+- [About](en-US/about): Learn about Aspiral's mission and features.
+- [Privacy Policy](en-US/privacy): Read how Aspiral handles privacy and data.
+- [Terms of Use](en-US/terms): Review usage and intellectual-property terms.
+- [Contribute](en-US/contribute): Support the open-source project.
+
+## Supported areas
+
+- [AI](en-US/ai): Search across AI tools and assistants.
+- [Web](en-US/web): Search across web search engines.
+- [News](en-US/news): Browse curated news feeds.
+- [Videos](en-US/videos): Discover video and streaming sources.
+- [Shopping](en-US/shopping): Search products across marketplaces.
+- [Local](en-US/local): Discover nearby places and local services.
+- [Academic](en-US/academic): Search academic and research sources.
+- [Code](en-US/code): Search code repositories and developer resources.
+- [Apps](en-US/apps): Discover applications.
+- [Jobs](en-US/job): Search jobs and employment listings.

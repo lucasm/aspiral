@@ -1,0 +1,59 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Aspiral",
+    "identifier": "did:web:aspiral.app",
+    "documentationUrl": "https://aspiral.app/llms.txt"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:aspiral.app:website:aspiral",
+      "displayName": "Aspiral",
+      "type": "text/html",
+      "url": "https://aspiral.app/",
+      "description": "Open-source assistant for decentralized Web and AI search, curated feeds, trends, and direct access to trusted sources.",
+      "tags": [
+        "search",
+        "web",
+        "artificial-intelligence",
+        "news",
+        "trends",
+        "privacy"
+      ],
+      "capabilities": [
+        "WebSearch",
+        "AISearch",
+        "NewsFeed",
+        "VideoDiscovery",
+        "ShoppingSearch",
+        "LocalSearch",
+        "AcademicSearch",
+        "VoiceSearch",
+        "ReverseImageSearch"
+      ],
+      "representativeQueries": [
+        "search a topic across several Web and AI services",
+        "find recent technology news and trends",
+        "compare search results without an algorithmic feed",
+        "search for nearby places or academic sources"
+      ]
+    },
+    {
+      "identifier": "urn:air:aspiral.app:documentation:llms",
+      "displayName": "Aspiral LLM guide",
+      "type": "text/markdown",
+      "url": "https://aspiral.app/llms.txt",
+      "description": "Concise machine-readable guide to Aspiral's purpose, pages, and supported search areas.",
+      "tags": [
+        "documentation",
+        "llms",
+        "discovery"
+      ],
+      "representativeQueries": [
+        "learn what Aspiral provides",
+        "find Aspiral privacy and usage documentation",
+        "find Aspiral Web and AI search pages"
+      ]
+    }
+  ]
+}

@@ -81,6 +81,38 @@ const nextConfig: NextConfig = {
           },
         ],
       },
+      {
+        source: '/llms.txt',
+        headers: [
+          {
+            key: 'Content-Type',
+            value: 'text/markdown; charset=utf-8',
+          },
+          {
+            key: 'Link',
+            value:
+              '</.well-known/ai-catalog.json>; rel="ai-catalog"; type="application/ai-catalog+json"',
+          },
+        ],
+      },
+      {
+        source: '/.well-known/ai-catalog.json',
+        headers: [
+          {
+            key: 'Content-Type',
+            value: 'application/ai-catalog+json; charset=utf-8',
+          },
+        ],
+      },
+      {
+        source: '/ai-catalog.json',
+        headers: [
+          {
+            key: 'Content-Type',
+            value: 'application/ai-catalog+json; charset=utf-8',
+          },
+        ],
+      },
     ]
   },
   productionBrowserSourceMaps: false,

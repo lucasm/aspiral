@@ -51,7 +51,7 @@
       "privacy": "Nível de privacidade"
     },
     "close": "Fechar",
-    "copyright": "Aspiral é um assistente para Web e IA, de código aberto e curadoria colaborativa. Conteúdos externos e marcas registradas são apresentados e pertencem aos seus respectivos proprietários.",
+    "copyright": "Aspiral é um assistente para Web e IA, de código aberto e curadoria colaborativa. Conteúdos externos e marcas registradas pertencem aos seus respectivos proprietários.",
     "about": "Sobre",
     "contribute": "Contribuir",
     "privacy": "Política de Privacidade",
@@ -814,7 +814,6 @@
           "name": "VC I.A.",
           "rssUrl": "https://vcia.abril.com.br/ultimas-noticias/rss"
         },
-
         {
           "name": "Loop Infinito",
           "youtubeId": "UCCbD39MVnMsTLGxsHLnOKlg"
@@ -875,6 +874,10 @@
         {
           "name": "Pplware",
           "rssUrl": "https://pplware.sapo.pt/feed/"
+        },
+        {
+          "name": "SempreUpdate",
+          "rssUrl": "https://sempreupdate.com.br/feed"
         }
       ]
     },
@@ -1103,6 +1106,10 @@
         {
           "youtubeId": "UCIJwKI84CglciGM9aC0xcPQ",
           "name": "Meio e Mensagem"
+        },
+        {
+          "name": "Galãs Feios",
+          "youtubeId": "UC2bZgihqibFD_vhaYEXQZFg"
         }
       ]
     },
@@ -1137,6 +1144,10 @@
           "name": "Ciência Todo Dia",
           "rssUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCn9Erjy00mpnWeLnRqhsA1g",
           "youtubeId": "UCn9Erjy00mpnWeLnRqhsA1g"
+        },
+        {
+          "name": "Hype Science",
+          "rssUrl": "https://hypescience.com/feed/"
         },
         {
           "name": "Ciência Hoje",
@@ -1547,6 +1558,11 @@
           "rssUrl": "https://news.google.com/rss/search?q=adorocinema.com.br&hl=pt-BR&gl=BR&ceid=BR:pt-419",
           "youtubeId": "UCsTpk_fb5aBd-tsMyeFAnYQ",
           "filter": " - AdoroCinema"
+        },
+        {
+          "name": "Série Maniacos",
+          "rssUrl": "https://seriemaniacos.tv/feed/",
+          "youtubeId": "UCv5NTSGxpN3f4ogSDhEhwGw"
         },
         {
           "name": "Omelete",
@@ -2313,6 +2329,11 @@
         {
           "name": "Toda Carreira",
           "rssUrl": "https://www.todacarreira.com/rss/"
+        },
+        {
+          "name": "Administradores",
+          "rssUrl": "https://news.google.com/rss/search?q=administradores.com.br&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+          "filter": " - Administradores"
         }
       ]
     },
@@ -2912,47 +2933,6 @@
       ]
     },
     {
-      "name": "Real-State",
-      "name_translated": "Imóveis",
-      "name_seo": "Imóveis — Buscador de Imóveis",
-      "description": "Busque imóveis para compra, venda e aluguel em diversos portais de imobiliária.",
-      "active": true,
-      "data": [
-        {
-          "name": "ZAP Imóveis",
-          "action": "https://www.zapimoveis.com.br/busca/?q="
-        },
-        {
-          "name": "Viva Real",
-          "action": "https://www.vivareal.com.br/busca/?q="
-        },
-        {
-          "name": "OLX Imóveis",
-          "action": "https://www.olx.com.br/imoveis?o=1&q="
-        },
-        {
-          "name": "Imovelweb",
-          "action": "https://www.imovelweb.com.br/busca?q="
-        },
-        {
-          "name": "Quinto Andar",
-          "action": "https://www.quintoandar.com.br/busca?q="
-        },
-        {
-          "name": "Lopes",
-          "action": "https://www.lopes.com.br/busca?q="
-        },
-        {
-          "name": "Chaves na Mão",
-          "action": "https://www.chavesnamao.com.br/busca?q="
-        },
-        {
-          "name": "Agente Imóvel",
-          "action": "https://www.agenteimovel.com.br/busca?q="
-        }
-      ]
-    },
-    {
       "name": "Health",
       "name_translated": "Saúde",
       "name_seo": "Saúde — Notícias sobre Saúde e Medicina",
@@ -3413,6 +3393,47 @@
         {
           "name": "Substack",
           "action": "https://substack.com/search/"
+        }
+      ]
+    },
+    {
+      "name": "Real-State",
+      "name_translated": "Imóveis",
+      "name_seo": "Imóveis — Buscador de Imóveis",
+      "description": "Busque imóveis para compra, venda e aluguel em diversos portais de imobiliária.",
+      "active": true,
+      "data": [
+        {
+          "name": "ZAP Imóveis",
+          "action": "https://www.zapimoveis.com.br/busca/?q="
+        },
+        {
+          "name": "Viva Real",
+          "action": "https://www.vivareal.com.br/busca/?q="
+        },
+        {
+          "name": "OLX Imóveis",
+          "action": "https://www.olx.com.br/imoveis?o=1&q="
+        },
+        {
+          "name": "Imovelweb",
+          "action": "https://www.imovelweb.com.br/busca?q="
+        },
+        {
+          "name": "Quinto Andar",
+          "action": "https://www.quintoandar.com.br/busca?q="
+        },
+        {
+          "name": "Lopes",
+          "action": "https://www.lopes.com.br/busca?q="
+        },
+        {
+          "name": "Chaves na Mão",
+          "action": "https://www.chavesnamao.com.br/busca?q="
+        },
+        {
+          "name": "Agente Imóvel",
+          "action": "https://www.agenteimovel.com.br/busca?q="
         }
       ]
     },
