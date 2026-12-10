@@ -222,6 +222,10 @@
           "action": "https://chatgpt.com/?q="
         },
         {
+          "name": "Gemini",
+          "action": "https://gemini.google.com/app?q="
+        },
+        {
           "name": "Perplexity",
           "action": "https://www.perplexity.ai/?q="
         },
@@ -235,11 +239,7 @@
         },
         {
           "name": "Copilot",
-          "action": "https://copilot.microsoft.com/?q="
-        },
-        {
-          "name": "Gemini",
-          "action": "https://gemini.google.com/app?q="
+          "action": "https://copilot.cloud.microsoft/?q="
         },
         {
           "name": "Grok",
@@ -258,6 +258,10 @@
           "action": "https://www.meta.ai/?q="
         },
         {
+          "name": "Muse",
+          "action": "https://muse.ai/?prompt="
+        },
+        {
           "name": "You",
           "action": "https://you.com/search?fromSearchBar=true&tbm=youchat&q="
         },
@@ -270,8 +274,12 @@
           "action": "https://iask.ai/q?mode=question&q="
         },
         {
-          "name": "Firefly",
+          "name": "Adobe Firefly",
           "action": "https://firefly.adobe.com/generate/images?prompt="
+        },
+        {
+          "name": "Kimi",
+          "action": "https://www.kimi.ai/?prompt="
         },
         {
           "name": "Falcon",

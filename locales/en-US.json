@@ -169,8 +169,12 @@
           "action": "https://chatgpt.com/?q="
         },
         {
+          "name": "Gemini",
+          "action": "https://gemini.google.com/app?q="
+        },
+        {
           "name": "Copilot",
-          "action": "https://copilot.microsoft.com/?q="
+          "action": "https://copilot.cloud.microsoft/?q="
         },
         {
           "name": "Perplexity",
@@ -189,16 +193,16 @@
           "action": "https://you.com/search?fromSearchBar=true&tbm=youchat&q="
         },
         {
+          "name": "Muse",
+          "action": "https://muse.ai/?prompt="
+        },
+        {
           "name": "Mistral",
           "action": "https://chat.mistral.ai/chat?q="
         },
         {
           "name": "DeepSeek",
           "action": "https://chat.deepseek.com/?q="
-        },
-        {
-          "name": "Gemini",
-          "action": "https://gemini.google.com/app?q="
         },
         {
           "name": "Meta AI",
@@ -213,7 +217,7 @@
           "action": "https://iask.ai/?mode=question&q="
         },
         {
-          "name": "Firefly",
+          "name": "Adobe Firefly",
           "action": "https://firefly.adobe.com/generate/images?prompt="
         },
         {
@@ -223,6 +227,10 @@
         {
           "name": "Cohere",
           "action": "https://coral.cohere.com/?q="
+        },
+        {
+          "name": "Kimi",
+          "action": "https://www.kimi.ai/?prompt="
         },
         {
           "name": "Falcon",
@@ -1836,6 +1844,10 @@
         {
           "name": "InfoQ",
           "rssUrl": "https://www.infoq.com/feed"
+        },
+        {
+          "name": "Mozilla",
+          "rssUrl": "https://www.mozillafoundation.org/pt-BR/blog/rss/"
         }
       ]
     },
@@ -1845,8 +1857,16 @@
       "description": "Search images on Pinterest, Unsplash, GIPHY, Flickr, Pexels, and more.",
       "data": [
         {
+          "name": "Cosmos",
+          "action": "https://www.cosmos.so/search/elements/"
+        },
+        {
           "name": "Pinterest",
           "action": "https://pinterest.com/search/pins/?q="
+        },
+        {
+          "name": "Magnific",
+          "action": "https://www.magnific.com/search?query="
         },
         {
           "name": "Unsplash",
@@ -1867,10 +1887,6 @@
         {
           "name": "Openverse",
           "action": "https://openverse.org/search/?q="
-        },
-        {
-          "name": "Freepik",
-          "action": "https://www.freepik.com/search?query="
         },
         {
           "name": "Pixabay",
@@ -1907,6 +1923,18 @@
         {
           "name": "Behance",
           "action": "https://www.behance.net/search?search="
+        },
+        {
+          "name": "UX Collective",
+          "rssUrl": "https://uxdesign.cc/feed"
+        },
+        {
+          "name": "NN Group",
+          "rssUrl": "https://news.google.com/rss/search?q=nngroup.com/&hl=en-US&gl=US&ceid=US:en"
+        },
+        {
+          "name": "Lovers Magazine",
+          "rssUrl": "https://spaces.is/loversmagazine/feed"
         }
       ]
     },
