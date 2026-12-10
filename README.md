@@ -4,16 +4,16 @@
 </a>
 <h1>Aspiral</h1>
 
-<a href="https://aspiral.app/?utm_source=github">Aspiral.app</a>
+<a href="https://aspiral.app/?utm_source=github">aspiral.app</a> | <a href="https://findto.app/?utm_source=github">findto.app</a>
 
 </div>
 
 <p align="center">
 <a href="https://github.com/lucasm/aspiral/issues" target="_blank"><img alt="Issues" src="https://img.shields.io/github/issues/lucasm/aspiral?color=ff7676&logo=github&logoColor=white"></a>
-<a href="https://patreon.com/aspiral" target="_blank"><img alt="Support" src="https://img.shields.io/badge/patreon-contribute-ffe571?logo=patreon&logoColor=white"></a>
-<a href="https://github.com/lucasm/aspiral/releases" target="_blank"><img alt="GitHub release" src="https://img.shields.io/github/v/release/lucasm/aspiral?label=version&color=7dffad&logo=github&logoColor=white"></a>
-<a href="https://github.com/lucasm/aspiral" target="_blank"><img alt="GitHub repo size" src="https://img.shields.io/github/repo-size/lucasm/aspiral?label=size&color=64b9ff&logo=github&logoColor=white"></a>
-<a href="https://github.com/lucasm/aspiral/wiki" target="_blank"><img alt="Translations" src="https://img.shields.io/badge/translations-4-dba2ff?logo=json&logoColor=white"></a>
+<a href="https://github.com/lucasm/aspiral/releases" target="_blank"><img alt="GitHub release" src="https://img.shields.io/github/v/release/lucasm/aspiral?label=version&color=ffe571&logo=github&logoColor=white"></a>
+<a href="https://github.com/lucasm/aspiral" target="_blank"><img alt="GitHub repo size" src="https://img.shields.io/github/repo-size/lucasm/aspiral?label=size&color=7dffad&logo=github&logoColor=white"></a>
+<a href="https://github.com/lucasm/aspiral/wiki" target="_blank"><img alt="Translations" src="https://img.shields.io/badge/translations-4-64b9ff?logo=json&logoColor=white"></a>
+<a href="https://patreon.com/aspiral" target="_blank"><img alt="Support" src="https://img.shields.io/badge/patreon-donate-dba2ff?logo=patreon&logoColor=white"></a>
 </p>
 
 ## The Open Source Assistant for the Web and AI
@@ -30,11 +30,13 @@ We are building an accessible and universal experience that gives the internet b
 
 ### Why "Aspiral"?
 
-The name **Aspiral** bridges two ideas: in an old, colloquial Brazilian Portuguese dialect, _aspiral_ is a traditional way of saying "spiral"—evoking a continuous movement of exploration and expanding knowledge. At the same time, it echoes the verb _aspirar_ (to aspire)—meaning to strive for something better. The name embodies our core mission: aspiring to build a freer, more transparent, and healthier internet for everyone.
+The name **Aspiral** blends two ideas: in an old Brazilian Portuguese dialect, _aspiral_ is a traditional way of saying "spiral"—evoking continuous discovery and expanding knowledge. It also echoes the verb _aspirar_ (to aspire), reflecting our core mission: building a freer, more transparent, and healthier internet for everyone.
+
+Inspired by the Brazilian flag, our globe icon traces a continuous spiral—symbolizing a global journey of learning and the pursuit of a better online experience.
 
 ## Features
 
-- **Decentralized Search** Search the same term on multiple sources.
+- **Decentralized Search:** Search the same term on multiple sources.
 
 - **News Feed:** News feed from trusted sources, by community.
 
@@ -42,7 +44,7 @@ The name **Aspiral** bridges two ideas: in an old, colloquial Brazilian Portugue
 
 - **Trends:** Discover real-time trends nearby you.
 
-- **Search Source Info:** View estimated level of security, privacy and carbon footprint of selected search source.
+- **Search Source Verification:** View estimated level of security, privacy and carbon footprint of selected search source.
 
 - **Search History:** Last 10 searches locally stored.
 
@@ -56,51 +58,49 @@ The name **Aspiral** bridges two ideas: in an old, colloquial Brazilian Portugue
 
 - **Accessibility:** Dark theme, balanced contrast, keyboard navigation and screen reader support.
 
-## Sources by Community
+## Sources
 
-All content and search sources available on Aspiral are curated by the community based on the following criteria:
+All content and search sources available on Aspiral are curated by the open source community based on the following criteria:
 
 1. Popularity and relevance;
 2. Open access;
 3. Compliance with democracy, freedom of expression, copyright, accessibility, privacy, and legal regulations.
 
-## Contribute
+## Contributions
 
-Contributions are welcome. Please, check opened [issues](https://github.com/lucasm/aspiral/issues) before send pull requests.
+Make a donation to support Aspiral.
 
-## Contribute
-
-Make a contribution to support Aspiral.
-
-- [GitHub Sponsors](https://github.com/sponsors/lucasm)
 - [Patreon](https://patreon.com/aspiral)
+- [GitHub Sponsors](https://github.com/sponsors/lucasm)
 - [Ko-fi](https://ko-fi.com/aspiralapp)
 
-**_ Contribute and get your name or banner here _**
+Code contributions are welcome too. Please, check opened [issues](https://github.com/lucasm/aspiral/issues) before send pull requests.
+
+**CONTRIBUTE AND GET YOUR NAME OR BANNER HERE**
 
 ## Special Thanks
 
-- Vercel, for host
-- Cloudflare, for web domain and protection
-- Google Cloud, for videos, maps and trends
-- Microsoft Azure & Bing, for autocomplete
-- Adzuna, for jobs
-- BestBuy, for trending products
-- Unsplash, for imagens
-- TMDB, for movies and tv shows
-- Apple, for music and apps
-- GitHub, for repositories
-- Steam, for games
-- X, for trends
+- Vercel — host
+- Cloudflare — domain and protection
+- Google Cloud & YouTube — videos, maps and trends
+- Microsoft Azure & Bing — autocomplete
+- Adzuna — jobs
+- BestBuy — products
+- Unsplash — imagens
+- TMDB — movies and tv shows
+- Apple — music, apps and books
+- GitHub — repositories
+- Steam — games
+- X — trends
 
-## Licence, Privacy & Terms
+## Licences, Privacy & Terms
 
-Aspiral is designed on top of privacy and does not store user searches. It also displays content from external services without prior review and includes trademarks protected by intellectual property.
+Aspiral is designed on top of privacy and does not store user searches in servers, just the last 10 searches are stored locally in the user's browser for quick access. It also displays content from external services without prior review and includes trademarks protected by intellectual property.
 
 - [Privacy Policy](https://aspiral.app/privacy)
 - [Terms of Service](https://aspiral.app/terms)
-- [AGPL-3.0-only License]()
-- Created by [Lucas Maués](https://lucasmaues.com/?utm_source=aspiral) previously as projects "Findto" (search) and "Headly" (news)
+- Aspiral is licensed under the [AGPL-3.0-only License]()
+- Created by [Lucas Maués](https://lucasmaues.com/?utm_source=aspiral) previously as independent projects "Findto" (search) and "Headly" (news)
 
 ## Available on
 
