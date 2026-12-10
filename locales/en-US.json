@@ -483,12 +483,12 @@
           "youtubeId": "UCBi2mrWuNuyYy4gbM6fU18Q"
         },
         {
-          "name": "CBS News",
+          "name": "CBS",
           "youtubeId": "UC8p1vwvWtl6T73JiExfWs1g",
           "rssUrl": "https://www.cbsnews.com/latest/rss/main"
         },
         {
-          "name": "NBC News",
+          "name": "NBC",
           "rssUrl": "https://www.nbcnews.com/feed",
           "youtubeId": "UCeY0bbntWzzVIaj2z3QigXg"
         },
@@ -524,10 +524,6 @@
         {
           "name": "The New Republic",
           "rssUrl": "https://newrepublic.com/rss.xml"
-        },
-        {
-          "name": "The Atlantic",
-          "rssUrl": "https://www.theatlantic.com/feed/channel/culture/"
         },
         {
           "name": "Mother Jones",
@@ -691,7 +687,9 @@
         },
         {
           "name": "TechCrunch",
-          "rssUrl": "https://techcrunch.com/feed/"
+          "action": "https://techcrunch.com/?s=",
+          "rssUrl": "https://techcrunch.com/feed/",
+          "youtubeId": "UCCjyq_K1Xwfg8Lndy7lKMpA"
         },
         {
           "name": "MIT Technology Review",
@@ -755,6 +753,14 @@
         {
           "name": "Mashable",
           "rssUrl": "https://mashable.com/feeds/rss/tech"
+        },
+        {
+          "name": "TechRadar",
+          "rssUrl": "https://www.techradar.com/feeds.xml"
+        },
+        {
+          "name": "Digital Trends",
+          "rssUrl": "https://www.digitaltrends.com/feed/"
         },
         {
           "name": "Marques Brownlee",
@@ -830,7 +836,8 @@
         },
         {
           "name": "FOX Sports",
-          "rssUrl": "https://api.foxsports.com/v2/content/optimized-rss?partnerKey=MB0Wehpmuj2lUhuRhQaafhBjAJqaPU244mlTDK1i&aggregateId=7f83e8ca-6701-5ea0-96ee-072636b67336"
+          "rssUrl": "https://api.foxsports.com/v2/content/optimized-rss?partnerKey=MB0Wehpmuj2lUhuRhQaafhBjAJqaPU244mlTDK1i&aggregateId=7f83e8ca-6701-5ea0-96ee-072636b67336",
+          "youtubeId": "UCwNqHDsnBCKT-olwJwIFyfg"
         },
         {
           "name": "Deadspin",
@@ -848,16 +855,22 @@
           "youtubeId": "UCTl3QQTvqHFjurroKxexy2Q"
         },
         {
-          "name": "NBC Sports",
-          "rssUrl": "https://www.nbcsports.com/index.atom"
+          "name": "NBC",
+          "rssUrl": "https://www.nbcsports.com/index.atom",
+          "youtubeId": "UCqZQlzSHbVJrwrn5XvzrzcA"
         },
         {
-          "name": "CBS Sports",
-          "rssUrl": "https://www.cbssports.com/rss/headlines/"
+          "name": "CBS",
+          "rssUrl": "https://www.cbssports.com/rss/headlines/",
+          "youtubeId": "UCja8sZ2T4ylIqjggA1Zuukg"
         },
         {
           "name": "The Athletic",
           "rssUrl": "https://www.nytimes.com/athletic/rss/news/"
+        },
+        {
+          "name": "Sportico",
+          "rssUrl": "https://www.sportico.com/feed/rss/"
         },
         {
           "name": "House of Highlights",
@@ -888,48 +901,28 @@
       "description": "Follow arts, culture, and entertainment coverage.",
       "data": [
         {
-          "name": "New Yorker",
-          "rssUrl": "https://www.newyorker.com/feed/rss"
+          "name": "The New Yorker",
+          "rssUrl": "https://www.newyorker.com/feed/rss",
+          "youtubeId": "UCsD-Qms-AkXDrsU962OicLw"
         },
         {
-          "name": "Variety",
-          "rssUrl": "https://variety.com/feed"
+          "name": "The Atlantic",
+          "rssUrl": "https://www.theatlantic.com/feed/channel/culture/",
+          "youtubeId": "UCK0z0_5uL7mb9IjntOKi5XQ"
         },
         {
-          "name": "Hollywood Reporter",
-          "rssUrl": "https://www.hollywoodreporter.com/feed/rss/"
-        },
-        {
-          "name": "Billboard",
-          "rssUrl": "https://www.billboard.com/feed/"
-        },
-        {
-          "name": "EW",
+          "name": "Entertainment Weekly",
+          "action": "https://ew.com/?s=",
           "rssUrl": "https://feeds-api.dotdashmeredith.com/v1/rss/google/06e092d0-4dff-468a-93db-8d6a995730b4"
-        },
-        {
-          "name": "Pitchfork",
-          "rssUrl": "https://pitchfork.com/feed/feed-news/rss"
-        },
-        {
-          "name": "Rolling Stone",
-          "rssUrl": "https://www.rollingstone.com/feed/"
         },
         {
           "name": "AV Club",
           "rssUrl": "https://www.avclub.com/rss"
         },
         {
-          "name": "Vulture",
-          "rssUrl": "https://www.vulture.com/feeds/flipboard.rss"
-        },
-        {
-          "name": "People",
-          "rssUrl": "https://feeds-api.dotdashmeredith.com/v1/rss/google/6bb3396f-8157-4dc5-8fcf-c1bd9d415be8"
-        },
-        {
           "name": "Vice",
-          "rssUrl": "https://www.vice.com/en/rss"
+          "rssUrl": "https://www.vice.com/en/rss",
+          "youtubeId": "UCn8zNIfYAQNdrFRrr8oibKw"
         },
         {
           "name": "BuzzFeed",
@@ -942,39 +935,143 @@
       ]
     },
     {
+      "name": "Science",
+      "active": true,
+      "name_trends": "Latest in science",
+      "description": "Explore science news and research from NASA, Nature, Science, Scientific American, and more.",
+      "data": [
+        {
+          "name": "ScienceDaily",
+          "action": "https://www.sciencedaily.com/search/?keyword="
+        },
+        {
+          "name": "NASA",
+          "action": "https://www.nasa.gov/search/?q=",
+          "youtubeId": "UCLA_DiR1FfKNvjuUpBHmylQ"
+        },
+        {
+          "name": "Nature",
+          "action": "https://www.nature.com/search?q=",
+          "rssUrl": "https://www.nature.com/nature.rss",
+          "youtubeId": "UC7c8mE90qCtu11z47U0KErg"
+        },
+        {
+          "name": "Scientific American",
+          "action": "https://www.scientificamerican.com/search/?q=",
+          "rssUrl": "http://rss.sciam.com/ScientificAmerican-Global",
+          "youtubeId": "UC_xYMXx_-mAzheKyEtwtCAQ"
+        },
+        {
+          "name": "LiveScience",
+          "action": "https://www.livescience.com/search?searchTerm=",
+          "rssUrl": "https://www.livescience.com/feeds/all"
+        },
+        {
+          "name": "Discover Magazine",
+          "rssUrl": "https://www.discovermagazine.com/rss/all"
+        },
+        {
+          "name": "BBC",
+          "rssUrl": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml?edition=us"
+        },
+        {
+          "name": "National Geographic",
+          "rssUrl": "https://news.google.com/rss/search?q=nationalgeographic.com&hl=en-US&gl=US&ceid=US:en",
+          "filter": "- National Geographic"
+        },
+        {
+          "name": "Futurity",
+          "rssUrl": "https://www.futurity.org/feed/"
+        },
+        {
+          "name": "Popular Science",
+          "rssUrl": "https://www.popsci.com/feed/"
+        },
+        {
+          "name": "New Scientist",
+          "action": "https://www.newscientist.com/search/?q=",
+          "rssUrl": "https://www.newscientist.com/feed/home/",
+          "youtubeId": "UCt5OA3LingpZBeEyPYmputQ"
+        },
+        {
+          "name": "Science Magazine",
+          "action": "https://www.science.org/action/doSearch?AllField=",
+          "rssUrl": "https://news.google.com/rss/search?q=science.org&hl=en-US&gl=US&ceid=US:en",
+          "filter": "- Science | AAAS",
+          "youtubeId": "UCv0aU2eKry3kdSTnFa8QAWA"
+        },
+        {
+          "name": "WebMD",
+          "rssUrl": "https://news.google.com/rss/search?q=webmd.com&hl=en-US&gl=US&ceid=US:en",
+          "filter": "- WebMD"
+        },
+        {
+          "name": "Greatist",
+          "rssUrl": "https://greatist.com/feed"
+        },
+        {
+          "name": "Quanta Magazine",
+          "rssUrl": "https://www.quantamagazine.org/feed/",
+          "youtubeId": "UCTpmmkp1E4nmZqWPS-dl5bg"
+        },
+        {
+          "name": "Upworthy",
+          "rssUrl": "https://www.upworthy.com/feed/"
+        },
+        {
+          "name": "Nautilus",
+          "rssUrl": "https://nautil.us/feed/"
+        },
+        {
+          "name": "The Royal Institution",
+          "youtubeId": "UCYeF244yNGuFefuFKqxIAXw"
+        },
+        {
+          "name": "Big Think",
+          "youtubeId": "UCvQECJukTDE2i6aCoMnS-Vg"
+        },
+        {
+          "name": "Kurzgesagt",
+          "youtubeId": "UCsXVk37bltHxD1rDPwtNM8Q"
+        },
+        {
+          "name": "Veritasium",
+          "youtubeId": "UCHnyfMqiRRG1u-2MsSQLbXA"
+        }
+      ]
+    },
+    {
       "name": "Celebrity",
       "active": true,
       "name_trends": "Trending celebrities",
-      "description": "Search celebrity news from People, Variety, Deadline, TMZ, and more.",
+      "description": "Search celebrity news from People, TMZ, E! News and more.",
       "data": [
         {
           "name": "People",
           "action": "https://people.com/search/?q=",
-          "rssUrl": "https://news.google.com/rss/search?q=when:48h+site:people.com+celebrity&hl=en-US&gl=US&ceid=US:en"
-        },
-        {
-          "name": "Variety",
-          "action": "https://variety.com/?s=",
-          "rssUrl": "https://news.google.com/rss/search?q=when:48h+site:variety.com+celebrity&hl=en-US&gl=US&ceid=US:en"
-        },
-        {
-          "name": "Deadline",
-          "action": "https://deadline.com/?s=",
-          "rssUrl": "https://news.google.com/rss/search?q=when:48h+site:deadline.com+celebrity&hl=en-US&gl=US&ceid=US:en"
-        },
-        {
-          "name": "The Hollywood Reporter",
-          "action": "https://www.hollywoodreporter.com/?s=",
-          "rssUrl": "https://news.google.com/rss/search?q=when:48h+site:hollywoodreporter.com+celebrity&hl=en-US&gl=US&ceid=US:en"
+          "rssUrl": "https://feeds-api.dotdashmeredith.com/v1/rss/google/6bb3396f-8157-4dc5-8fcf-c1bd9d415be8",
+          "youtubeId": "UCGbQJy-531_5vfphay-rChQ"
         },
         {
           "name": "TMZ",
           "action": "https://www.tmz.com/search/?q=",
-          "rssUrl": "https://news.google.com/rss/search?q=when:48h+site:tmz.com+celebrity&hl=en-US&gl=US&ceid=US:en"
+          "rssUrl": "https://www.tmz.com/rss.xml",
+          "youtubeId": "UCK7IIV6Q2junGSdYK3BmZMg"
         },
         {
-          "name": "Entertainment Weekly",
-          "action": "https://ew.com/?s="
+          "name": "E! News",
+          "rssUrl": "https://www.eonline.com/feed",
+          "youtubeId": "UCjDsbbzHgTrGc4Ff26TJtsA"
+        },
+        {
+          "name": "Page Six",
+          "rssUrl": "https://pagesix.com/feed/",
+          "youtubeId": "UCNWsXxEbKkKXOYzw-SwaXoA"
+        },
+        {
+          "name": "Just Jared",
+          "rssUrl": "https://www.justjared.com/feed/",
+          "youtubeId": "UC_e3Ux8JX8HvD5dwHDRZEWA"
         }
       ]
     },
@@ -1104,9 +1201,22 @@
           "action": "https://app.plex.tv/desktop#!/search?query="
         },
         {
+          "name": "IndieWire",
+          "rssUrl": "https://www.indiewire.com/feed/rss/",
+          "youtubeId": "UCtHwCi9Em8nWcpyF4z3aTNw"
+        },
+        {
+          "name": "Collider",
+          "rssUrl": "https://collider.com/feed/"
+        },
+        {
           "name": "Letterboxd",
           "action": "https://letterboxd.com/search/",
           "rssUrl": "https://letterboxd.com/journal/rss/"
+        },
+        {
+          "name": "Empire",
+          "rssUrl": "https://rss.onebauer.media/api/feed-aggregator?hostname=https://www.empireonline.com"
         },
         {
           "name": "IMDb",
@@ -1131,20 +1241,37 @@
           "action": "https://www.ted.com/search?q="
         },
         {
+          "name": "Variety",
+          "action": "https://variety.com/?s=",
+          "rssUrl": "https://variety.com/feed",
+          "youtubeId": "UCgRQHK8Ttr1j9xCEpCAlgbQ"
+        },
+        {
+          "name": "The Hollywood Reporter",
+          "action": "https://www.hollywoodreporter.com/?s=",
+          "rssUrl": "https://www.hollywoodreporter.com/feed/rss/",
+          "rssUrl": "https://news.google.com/rss/search?q=when:48h+site:hollywoodreporter.com+celebrity&hl=en-US&gl=US&ceid=US:en"
+        },
+        {
+          "name": "Deadline",
+          "action": "https://deadline.com/?s=",
+          "rssUrl": "https://deadline.com/feed/rss/"
+        },
+        {
+          "name": "Vulture",
+          "rssUrl": "https://www.vulture.com/feeds/flipboard.rss"
+        },
+        {
+          "name": "Roger Ebert",
+          "rssUrl": "https://www.rogerebert.com/feed"
+        },
+        {
           "name": "Fandango",
           "youtubeId": "UCMawOL0n6QekxpuVanT_KRA"
         },
         {
           "name": "Rotten Tomatoes",
           "youtubeId": "UCi8e0iOVk1fEOogdfu4YgfA"
-        },
-        {
-          "name": "variety",
-          "youtubeId": "UCgRQHK8Ttr1j9xCEpCAlgbQ"
-        },
-        {
-          "name": "VICE",
-          "youtubeId": "UCn8zNIfYAQNdrFRrr8oibKw"
         }
       ]
     },
@@ -1273,6 +1400,10 @@
           "rssUrl": "https://www.allmusic.com/rss"
         },
         {
+          "name": "Stereogum",
+          "rssUrl": "https://stereogum.com/feed"
+        },
+        {
           "name": "MTV",
           "youtubeId": "UCxAICW_LdkfFYwTqTHHE0vg"
         },
@@ -1363,6 +1494,10 @@
         {
           "name": "Waze",
           "action": "https://www.waze.com/live-map/directions/"
+        },
+        {
+          "name": "Travel + Leisure",
+          "rssUrl": "https://feeds-api.dotdashmeredith.com/v1/rss/google/90b927aa-066f-4f66-9162-a018ad8ea366"
         }
       ]
     },
@@ -1869,7 +2004,7 @@
       "data": [
         {
           "name": "IGN",
-          "rssUrl": "http://feeds.ign.com/ign/all"
+          "rssUrl": "https://www.ign.com/rss/v2/articles/feed"
         },
         {
           "name": "Polygon",
@@ -1907,97 +2042,6 @@
         {
           "name": "Product Hunt",
           "rssUrl": "https://www.producthunt.com/feed"
-        }
-      ]
-    },
-    {
-      "name": "Science",
-      "active": true,
-      "name_trends": "Latest in science",
-      "description": "Explore science news and research from NASA, Nature, Science, Scientific American, and more.",
-      "data": [
-        {
-          "name": "ScienceDaily",
-          "action": "https://www.sciencedaily.com/search/?keyword="
-        },
-        {
-          "name": "NASA",
-          "action": "https://www.nasa.gov/search/?q=",
-          "youtubeId": "UCLA_DiR1FfKNvjuUpBHmylQ"
-        },
-        {
-          "name": "LiveScience",
-          "action": "https://www.livescience.com/search?searchTerm=",
-          "rssUrl": "https://www.livescience.com/feeds/all"
-        },
-        {
-          "name": "Nature",
-          "action": "https://www.nature.com/search?q=",
-          "rssUrl": "https://www.nature.com/nature.rss",
-          "youtubeId": "UC7c8mE90qCtu11z47U0KErg"
-        },
-        {
-          "name": "Scientific American",
-          "action": "https://www.scientificamerican.com/search/?q=",
-          "rssUrl": "http://rss.sciam.com/ScientificAmerican-Global",
-          "youtubeId": "UC_xYMXx_-mAzheKyEtwtCAQ"
-        },
-        {
-          "name": "Discover Magazine",
-          "rssUrl": "https://www.discovermagazine.com/rss/all"
-        },
-        {
-          "name": "Futurity",
-          "rssUrl": "https://www.futurity.org/feed/"
-        },
-        {
-          "name": "Popular Science",
-          "rssUrl": "https://www.popsci.com/feed/"
-        },
-        {
-          "name": "New Scientist",
-          "action": "https://www.newscientist.com/search/?q=",
-          "rssUrl": "https://www.newscientist.com/feed/home/",
-          "youtubeId": "UCt5OA3LingpZBeEyPYmputQ"
-        },
-        {
-          "name": "Science Magazine",
-          "action": "https://www.science.org/action/doSearch?AllField=",
-          "rssUrl": "https://www.science.org/action/showFeed?type=axatoc&feed=rss&jc=science",
-          "youtubeId": "UCv0aU2eKry3kdSTnFa8QAWA"
-        },
-        {
-          "name": "WebMD",
-          "rssUrl": "https://news.google.com/rss/search?q=when:48h+allinurl:webmd.com&hl=en-US&gl=US&ceid=US:en"
-        },
-        {
-          "name": "Greatist",
-          "rssUrl": "https://greatist.com/feed"
-        },
-        {
-          "name": "Quanta Magazine",
-          "rssUrl": "https://www.quantamagazine.org/feed/",
-          "youtubeId": "UCTpmmkp1E4nmZqWPS-dl5bg"
-        },
-        {
-          "name": "Nautilus",
-          "rssUrl": "https://nautil.us/feed/"
-        },
-        {
-          "name": "The Royal Institution",
-          "youtubeId": "UCYeF244yNGuFefuFKqxIAXw"
-        },
-        {
-          "name": "Big Think",
-          "youtubeId": "UCvQECJukTDE2i6aCoMnS-Vg"
-        },
-        {
-          "name": "Kurzgesagt",
-          "youtubeId": "UCsXVk37bltHxD1rDPwtNM8Q"
-        },
-        {
-          "name": "Veritasium",
-          "youtubeId": "UCHnyfMqiRRG1u-2MsSQLbXA"
         }
       ]
     },

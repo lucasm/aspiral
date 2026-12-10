@@ -1146,7 +1146,7 @@
           "youtubeId": "UCn9Erjy00mpnWeLnRqhsA1g"
         },
         {
-          "name": "Hype Science",
+          "name": "HypeScience",
           "rssUrl": "https://hypescience.com/feed/"
         },
         {
@@ -1303,7 +1303,8 @@
         },
         {
           "name": "Hugo Gloss",
-          "rssUrl": "https://hugogloss.uol.com.br/feed/"
+          "rssUrl": "https://hugogloss.uol.com.br/feed/",
+          "youtubeId": "UCirWkVHGby5yk4TLqaswN9A"
         },
         {
           "name": "Notícias da TV",
@@ -1312,11 +1313,6 @@
         {
           "name": "BCharts",
           "rssUrl": "https://bcharts.com.br/latest.rss"
-        },
-        {
-          "name": "UOL Universa",
-          "rssUrl": "https://news.google.com/rss/search?q=uol.com.br/universa&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-          "filter": " - UOL"
         },
         {
           "name": "GNT",

@@ -18,6 +18,7 @@ export function normalizeId(value: string): string {
     .replace('õ', 'o')
     .replace('ç', 'c')
     .replace(/\s/g, '-')
+    .replace(/!/g, '')
     .replace(/\./g, '')
   return id
 }
