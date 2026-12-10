@@ -6,7 +6,7 @@
   "t": {
     "metadata": {
       "title": "Assistente para Web e IA",
-      "description": "Redescubra a internet com Aspiral. Busque em vários motores de busca e inteligência artificial ao mesmo tempo, veja tendências em alta, explore conteúdos e muito mais."
+      "description": "Redescubra a internet com Aspiral. Busque em vários motores de busca e inteligência artificial ao mesmo tempo, veja tendências, explore conteúdos e mais."
     },
     "footerBanners": {
       "donation": {
@@ -14,8 +14,8 @@
         "description": "Ajude a manter o Aspiral independente, gratuito e em constante evolução."
       },
       "about": {
-        "title": "Explore o melhor da internet",
-        "description": "Conheça o assistente de código aberto que ajuda você a redescobrir a internet."
+        "title": "A internet para humanos",
+        "description": "Aspiral é um assistente de código aberto que ajuda você a redescobrir a internet."
       }
     },
     "notFound": {
@@ -51,7 +51,7 @@
       "privacy": "Nível de privacidade"
     },
     "close": "Fechar",
-    "copyright": "Aspiral é um assistente para Web e IA, de código aberto e curadoria colaborativa. Conteúdos externos e marcas registradas pertencem aos seus respectivos proprietários.",
+    "copyright": "Aspiral é um assistente de código aberto para Web e IA, com curadoria colaborativa. Todo o conteúdo e as marcas exibidas pertencem aos seus respectivos proprietários.",
     "about": "Sobre",
     "contribute": "Contribuir",
     "privacy": "Política de Privacidade",
@@ -65,7 +65,7 @@
     "settings": "Conta",
     "theme": "Tema",
     "language": "Idioma",
-    "trends": "Buscas em alta",
+    "trends": "Tá todo mundo buscando",
     "categories": "Explore algo novo",
     "warnings": {
       "cookies": "Aspiral utiliza cookies para melhorar a sua experiência de navegação. Leia nossa ",
@@ -1343,7 +1343,7 @@
     {
       "name": "Shopping",
       "name_seo": "Shopping — Busque Promoções e Economize",
-      "name_trends": "Mais vendidos",
+      "name_trends": "Tá todo mundo comprando",
       "active": true,
       "description": "Busque em lojas populares: Amazon, Mercado Livre, Magalu, Temu, OLX, Americanas e mais.",
       "data": [

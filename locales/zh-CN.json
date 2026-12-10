@@ -14,8 +14,8 @@
         "description": "帮助 Aspiral 保持独立、免费并持续发展。"
       },
       "about": {
-        "title": "关于 Aspiral",
-        "description": "了解这款帮助您重新发现互联网的开源助手。"
+        "title": "为人类打造的互联网",
+        "description": "Aspiral 是一款开源助手，帮助您重新发现互联网。"
       }
     },
     "notFound": {
@@ -51,7 +51,7 @@
       "privacy": "隐私"
     },
     "close": "关闭",
-    "copyright": "Aspiral 是一款开源的 Web 和 AI 助手，采用协作式内容策展。外部内容和商标均在此展示，并归其各自所有者所有。",
+    "copyright": "Aspiral 是一款开源的 Web 和 AI 助手，采用协作式内容策展。所展示的全部内容和商标均归其各自所有者所有。",
     "about": "关于项目",
     "privacy": "隐私政策",
     "terms": "服务条款",

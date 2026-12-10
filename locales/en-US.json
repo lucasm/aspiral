@@ -14,8 +14,8 @@
         "description": "Help keep Aspiral independent, free, and growing."
       },
       "about": {
-        "title": "Expore the best of internet",
-        "description": "Meet the open-source assistant helping you rediscover the internet."
+        "title": "The internet for humans",
+        "description": "Aspiral is an open source assistant helping you rediscover the internet."
       }
     },
     "notFound": {
@@ -51,7 +51,7 @@
       "privacy": "Privacy"
     },
     "close": "Close",
-    "copyright": "Aspiral is an open-source Web and AI assistant with collaborative curation. External content and trademarks are displayed and belong to their respective owners.",
+    "copyright": "Aspiral is an open source Web and AI assistant with collaborative curation. All the content and trademarks displayed belong to their respective owners.",
     "about": "About",
     "privacy": "Privacy Policy",
     "terms": "Terms of Use",

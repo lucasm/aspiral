@@ -30,7 +30,7 @@ export default function PageAbout() {
       <section>
         <div className={Style.container}>
           <div className={Style.actionContainer}>
-            <h2>Aspiral está devolvendo a internet para as pessoas</h2>
+            <h2>Aspiral devolve a internet para os humanos</h2>
             <p>
               Feito por humanos, para humanos. Descubra. Busque. Explore. Com o
               Aspiral, você está no controle, não os algoritmos.
