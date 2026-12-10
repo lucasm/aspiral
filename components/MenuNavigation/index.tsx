@@ -19,7 +19,7 @@ const menuCategories = [
     children: ['AI', 'Web', 'Social', 'Academic', 'Legal', 'Apps'],
   },
   { name: 'News', children: ['Fact-Check'] },
-  { name: 'Business', children: ['Startups', 'Job'] },
+  { name: 'Business', children: ['Job', 'Real Estate'] },
   {
     name: 'Tech',
     children: ['Code', 'Design'],

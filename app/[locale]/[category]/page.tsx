@@ -57,14 +57,9 @@ export default async function Page(props: PageProps) {
     notFound()
   }
 
-  const showTrendsFirst = [
-    'home',
-    'web',
-    'ai',
-    'academic',
-    'social',
-    'job',
-  ].includes(selectedCategory.name.toLowerCase())
+  const showTrendsFirst = ['home', 'web', 'ai', 'academic', 'social'].includes(
+    selectedCategory.name.toLowerCase()
+  )
 
   return (
     <AppLayout locale={params.locale} category={selectedCategory}>

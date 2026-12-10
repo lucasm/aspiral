@@ -1,6 +1,5 @@
 'use client'
 
-import type { ISearchCategory } from '@/interfaces/search'
 import { ChevronLeft, ChevronRight, Play, TriangleAlert, X } from 'lucide-react'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { Swiper as SwiperInstance } from 'swiper'
@@ -8,6 +7,9 @@ import 'swiper/css'
 import 'swiper/css/pagination'
 import { Pagination } from 'swiper/modules'
 import { Swiper, SwiperSlide } from 'swiper/react'
+
+import type { ISearchCategory } from '@/interfaces/search'
+
 import styles from './WidgetVideo.module.css'
 
 interface VideoItem {

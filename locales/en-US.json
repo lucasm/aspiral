@@ -466,12 +466,7 @@
           "rssUrl": "https://news.google.com/rss/search?q=dw.com&hl=en-US&gl=US&ceid=US:en",
           "filter": "- DW.com"
         },
-        {
-          "name": "Aljazeera",
-          "action": "https://www.aljazeera.com/search/?q=",
-          "rssUrl": "http://www.aljazeera.com/xml/rss/all.xml",
-          "youtubeId": "UCNye-wNBqNL5ZzHSJj3l8Bg"
-        },
+
         {
           "name": "Reuters",
           "youtubeId": "UChqUTb7kYRX8-EiaN3XFrSQ",
@@ -541,6 +536,16 @@
           "name": "Euronews",
           "youtubeId": "UCSrZ3UV4jOidv8ppoVuvW9Q",
           "rssUrl": "https://www.euronews.com/rss"
+        },
+        {
+          "name": "Aljazeera",
+          "action": "https://www.aljazeera.com/search/?q=",
+          "rssUrl": "http://www.aljazeera.com/xml/rss/all.xml",
+          "youtubeId": "UCNye-wNBqNL5ZzHSJj3l8Bg"
+        },
+        {
+          "name": "El País",
+          "rssUrl": "https://feeds.elpais.com/mrss-s/pages/ep/site/english.elpais.com/portada"
         },
         {
           "name": "The Hill",
@@ -942,12 +947,8 @@
       "data": [
         {
           "name": "ScienceDaily",
-          "action": "https://www.sciencedaily.com/search/?keyword="
-        },
-        {
-          "name": "NASA",
-          "action": "https://www.nasa.gov/search/?q=",
-          "youtubeId": "UCLA_DiR1FfKNvjuUpBHmylQ"
+          "action": "https://www.sciencedaily.com/search/?keyword=",
+          "rssUrl": "https://www.sciencedaily.com/rss/all.xml"
         },
         {
           "name": "Nature",
@@ -972,12 +973,14 @@
         },
         {
           "name": "BBC",
-          "rssUrl": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml?edition=us"
+          "rssUrl": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml?edition=us",
+          "youtubeId": "UCwmZiChSryoWQCZMIQezgTg"
         },
         {
           "name": "National Geographic",
           "rssUrl": "https://news.google.com/rss/search?q=nationalgeographic.com&hl=en-US&gl=US&ceid=US:en",
-          "filter": "- National Geographic"
+          "filter": "- National Geographic",
+          "youtubeId": "UCpVm7bg6pXKo1Pr6k5kxG9A"
         },
         {
           "name": "Futurity",
@@ -1021,6 +1024,15 @@
         {
           "name": "Nautilus",
           "rssUrl": "https://nautil.us/feed/"
+        },
+        {
+          "name": "Physics Today",
+          "rssUrl": "https://physicstoday.aip.org/index.rss"
+        },
+        {
+          "name": "NASA",
+          "action": "https://www.nasa.gov/search/?q=",
+          "youtubeId": "UCLA_DiR1FfKNvjuUpBHmylQ"
         },
         {
           "name": "The Royal Institution",
@@ -1740,17 +1752,17 @@
           "youtubeId": "UC8butISFwT-Wl7EV0hUK0BQ"
         },
         {
-          "name": "Microsoft Developer",
+          "name": "Microsoft",
           "youtubeId": "UCsMica-v34Irf9KVTh6xx-g",
           "rssUrl": "https://devblogs.microsoft.com/feed"
         },
         {
-          "name": "Google Developers",
+          "name": "Google",
           "youtubeId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
           "rssUrl": "https://developers.googleblog.com/feed"
         },
         {
-          "name": "Apple Developer",
+          "name": "Apple",
           "youtubeId": "UCwrVwiJllwhJUKXKmjLcckQ",
           "rssUrl": "https://developer.apple.com/news/rss/"
         },
@@ -1812,6 +1824,18 @@
           "name": "OpenAI",
           "rssUrl": "https://openai.com/news/rss.xml",
           "youtubeId": "UCXZCJLdBC09xxGZ6gcdrc6A"
+        },
+        {
+          "name": "Hacker News",
+          "rssUrl": "https://news.ycombinator.com/rss"
+        },
+        {
+          "name": "Product Hunt",
+          "rssUrl": "https://www.producthunt.com/feed"
+        },
+        {
+          "name": "InfoQ",
+          "rssUrl": "https://www.infoq.com/feed"
         }
       ]
     },
@@ -1993,6 +2017,10 @@
         {
           "name": "Snopes",
           "rssUrl": "https://www.snopes.com/feed"
+        },
+        {
+          "name": "Reuters",
+          "rssUrl": "https://news.google.com/rss/search?q=reuters.com/fact-check&hl=en-US&gl=US&ceid=US:en"
         }
       ]
     },
@@ -2026,22 +2054,10 @@
         {
           "name": "Rock Paper Shotgun",
           "rssUrl": "https://www.rockpapershotgun.com/feed"
-        }
-      ]
-    },
-    {
-      "name": "Startups",
-      "active": true,
-      "name_trends": "Trending discoveries",
-      "description": "Discover independent and community-driven stories.",
-      "data": [
-        {
-          "name": "Hacker News",
-          "rssUrl": "https://news.ycombinator.com/rss"
         },
         {
-          "name": "Product Hunt",
-          "rssUrl": "https://www.producthunt.com/feed"
+          "name": "Game Informer",
+          "rssUrl": "https://gameinformer.com/rss.xml"
         }
       ]
     },

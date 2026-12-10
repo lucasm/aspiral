@@ -2204,7 +2204,8 @@
         },
         {
           "name": "Gupy",
-          "action": "https://portal.gupy.io/job-search/term="
+          "action": "https://portal.gupy.io/job-search/term=",
+          "rssUrl": "https://gupy.io/artigos/feed/"
         },
         {
           "name": "Infojobs",
@@ -2319,12 +2320,16 @@
           "rssUrl": "https://vocerh.abril.com.br/ultimas-noticias/rss"
         },
         {
-          "name": "RH Portal",
-          "rssUrl": "https://rhportal.com.br/feed/"
+          "name": "Mundo RH",
+          "rssUrl": "https://mundorh.com.br/feed/"
         },
         {
           "name": "Toda Carreira",
           "rssUrl": "https://www.todacarreira.com/rss/"
+        },
+        {
+          "name": "RH Portal",
+          "rssUrl": "https://rhportal.com.br/feed/"
         },
         {
           "name": "Administradores",
