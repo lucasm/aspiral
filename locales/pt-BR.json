@@ -14,7 +14,7 @@
         "description": "Ajude a manter o Aspiral independente, gratuito e em constante evolução."
       },
       "about": {
-        "title": "A internet para humanos",
+        "title": "O melhor da internet",
         "description": "Aspiral é um assistente de código aberto que ajuda você a redescobrir a internet."
       }
     },
@@ -65,7 +65,7 @@
     "settings": "Conta",
     "theme": "Tema",
     "language": "Idioma",
-    "trends": "Tá todo mundo buscando",
+    "trends": "Mais buscados",
     "categories": "Explore algo novo",
     "warnings": {
       "cookies": "Aspiral utiliza cookies para melhorar a sua experiência de navegação. Leia nossa ",

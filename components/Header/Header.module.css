@@ -16,20 +16,12 @@
 }
 
 .logo {
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-  padding-right: 1rem;
-  padding-left: 1rem;
+  font-weight: 700 !important;
+  letter-spacing: -0.025rem;
 }
 
 @media screen and (max-width: 576px) {
   .header {
     padding: 0.5rem 0.5rem 0.5rem 0rem;
-  }
-  .logo {
-    padding-left: 0.75rem;
-    padding-right: 0.75rem;
-    font-size: var(--font-size-small);
   }
 }

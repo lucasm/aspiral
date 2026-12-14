@@ -22,7 +22,11 @@ const Header = ({ locale, category }: Props) => {
     <header className={Style.header}>
       <div className={Style.buttonsContainer}>
         {/* Logo */}
-        <Button url="/" color="transparent" translate="no">
+        <Button
+          url="/"
+          color="transparent"
+          translate="no"
+          className={Style.logo}>
           <IconAspiral />
           Aspiral
         </Button>

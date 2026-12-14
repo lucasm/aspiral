@@ -1,1 +1,15 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?><!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd"><svg width="100%" height="100%" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;"><path d="M744.104,1023.953l-464,0.094c-154.536,0.031 -280.025,-125.407 -280.057,-279.943l-0.094,-464c-0.031,-154.536 125.407,-280.025 279.943,-280.057l464,-0.094c154.536,-0.031 280.025,125.407 280.057,279.943l0.094,464c0.031,154.536 -125.407,280.025 -279.943,280.057Z" style="fill:url(#_Linear1);"/><path d="M302.016,297.58c188.23,55.664 361.395,161.383 496.606,303.779c8.97,-28.934 13.481,-59.067 13.377,-89.359c0,-165.642 -134.198,-300.177 -300.177,-300.177c-78.443,-0.046 -153.838,30.774 -209.786,85.757m-47.147,59.585c-28.123,46.741 -42.955,100.286 -42.888,154.835c0,165.642 134.217,300.177 300.177,300.177c107.689,0 201.963,-56.64 255.001,-142.059c-136.806,-151.252 -315.224,-260.591 -512.29,-312.954"/><defs><linearGradient id="_Linear1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.20742,1023.999979,-1023.999979,0.20742,511.89629,0.000011)"><stop offset="0" style="stop-color:#ff7d7d;stop-opacity:1"/><stop offset="0.44" style="stop-color:#ffff8b;stop-opacity:1"/><stop offset="0.64" style="stop-color:#71f8ce;stop-opacity:1"/><stop offset="0.84" style="stop-color:#6ac3ff;stop-opacity:1"/><stop offset="1" style="stop-color:#d0abff;stop-opacity:1"/></linearGradient></defs></svg>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(0.000203,1,-1,0.000203,1023.89628,-0.103699)">
+        <path d="M1024,280L1024,744C1024,898.536 898.536,1024 744,1024L280,1024C125.464,1024 0,898.536 0,744L0,280C0,125.464 125.464,0 280,0L744,0C898.536,0 1024,125.464 1024,280Z" style="fill:rgb(223,223,223);"/>
+    </g>
+    <g transform="matrix(1.000001,0,0,1.000001,-0.000302,-0.000467)">
+        <g transform="matrix(1.085512,0,0,1.052055,128.814134,-5.610959)">
+            <path d="M579.984,666.335C528.371,737.732 445.881,784 353,784C196.808,784 70,653.159 70,492C70,446.183 80.249,402.816 98.509,364.21C281.413,419.933 447.704,524.566 579.984,666.335Z"/>
+        </g>
+        <g transform="matrix(1.085512,0,0,1.052055,128.814134,-5.610959)">
+            <path d="M155.095,283.353C332.531,337.53 495.766,440.357 623.254,578.839C631.491,551.554 635.951,522.557 636,492.502L635.998,492C635.998,485.18 635.772,478.414 635.326,471.711C625.215,320.001 502.582,200 353,200C275.999,200 206.14,231.799 155.095,283.353Z"/>
+        </g>
+    </g>
+</svg>

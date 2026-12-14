@@ -2,13 +2,15 @@ export const IconAspiral = () => (
   <svg
     xmlns="http://www.w3.org/2000/svg"
     xmlSpace="preserve"
-    fillRule="evenodd"
-    clipRule="evenodd"
-    strokeLinejoin="round"
-    strokeMiterlimit="2"
-    viewBox="0 0 32 32"
-    fill="currentColor">
-    <path d="M4.798 4.571c10.033 2.967 19.263 8.602 26.47 16.192A15.9 15.9 0 0 0 31.981 16c0-8.829-7.153-16-16-16A15.94 15.94 0 0 0 4.799 4.571M2.286 7.747A15.97 15.97 0 0 0 0 16c0 8.829 7.154 16 16 16 5.74 0 10.765-3.019 13.592-7.572C22.3 16.366 12.79 10.538 2.286 7.747" />
+    style={{
+      fillRule: 'evenodd',
+      clipRule: 'evenodd',
+      strokeLinejoin: 'round',
+      strokeMiterlimit: 2,
+      fill: 'currentColor',
+    }}
+    viewBox="0 0 32 33">
+    <path d="M28.833 25.552C25.915 29.465 21.25 32 16 32 7.17 32 0 24.83 0 16c0-2.51.58-4.887 1.612-7.002 10.34 3.053 19.742 8.786 27.22 16.554M4.81 4.567c10.033 2.969 19.261 8.603 26.47 16.191.465-1.495.717-3.084.72-4.73V16q0-.561-.038-1.112C31.39 6.575 24.457 0 16 0A15.95 15.95 0 0 0 4.81 4.567" />
   </svg>
 )
 export const IconX = () => (
