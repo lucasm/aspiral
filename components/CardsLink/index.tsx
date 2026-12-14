@@ -78,7 +78,7 @@ export default function CardsLink() {
             size="big"
             key={item.title}
             url={item.url}
-            color="white"
+            color="black"
             external={true}>
             {item.icon}
             {item.title}

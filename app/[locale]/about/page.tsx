@@ -19,7 +19,10 @@ export default function PageAbout() {
     <WebsiteLayout>
       <section>
         <IconAspiralAnimated />
-        <div className={Style.container}>
+
+        <div
+          className={Style.container}
+          style={{ marginTop: '-10rem !important' }}>
           <h1>{t('metadata.title')}</h1>
           <p>{t('metadata.description')}</p>
 

@@ -19,6 +19,7 @@ export default function PageContribute() {
         <div className={Style.container}>
           <div className={Style.pageTitle}>
             <h1>{t('contribute')}</h1>
+            <p> {t('footerBanners.donation.description')}</p>
           </div>
           <CardsLink />
         </div>
