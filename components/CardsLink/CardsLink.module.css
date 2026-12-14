@@ -1,8 +1,9 @@
 .cards {
   display: flex;
-  gap: 0.75rem;
-  flex-direction: row;
-  flex-wrap: wrap;
-  justify-content: center;
+  gap: 1rem;
   margin: 4rem auto 0;
+  max-width: var(--max-size-container-2);
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap-reverse;
 }

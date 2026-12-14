@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
 <svg width="100%" height="100%" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
-    <rect x="0" y="0" width="1024" height="1024" style="fill:rgb(223,223,223);"/>
+    <rect x="0" y="0" width="1024" height="1024" style="fill:white;"/>
     <g transform="matrix(1.000001,0,0,1.000001,-0.000302,-0.000467)">
         <g transform="matrix(1.085512,0,0,1.052055,128.814134,-5.610959)">
             <path d="M579.984,666.335C528.371,737.732 445.881,784 353,784C196.808,784 70,653.159 70,492C70,446.183 80.249,402.816 98.509,364.21C281.413,419.933 447.704,524.566 579.984,666.335Z"/>

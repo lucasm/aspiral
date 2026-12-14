@@ -14,7 +14,7 @@
         "description": "Help keep Aspiral independent, free, and growing."
       },
       "about": {
-        "title": "The best of the internet",
+        "title": "The best side of the internet",
         "description": "Aspiral is an open source assistant helping you rediscover the internet."
       }
     },
@@ -51,14 +51,14 @@
       "privacy": "Privacy"
     },
     "close": "Close",
-    "copyright": "Aspiral is an open source Web and AI assistant with collaborative curation. All the content and trademarks displayed belong to their respective owners.",
+    "copyright": "Aspiral is an open source Web and AI assistant with collaborative curation. All the content and trademarks belong to their respective owners.",
     "about": "About",
     "privacy": "Privacy Policy",
     "terms": "Terms of Use",
     "accept": "Accept",
     "reject": "Decline",
     "viewNearbyPlaces": "View nearby places",
-    "openApp": "Open app",
+    "openApp": "Open App",
     "clear": "Clear",
     "powered": "Powered by",
     "settings": "Account",
@@ -324,7 +324,6 @@
     {
       "name": "Social",
       "active": true,
-      "name_trends": "Trending topics",
       "description": "Search on social media platforms like X, Reddit, TikTok, Instagram, Facebook, LinkedIn, and more.",
       "data": [
         {

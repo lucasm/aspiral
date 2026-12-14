@@ -6,7 +6,7 @@
   width: auto;
   margin: 0 auto;
   max-width: var(--max-size-container-2);
-  border-radius: var(--radius-full);
+  border-radius: 2rem;
   font-size: var(--font-size);
   /* background-color: var(--color-bg-white); */
   display: flex;
@@ -82,11 +82,13 @@
 .header nav {
   display: flex;
   align-items: center;
+
   gap: 0.75rem;
 }
 .header ul {
   display: flex;
   flex-wrap: wrap;
+  justify-content: flex-end;
   gap: 1rem;
 }
 .header ul li a {
@@ -244,7 +246,7 @@
 
   .header nav {
     flex: 1;
-    justify-content: flex-end;
+    padding: 1rem;
   }
 
   .header ul {
@@ -257,6 +259,6 @@
   }
 
   .header ul li:last-child a {
-    padding: 0.4rem 0.65rem;
+    padding: 0.25rem 0.5rem;
   }
 }

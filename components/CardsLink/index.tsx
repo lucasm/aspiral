@@ -1,7 +1,7 @@
+import { MessageSquare } from 'lucide-react'
 import { useTranslations } from 'next-intl'
 import { JSX } from 'react'
 
-import { MessageSquare } from 'lucide-react'
 import Button from '../Button'
 import {
   IconDiscord,
@@ -26,15 +26,15 @@ export default function CardsLink() {
 
   const cards: ICardsLink[] = [
     {
-      title: 'Ko-fi',
-      url: 'https://ko-fi.com/aspiralapp',
-      icon: <IconKofi />,
-      active: true,
-    },
-    {
       title: 'Patreon',
       url: 'https://patreon.com/aspiral',
       icon: <IconPatreon />,
+      active: true,
+    },
+    {
+      title: 'Ko-fi',
+      url: 'https://ko-fi.com/aspiralapp',
+      icon: <IconKofi />,
       active: true,
     },
     {
@@ -47,7 +47,7 @@ export default function CardsLink() {
       title: t('feedback.title'),
       url: t('feedback.url'),
       icon: <MessageSquare />,
-      active: true,
+      active: false,
     },
     {
       title: 'X',
@@ -56,15 +56,15 @@ export default function CardsLink() {
       active: false,
     },
     {
-      title: 'Discord',
-      url: 'https://discord.gg/gEDm5MU6pq',
-      icon: <IconDiscord />,
-      active: false,
-    },
-    {
       title: 'Instagram',
       url: 'https://instagram.com/aspiralapp',
       icon: <IconInstagram />,
+      active: false,
+    },
+    {
+      title: 'Discord',
+      url: 'https://discord.gg/gEDm5MU6pq',
+      icon: <IconDiscord />,
       active: false,
     },
   ]
@@ -75,15 +75,13 @@ export default function CardsLink() {
         ?.filter((project) => project.active)
         .map((item) => (
           <Button
-            size="medium"
+            size="big"
             key={item.title}
             url={item.url}
             color="white"
-            external={item.internal ? !item.internal : undefined}>
-            <>
-              {item.icon}
-              {item.title}
-            </>
+            external={true}>
+            {item.icon}
+            {item.title}
           </Button>
         ))}
     </div>
