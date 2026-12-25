@@ -226,16 +226,12 @@
           "action": "https://gemini.google.com/app?q="
         },
         {
+          "name": "Muse",
+          "action": "https://muse.ai/?prompt="
+        },
+        {
           "name": "Perplexity",
           "action": "https://www.perplexity.ai/?q="
-        },
-        {
-          "name": "HuggingChat",
-          "action": "https://huggingface.co/chat/?q="
-        },
-        {
-          "name": "Mistral",
-          "action": "https://chat.mistral.ai/chat?q="
         },
         {
           "name": "Copilot",
@@ -250,16 +246,20 @@
           "action": "https://claude.ai/new?q="
         },
         {
+          "name": "HuggingChat",
+          "action": "https://huggingface.co/chat/?q="
+        },
+        {
+          "name": "Mistral",
+          "action": "https://chat.mistral.ai/chat?q="
+        },
+        {
           "name": "DeepSeek",
           "action": "https://chat.deepseek.com/?q="
         },
         {
           "name": "Meta AI",
           "action": "https://www.meta.ai/?q="
-        },
-        {
-          "name": "Muse",
-          "action": "https://muse.ai/?prompt="
         },
         {
           "name": "You",
@@ -457,6 +457,11 @@
         {
           "name": "Gazeta do Povo",
           "rssUrl": "https://www.gazetadopovo.com.br/feed/rss/ultimas-noticias.xml"
+        },
+        {
+          "name": "Jovem Pan",
+          "rssUrl": "https://jovempan.com.br/feed",
+          "youtubeId": "UCP391YRAjSOdM_bwievgaZA"
         },
         {
           "name": "O Antagonista",
@@ -792,7 +797,7 @@
           "action": "https://www.estadao.com.br/tecmundo/busca/?token={\"titulo\":\"",
           "additional": "\",\"page\":\"1\",\"tagsFilter\":[],\"dateFilter\":[]}",
           "siteUrl": "https://www.tecmundo.com.br/",
-          "rssUrl": "https://rss.tecmundo.com.br/feed",
+          "rssUrl": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/tecmundo/",
           "youtubeId": "UCdmGjywrxeOPfC7vDllmSgQ"
         },
         {

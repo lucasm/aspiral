@@ -603,7 +603,9 @@
         },
         {
           "name": "Forbes",
-          "action": "https://www.forbes.com/search/?q="
+          "action": "https://www.forbes.com/search/?q=",
+          "rssUrl": "https://news.google.com/rss/search?q=forbes.com&ceid=US:en&hl=en-US&gl=US",
+          "youtubeId": "UCmh7afBz-uWwOSSNTqUBAhg"
         },
         {
           "name": "Economist",
@@ -638,11 +640,6 @@
         {
           "name": "Quartz",
           "rssUrl": "https://qz.com/feed"
-        },
-        {
-          "name": "Forbes",
-          "rssUrl": "https://news.google.com/rss/search?q=when:72h+allinurl:forbes.com&ceid=US:en&hl=en-US&gl=US",
-          "youtubeId": "UCmh7afBz-uWwOSSNTqUBAhg"
         },
         {
           "name": "Inc",
