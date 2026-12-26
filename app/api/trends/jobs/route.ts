@@ -36,6 +36,13 @@ export async function GET(request: Request): Promise<NextResponse> {
     )
   }
 
+  if (
+    countryLowerCase === 'us' &&
+    process.env.US_JOB_SUGGESTIONS === 'sample'
+  ) {
+    return sampleJobTitles()
+  }
+
   const url = `https://api.adzuna.com/v1/api/jobs/${countryLowerCase}/categories?app_id=${process.env.ADZUNA_APP_ID}&app_key=${process.env.ADZUNA_API_KEY}`
 
   try {
@@ -60,6 +67,36 @@ export async function GET(request: Request): Promise<NextResponse> {
         error: error,
       },
       { status: 500 }
+    )
+  }
+}
+
+async function sampleJobTitles(): Promise<NextResponse> {
+  try {
+    const { data } = await axios.get(
+      'https://api.thejobsapi.com/v1/demo/jobs?limit=50',
+      { timeout: 5000 }
+    )
+    const titles = new Set<string>()
+    for (const job of data.jobs) {
+      if (typeof job?.title !== 'string') continue
+      const title = job.title.trim()
+      if (title) titles.add(title)
+      if (titles.size === 22) break
+    }
+
+    const suggestions: ITrends = {
+      credits_title: 'The Jobs API (US sample)',
+      credits_url: 'https://thejobsapi.com/',
+      data: Array.from(titles, (title) => ({ title })),
+    }
+    return NextResponse.json(suggestions, {
+      headers: { 'Cache-Control': 'public, s-maxage=300' },
+    })
+  } catch {
+    return NextResponse.json(
+      { message: 'Could not load sample job titles' },
+      { status: 502 }
     )
   }
 }

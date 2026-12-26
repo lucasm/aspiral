@@ -49,6 +49,16 @@ All content and search sources available on Aspiral are curated by the open sour
 2. Open access;
 3. Compliance with democracy, freedom of expression, copyright, accessibility, privacy, and legal regulations.
 
+## Try US job suggestions locally
+
+Set `US_JOB_SUGGESTIONS=sample` in `.env.local` and restart the dev server.
+With the country set to US, the Jobs widget suggests up to 22 distinct titles
+from the daily US sample at The [Jobs API](https://thejobsapi.com/).
+No account or API key is needed. Click a suggestion to fill the search box.
+These are example searches, not a ranking of job demand.
+
+Leave the setting unset to use Adzuna categories. Other countries always use Adzuna.
+
 ## Contributions
 
 Make a donation to support the project and help us keep it free and open-source.
